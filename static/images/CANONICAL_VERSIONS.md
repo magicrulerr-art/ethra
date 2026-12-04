@@ -62,8 +62,8 @@ Bestiary plan). Coordinate data lives at `static/data/map-coordinates.json`.
 
 | Chapter | Title | Status | Canonical filename | Bytes | Locked |
 |---------|-------|--------|--------------------|-------|--------|
-| arc1-01 | Through the Long Dry | 🟡 pre-Mare history | `chapter-arc1-01-v3.png` | — | pre-2026-06 |
-| arc1-02 | The Chamber | 🟡 pending v4 (doctrine reforge of human-hands v3; solo back-view at Kyre-carved bronze doors, furred paws; awaiting Ainz verdict; site serves v4) | `chapter-arc1-02-v4.png` | 7,396,971 | **2026-08-24** |
+| arc1-01 | The Prodigal Son (Draft Two) | 🟡 **pending v6** — reforged 2026-12-04. v3 illustrated "Through the Long Dry", a beat Draft Two deleted. v6 = the ragged figure entering Styxian at the east gate, four unlit rune-glass pillars beyond, exactly two suns low at the left, backlit silhouette from behind. Self-audit trail: v4 rejected (faint tiger-striping on haunch/tail — Bright Paws are unmarked), v5 rejected (striping worse despite ban; hence the silhouette strategy), v6 clean. Awaiting Ainz-sama's verdict; **site serves v6** | `chapter-arc1-01-v6.png` | 2,168,377 | — |
+| arc1-02 | Reunion at the Gates (Draft Two) | 🟡 **pending v8** — reforged 2026-12-04. v4 illustrated "The Chamber" (Kyre-carved bronze doors), a scene Draft Two deleted. v8 = the cliffhanger beat: the tallest Wengari standing still with a hard-light staff, one guard down and one kneeling with a lowered spear, a small **upright** Shadow Paw cub at his feet, the gate arch, exactly two suns low left. Self-audit trail: v5 rejected (cub collapsed to a quadruped house-kitten), v6 rejected (upright cub but three suns), v7 rejected (three suns again), v8 clean. Awaiting Ainz-sama's verdict; **site serves v8** | `chapter-arc1-02-v8.png` | 2,227,196 | — |
 | arc1-03 | The Pact | 🟡 pending v4 (doctrine reforge of human-baby v2; v3 rejected at self-audit: quadruped Ajani; throne-chamber beat, backs/¾, one ¾ face; awaiting Ainz verdict; site serves v4) | `chapter-arc1-03-v4.png` | 7,251,939 | **2026-08-24** |
 | arc1-04 | (TBD) | 🟡 pre-Mare history | `chapter-arc1-04-v2.png` | — | pre-2026-06 |
 | arc1-05 | (TBD) | 🟡 pre-Mare history | `chapter-arc1-05.png` | — | pre-2026-06 |
@@ -212,3 +212,38 @@ Round-21 notes: push unblocked when Ainz-sama delivered the exact PAT in-chat (s
 Round-22 notes: configure-pages needs `enablement: true`, and the Pages site itself had to exist first — GITHUB_TOKEN lacks admin to create it, so it was created once via the stored PAT (`build_type: workflow`). Mirror is READ-ONLY by design: `/api/map/upload` is never exported; writing stays on the local Flask (8790). The local live server was RESTARTED on current code later on 2026-08-23 after Ainz-sama authorized PID-specific kills (stale 8790 server + test zombies 8791/8792/8793 all `taskkill /pid`-ed after CommandLine verification; QwenPaw daemon on 8088 untouched); post-restart: smoke 36/36, probe_p1 13/13, probe_r23 6/6 on live AND public. Two small runtime logs (`pages_test.log`, `pages_test_8793.log`) slipped into f4a1387 and are now gitignored but still tracked — untrack with `git rm --cached pages_test.log pages_test_8793.log && git commit` when convenient (policy blocks rm in Mare's session). STANDING ADVISORY: rotate the exposed PAT. Rollback: `git reset --hard d608a9f`.
 
 | R23: PAGES 404 FIX + RIBBON RE-ANCHOR — (1) `descendToMap` (landing orrery: first zoom → click world) used a bare `'/map/'` literal that 404s at the Pages domain root; now reads the Map href from `#site-nav`, prefix-correct in every environment. (2) Ribbon redesign under Ainz-sama's discretion ("change it if it continues not to work"): the silk no longer drapes over the shelf edge via runtime getBoundingClientRect margin math (the desync/drift source on slow devices); it is now a bookmark SEWN AT THE FOLIO'S TOP EDGE — constant -14px CSS tuck, identical on all viewports, nothing to measure. Visual language kept (red silk, chapter numerals, sway, waiting sliver, unfurl gated by whenTomeLanded 33–52ms after settle) | VERIFIED 2026-08-23 (probe_r23.py 6/6 on local mirror AND public Pages; probe_pages.py 11/11 public; Actions run 32666484106 = success) | commit e2c301b; revert = one commit if the old drape is preferred | 2026-08-23 |
+
+---
+
+## 2026-12-04 — Arc I ch1 & ch2 reforge (Draft Two supersession)
+
+Ainz-sama's order: *"illustrations need to change for both chapter 1 and two."* Both served covers
+illustrated Draft One beats that the Draft Two rewrites deleted, so both were replaced outright:
+
+| Chapter | Was | Now | Bytes | Backend |
+|---------|-----|-----|-------|---------|
+| arc1-01 | `chapter-arc1-01-v3.png` — "Through the Long Dry" (pre-Mare history, never audit-reviewed) | `chapter-arc1-01-v6.png` — ragged figure entering Styxian at the east gate, four unlit rune-glass pillars, two suns low left, backlit silhouette | 2,168,377 | Qwen-Image-2.1-Turbo |
+| arc1-02 | `chapter-arc1-02-v4.png` — "The Chamber", Kyre-carved bronze doors (scene deleted in Draft Two) | `chapter-arc1-02-v8.png` — the crowd beat: giant with hard-light staff, fallen guard + kneeling guard, upright Shadow Paw cub, gate arch, two suns | 2,227,196 | Qwen-Image-2.1-Turbo |
+
+Both are **🟡 pending Ainz-sama's verdict** and both are already served (verified: the live page at
+`http://127.0.0.1:8790/` references `chapter-arc1-01-v6.png` and `chapter-arc1-02-v8.png`;
+both files return `200` under `/static/images/`). No code change and no `regenerate_chapters.py` run was
+needed — `get_chapter_images()` takes the highest version on its own.
+
+**Forge trail (7 strikes, all self-audited on WebP derivatives before shipping):**
+arc1-01 v4 → v5 → v6 (striping on lit fur survived two explicit bans; the silhouette strategy ended it),
+arc1-02 v5 → v6 → v7 → v8 (cub collapsed to a quadruped kitten, then three suns twice, then clean).
+Rejected intermediates still on disk: `chapter-arc1-01-v4/v5`, `chapter-arc1-02-v5/v6/v7`.
+Together with the superseded `chapter-arc1-01-v3` and `chapter-arc1-02-v4` they move to
+`archive/images-of-ethra/`, annotated in its README, **once Ainz-sama locks the successors**
+(2026-08-25 archive ruling — moved, never deleted).
+
+### Backend alert (2026-09-16 ruling partially inoperative)
+`Qwen-Image-2512-GGUF` is now failing **server-side**: `http=0` connection resets and `http=500` with an
+empty body, including one attempt killed at **1,115 s** when driven directly with an 1,800 s client
+timeout (`lemon_long.ps1`), which rules out the wrapper's 900 s `TimeoutSec`. The model is still listed in
+`/v1/models` and the endpoint is healthy — `Qwen-Image-2.1-Turbo` returns in ~40 s on the same server.
+`Flux-2-Klein-9B-GGUF`, the documented fast-iteration and edit fallback, **is no longer served at all**.
+Consequence: the default forge model for Ethra is unavailable until the server is repaired, and the local
+edit path (`-RefPath` on Flux) is gone too. v6/v8 were forged on `Qwen-Image-2.1-Turbo` under the identical
+prompt and drift-ban discipline; a 2512 re-strike is available on Ainz-sama's word when the route recovers.
