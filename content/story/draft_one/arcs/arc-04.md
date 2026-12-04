@@ -1,0 +1,28 @@
+# Chapter 4: The Consolidation
+
+*59,274 words across 6 chapters*
+
+### Bureaucracy
+
+"Thank you for the advice. I'll take it to heart."...
+
+### The Caravans
+
+"I accept. And now, for the grand vizier: he can stay in office as long as he keeps winning tournaments. If he can hold it for life, he can. He will oversee the other offices and be advisor to the cro...
+
+### The Pyrinae Accord
+
+He had been told to take a brief refreshment. The Veylar and the Thrax delegations were waiting. But his paws carried him deeper into the green places of the palace, his green-flecked eyes moving over...
+
+### The Humman Delegation
+
+She did not believe in gods. She believed in leverage. And the king, for all his brilliance, had just given her more leverage than she had ever possessed. The Golden Sun chose pilgrims. The pilgrims w...
+
+### The Gifts
+
+Seris saw the opening. She was a diplomat of thirty years, and she understood power even when it wore the face of a six-year-old child. The king had given his sister the power of life and death over t...
+
+### Aftermath
+
+Every eye at the water hole was fixed on him. The Stripe Paws, who had just watched their king rip a page from a book and conjure a ball of light that exploded into green rain. The Shadow Paws, who ha...
+
