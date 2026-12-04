@@ -326,3 +326,438 @@ to forge new covers for arc1-ch01/02, which still wear Draft One's art.
 
 **Title ruling (2026-12-04, Ainz-sama):** Chapter 2 is **“Reunion at the Gates”**. “Skin and Bones” was Mare's working title and is superseded; the phrase stands in the prose as Ajani's line to Kira.
 Filenames now carry it: `rewrite/chapter-arc1-02-reunion-at-the-gates.md` (+ `-raw`); the served path is unchanged at `chapters/chapter-arc1-02.md`, so no links break. Served title is read from the `## Chapter 2: …` line; `sub_titles` in `arcs.json` remain the frozen Draft One manifest and are not read by the server.
+
+---
+
+# PART 11 — Chapter 3 "Reunion": intake, mending, canon review (2026-12-04)
+
+## 11.1 Intake
+
+Ainz-sama supplied the chapter whole: "this is chapter #3 in full". Two uploads arrived
+(`prompt-1796401263239.txt`, `prompt-1796401277991.txt`), **byte-identical**, 10,301 B,
+1,865 words, 31 lines, sha-256 `b687a823bab8…`. Its first line, "Reunion", is his title.
+
+Files laid down (nothing else in the tree was touched; `regenerate_chapters.py` was not run):
+
+| file | bytes | role |
+|---|---|---|
+| `rewrite/chapter-arc1-03-reunion-raw.md` | 10,883 | dictation verbatim + provenance header (body verified byte-identical to the upload) |
+| `rewrite/source/reunion-ainz-draft-2026-12-04.md` | 10,301 | untouched provenance copy, sha unchanged |
+| `rewrite/chapter-arc1-03-reunion.md` | 13,672 | the mended manuscript, house format, sha `55adf8f7dd31…` |
+
+Arc I is not yet served from this file. `chapters/chapter-arc1-03.md` still serves Draft One's
+"The Pact" (9,696 B) until Ainz-sama declares the chapter closed.
+
+## 11.2 The mend — measured
+
+Punctuation-blind word delta against the dictation: **114 words touched of 1,857 (6.14 %)** —
+46 replaced, 36 inserted, 32 deleted; similarity **0.9586**. Tense (present), voice, sentence
+order and every beat are Ainz-sama's. Structure: **47 `<div>` open / 47 close**, 38
+`dialogue-block`s, 9 `thought-block`s.
+
+Orthography and grammar (mechanical): `Utghard`→**Uthgard** (×2) · `contigent`→**contingent** ·
+`sratches`→**scratches** (stray `bites` excised) · `looses`→**loses** · `mournfuly`→**mournfully** ·
+`int the crowd`→**in the crowd** · `it's breath`→**its breath** · `did not took`→**did not take** ·
+`raises as if possessed`→**rises** · `a hairs breath`→**a hair's breadth** · `disk`→**disc**,
+`jump in`→**jump on** · `like a meteor coming`→**like a meteor incoming** ·
+`as if it was crafted by gold`→**as if it were crafted in gold** · `tours on the legion`→**in the legion** ·
+`his forms all wrong`→**his forms are all wrong** · `everyone… look up`→**looks up** ·
+`all but the white firebirds who is flying`→**the white firebird, which is flying** ·
+`a three red colored, three blue colored and one white colored`→**three red, three blue, and one white** ·
+`Did they really called you that?`→**call** · `Whats`→**What's** · `its for your own safety`→**it's** ·
+`vex father`/`vexes father`→**Vex's father** (×3) · possessive apostrophes on *Ajani*, *emperor*,
+*father* throughout · run-ons divided, dialogue and thought lifted into blocks.
+
+Doctrine applied: **my Sun** capitalised as the emperor's epithet (7 instances, 0 lowercase);
+family and race names capitalised (0 lowercase `wengari`/`stripe paw`/`bright paw`/`shadow paw`);
+American spelling; no Latin prose; no meta-voice outside the provenance line.
+
+Four spoken lines were reworded or reordered at grammar level — declared here, not hidden:
+
+1. `"Im sure, I saw it with my own eyes, ive already dispatched a contigent my sun"` →
+   "I'm sure, my Sun. I saw it with my own eyes. I've already dispatched a contingent."
+2. `"remember son… strike at slightest opportunity"` → "…strike at **the** slightest opportunity."
+3. `"Did they really called you that?"` → "Did they really **call** you that?"
+4. `"he's twice their size My Sun"` → "**my Sun**. He's twice their size." — the address moved to
+   the sentence opening so the Stripe Paw's deference lands on the lord, not mid-breath.
+
+Word-choice completions, flagged rather than decided: `With a very Stern and Solemn` (a truncated
+line) → "in a very stern and solemn **voice**"; `'ROOTS!, VASHA!'` → a thought block
+*'Roots! Vasha!'*.
+
+## 11.3 Where the chapter REPAYS canon (measured, ranked)
+
+This is the most backward-referential chapter of Draft Two. Ten repayments, each verified against
+the served file:
+
+1. **Vasha's yearly watch.** ch1: "a spear-tall old Stripe Paw general is looking at every cub";
+   Solen: "*Every year is the same*." ch3, Kareth, tired: "Vasha makes a fuss every year chasing her
+   mysterious unbeatable recruit." The cliffhanger of ch2 is answered by the character ch1 built.
+2. **Solen.** ch1 fixes him as the young Bright Paw at Vasha's shoulder; ch3 uses him exactly so —
+   he is on duty with her at the gate, and he is the one who talks Malakai down. No species drift.
+3. **Malakai.** ch1: "*I saw the royal style! You can't fake that! He beat my tail so many times…
+   He saved my life. I need to repay him*." ch3: *'IT IS HIM!'* → *'I knew it!'*. The debt is called in.
+4. **Vex's father.** ch1: "not once did he use the royal style. He can't be the heir." ch3: "impossible
+   to fake — that's the true royal style", then "he's talented, but he's not royal". Six years of
+   being wrong, undone in one duel — and his daughter vindicated at the cost of his own thesis.
+5. **The whispered *Spear*.** ch2's guard shouts "Spear!" and Ajani asks why anyone would shout an
+   attack. ch3: the emperor "whispers a barely audible *Spear*". The register of real royalty, shown
+   not preached.
+6. **Green flame and roots.** ch1's whole search is for "a Bright Paw who used green flames on his
+   sword"; L'vat's father says "his journey must continue with his own **roots**." ch3's spear: green
+   flame hues, roots coiling incessantly on the shaft. Both halves of his inheritance on one weapon.
+7. **The desert-sun lesson.** ch1: "You must be like the desert sun: unflinching, unforgiving, yet
+   warm to all." ch3: Uthgard's aura is the oppressive desert sun, Ajani's is morning dew — and the
+   witnesses misread warmth as weakness. The chapter argues with his father's line, gently.
+8. **xhul.** ch2's guard sneers "this xhul" at Kira; ch3's flashback shows the same word thrown at
+   Kareth, and a five-year-old Ajani answering it the same way the adult does — "What did you call her?"
+   The cub beat and the gate beat are the same man.
+9. **Size.** ch1, Kareth: "he was the biggest of his generation by far." ch3, Kareth: "He's twice
+   their size… he practically cleaned the floor with their pelts."
+10. **Kira.** ch2's coin and the guards' wrath are quoted back verbatim in her plea over his body:
+    "he gave me all his coin, he got in trouble with the guards because of me". A cub repays him
+    before the Empire does.
+
+## 11.4 Conflicts and asks (numbered, one ruling each; nothing edited on my own authority)
+
+**F1 — Ajani has stripes. This one indicts a plate I forged tonight.** "He has stripes and a mane"
+(guard), "he does have stripes, I'm sorry Layla" (Uthgard). Draft One agrees: "Layla was a Stripe
+Paw." But the ch2 cover struck an hour ago, `chapter-arc1-02-v8.png`, shows him **entirely unmarked** —
+I forbade stripes under the Bright-Paw rule, and Layla's blood overrules me. **Ask: restrike ch2's
+cover as v9, tawny Bright Paw with Stripe Paws' stripes and the silver mane?** (ch1's plate shows
+Uthgard alone; unmarked there is correct and unaffected.)
+
+**F2 — the displaced chapter.** Draft One's ch3 "The Pact" is the *only* place in the corpus stating
+"Layla was a Stripe Paw" and how the pact binds the Tree. The new ch3 needs that ground but does not
+carry the scene. **Ask: does Draft Two bring the Pact beat on in ch4, or shall I harvest the
+Layla/pact paragraphs into the lore files before that scene is retired?** Nothing is retired yet.
+
+**F3 — "Roots!"** Exclamation of recognition, a legion call-sign, or the Deep's word for him? I have
+rendered it as his thought on seeing Vasha. **Ask: meaning, or keep as-is.**
+
+**F4 — the seven fire birds.** Three red, three blue, one white smaller than the rest; born from a
+single drop of his blood, which closes the wound. **Zero hits** in the style guide, the raw corpus and
+all 54 served chapters — wholly new, and the strongest power beat yet written for him. **Ask: ratify;
+give me the in-world name if one exists; and does the white bird remain his, still circling his head
+when the chapter ends?**
+
+**F5 — the star-shaped scar.** "Star-shaped" has **zero hits** across the 54 served chapters and the
+scroll: the mark itself is wholly new, and it is now the emperor's proof. **Ask: ratify, and confirm
+it is from the garden fall as the draft implies.** A word-care note while we are here: the scroll
+already owns **the Scar** as a landmark — Velarius's glassed crater, five kilometres, watched by the
+10th legion at the Sultan's family's coin, with villages clinging to its outer slopes (O79), named in
+published Arc VI ("should never have left the Scar"). A cub's star-shaped scar and that place are
+different things and do not contradict; they simply rhyme. **Ask: keep the rhyme (an omen-reader like
+Sylva could make something of it), or shall I call the mark a "star" something else — a *star-bloom*,
+a *star-burn* — so the two never tangle in a reader's mouth?**
+
+**F6 — "he did not take the strike."** I mended the verb only. I cannot tell whether "the strike" is
+a royal-line test of durability, the strike of the trial, or an idiom for "he never learned to take a
+hit". **Ask: the meaning, so the phrase can carry its weight.**
+
+**F7 — Kareth's title.** The scroll fixes two advisors — a Motted Paw (Sylva) and a black-scale
+Pyrinae (Nefere); ch1 makes Kareth a fifth-legion veteran now tutor of the Ludus. Draft says "Kareth,
+his most trusted advisor", and the guard calls him "my general". **Ask: keep it (the informality of
+thirty years' friendship is lovely) or bend to "his oldest friend"?**
+
+**F8 — "leader of the legions of his generation."** The scroll makes Shadow Paws scouts, not line
+commanders. **Ask: ratify as pre-eminence over the scout cadres of a generation, or soften?**
+
+**F9 — Nefere's rock disc.** Sorcery is hers by right of ch1 ("personally trained two emperors and
+several heirs in sorcery"), but a conjured flying disc is a new Pyrinae working. **Ask: ratify, or
+restage (aura-levitated stone, a courier skiff)?**
+
+**F10 — the title.** "Reunion" sits one shelf away from "Reunion at the Gates". His word stands
+unless he rules. If he wants distance: **"The Sun of the Wengari"**, **"Morning Dew"**, **"Seven
+Birds"**, **"He Did Not Take the Strike"**.
+
+**F11 — Kira's "Please, please, let me go."** Nothing in the text holds her; Vasha never touches her.
+**Ask: who is she pleading with, or is the ambiguity wanted?**
+
+**F12 — "the whole city can be seen from the palace."** New civic fact, and a good one — the emperor
+finding the crowd with his own eyes instead of a report. **Ask: record it in the Styxian place file?**
+
+**F13 — Uthgard's almost-useless paw.** ch1 planted it as his one shame. Here he seizes a guard by the
+throat, twirls a gold-deep spear and lifts Ajani overhead with one hand. **Ask: shall the duel show
+him favouring the right paw — a detail the veterans would read, and which would make the exile
+decision cost him something? Nothing was changed.**
+
+**F14 — asks this chapter CLOSES.** The open item "the spear-tall Stripe Paw at the cliffhanger:
+Vasha or Malakai" is **settled: Vasha** — and she was already canon as a spear-tall old Stripe Paw
+general in ch1, so nothing had to be invented to close it.
+
+## 11.5 New canon this chapter mints on ratification
+
+Stripes and mane on Ajani (hybrid of the Bright and Stripe lines) · the seven fire birds and the
+blood that heals · the star scar as the mark of recognition · aura that reads as morning dew rather
+than the desert sun · conjuring named by whisper · the palace overlooking all of Styxian · the
+proclamation formula "THE SUN OF THE WENGARI IS BEFORE YOU — KNEEL" · a Bright Paw contingent at the
+east gates · xhul used against a Shadow Paw veteran (agrees with ch2's use against Kira).
+
+## 11.6 Verification
+
+Structure 47/47 divs; leakage gates 0 (no meta-voice in prose, no Earth terms, no `[DRAFT]` markers,
+0 raw-typo remnants, 0 lowercase race names); 41/41 quoted spans of the dictation present in the
+mended text, 4 of them reworded at grammar level and itemised in §11.2; 1,865 → 1,859 words of prose
+(the delta is 14 words of attribution absorbed into the block markup). Draft One's ch3 untouched;
+`chapters/` untouched; server not restarted; no commit yet.
+
+## 11.7 What awaits the word
+
+Publication of `chapter-arc1-03-reunion.md` → `chapters/chapter-arc1-03.md` when the chapter is
+declared closed · a cover for ch3 (the duel at the gate is the obvious plate: two spears, a kneeling
+city, seven birds — but that is Ainz-sama's call, and it waits on F1) · the ch2 restrike if F1 says
+stripes · and the nine older asks of §A24.7 and §10.5, unchanged.
+
+---
+
+# PART 12 — Chapter 4 "The Missing Heir": intake, mending, canon review (2026-12-04)
+
+## 12.1 Intake
+
+Dictated in the console: "chapter 4 in full", the text wrapped in `<` `>` (chat markers, not prose).
+5,891 B, 1,115 words, 60 lines. First line, "The Missing Heir", is his title. One artifact preserved
+rather than silently repaired: the line beginning "Father, what was that?!" was dictated **without its
+closing quotation mark** — kept that way in the raw file, closed in the mend.
+
+| file | bytes | role |
+|---|---|---|
+| `rewrite/chapter-arc1-04-the-missing-heir-raw.md` | 6,406 | dictation verbatim + provenance header |
+| `rewrite/chapter-arc1-04-the-missing-heir.md` | 8,211 | the mended manuscript, sha `29ee925dad47` |
+
+Draft One's served `chapters/chapter-arc1-04.md` ("The Styx", **9,406 B**, timestamp 04/09 10:35) is
+untouched; the server was not restarted; no commit. *(An earlier note of mine gave 5,567 B for that
+file, taken from a stale directory list rather than a measurement — superseded here.)*
+
+## 12.2 The mend — measured
+
+Punctuation-blind, markup stripped: **89 words touched of 1,101 (8.08 %)**, similarity **0.9424**
+(53 replaced / 19 inserted / 17 deleted). Present tense, voice, order and every beat are his.
+Structure **31 `<div>` / 31**, 29 `dialogue-block`s + 2 `thought-block`s. Quoted spans: **29 — 23 kept
+word-for-word, 6 reworded at grammar level**, listed rather than buried:
+
+1. "Do you also believe he is an **imposter**?" → **impostor** (American house spelling).
+2. "This son greets, **Utghard the IX**, the light that shines over all of the **empire**" →
+   "This son greets **Uthgard the Ninth**… over all of the **Empire**" — regnal form per §12.4 H10.
+3. Raja's city order — one 60-word run-on divided into five sentences; no word changed but the stops.
+4. Malakai's order — same treatment; "I said quick!" kept exactly.
+5. "this probably the emperor **wanning** already he cant recognize his kin" → "This is probably the
+   emperor waning already; he can't recognize his kin anymore."
+6. "as much chance of being emperor as **of me being** a Veylar in disguise" → "as **I do of being** a
+   Veylar in disguise."
+
+Orthography: `Utghard`→**Uthgard** (×4) · `XHILVAS`→**Xhilva's** · `besides vex`→beside Vex ·
+`se`→see · `dimmish`→diminish · `Prescence`→presence · `procesion`→procession (×3) ·
+`scorted`→escorted · `pratically`→practically · `shots her a glare`→**shoots** her a glare ·
+`doesnt/does not` · `todays`→today's · `cant`→can't · `Ajanis`→Ajani's · `wanning`→waning ·
+`latter`→later · `imposter`→impostor · capitalisation restored on Wengari, Bright Paw, Veylar, Xhilva,
+Empire, and the epithet **my Sun** (4 instances, 0 lowercase).
+
+**Two slips of my own, caught by my own gate and corrected before this line:** I first wrote
+*recognise* and *demeanour* — British — where the house rule is American. Both now read
+*recognize* / *demeanor*; the British-spelling gate stands at 0.
+
+## 12.3 Where it REPAYS — all verified `True` against the served files
+
+1. **Raja is the "older Shadow Paw."** Ch1/ch2 never name him — he is "the older Shadow Paw", Vex's
+   master. Ch4 names him and promotes him, and his ch1 line — *"Xhilva wants him found; they are sure
+   he is the heir"* — is now explained rather than asserted: Xhilva's Claw is in the capital because
+   Xhilva sent its Claw.
+2. **Terror and contempt share one root.** Ch2's slur *"this xhul"* was formed on **Xhilva** (scroll
+   §A25). Ch4's crowd screams *"IT'S XHILVA'S CLAW! WE'RE ALL DEAD!!"* — the same city-name that
+   Bright Paw guards sneer is the thing that frightens them to the bone. One root, two registers, no
+   new word needed.
+3. **Vasha's evidence is ch1's evidence.** Ch1: *"What mirage kills ten fire beetles that could level a
+   garrison??"* Ch4: *"he defeated ten fire beetles single-handedly. I've only seen that done twice, my
+   Sun — one was him, and one was you."* The boast that began the search becomes testimony, and she
+   lands it by ranking him only above the emperor.
+4. **Kareth's stance.** Ch1: *"Did I not train that cub enough? … He never lost a spar."* Ch4: *"This is
+   the cub I trained. I would recognize his stance anywhere."*
+5. **Nefere's law of the decorated spear.** Ch3's roots coiling on the shaft becomes jurisprudence:
+   *"His spear moved — only those who master light sorcery can decorate their spears."* Consistent with
+   the scroll's Royal Style (four hard-light weapons, conjured at will).
+6. **Sylva's cruelty is intimate, and I verified why.** The ch1 thought *"Thirteen years. I wasted
+   thirteen years rearing that cub"* belongs to **Sylva** (`chapter-arc1-01.md`, the thought-block
+   after Kareth's). So the advisor who calls his body "full of scars and unclean" is the one who reared
+   him for thirteen years — and the scars she despises are the ones ch1's Vasha named: *"you can't hide
+   those bite scars… And also his hinds!"* plus L'vat's memory of *"a large gash in his chest."*
+7. **"The emperor waning already."** Ch1: *"You're waning, and the Empire needs an heir."* Ch4 turns the
+   court's private diagnosis into a public insult hurled at the throne itself.
+8. **"He can't recognize his kin anymore."** The whole premise of ch1's search — a Bright Paw with green
+   flames — denied in six words by the spear elder.
+9. **Vex: "Now you believe me?"** Ch2: *"HE IS THE HEIR! I WAS RIGHT."* Six years of being called wrong,
+   settled by her father's shaking paws.
+10. **Malakai pays.** Ch1: *"He saved my life. I need to repay him."* Ch4: he moves the caravan relay
+    before anyone else in the empire knows — the debt worked off at the speed of the road.
+11. **His size betrays him in public.** Ch1: *"the biggest of his generation by far."* Ch4: *"everyone
+    sees Ajani's head above the crowd"* — the same body that hid in a mercenary company now cannot pass
+    through its capital unseen.
+12. **The elder scene is the scroll's own council, drawn exactly.** *"The council of elders of the Bright
+    Paws is composed of the elders of each of the four branch families… 'The Spear Wielders', 'The Saber
+    Strikers', 'The Staff Masters' and 'The Sword Saints'"*, and — perfectly — *"The current council
+    openly dislikes Ajani, but it is powerless to stop him because he has the backing of the other
+    families. That does not stop the council from plotting."* Four elders, four houses, one informal
+    meeting: that is the guide's plotting council walking onto the page.
+13. **Kira, escalated.** Ch3 she throws her small body over his; ch4 she beats him awake and he thanks
+    her in front of the empire — and the emperor takes her with him, which no one has yet explained.
+
+## 12.4 Conflicts and asks (H-series; nothing edited on my own authority)
+
+**H1 — the weapon ceiling is broken, twice, on purpose or not.** Scroll: *"The others are able to
+manifest only one or two of the weapons."* Ch1 (served, Nefere): the nephew *"might be able to display
+three out of the four."* Ch4: the staff elder says her son *"has mastery over three out of the four
+forms."* Three breaches the scroll's ceiling. **Proposed resolution (ask to ratify):** one or two as
+the rule, three unheard-of since the splintering — which is precisely why a claim to three reads as a
+claim to the throne, and why the council is arguing in a chamber instead of at the gates.
+
+**H2 — the nephew IS the staff elder's son?** Ch1's "your nephew" and ch4's "my son… three out of the
+four… today's ceremony… his rightful place at the top" fit one Wengari, not two. If so: through which
+of Uthgard's siblings does he stand (the Staff Masters married into the royal line?), and shall I name
+him? If not, there are two rivals both claiming three-of-four and the ceremony must separate them.
+
+**H3 — which ceremony is "today's"?** Lisistrata expects today's ceremony to crown her son's case. The
+scroll's daily rite is the four pillars lighting in the late afternoon (my §A24 note), and Draft One's
+ch5 is titled "The Four Pillars". Raja meanwhile demands elders in the city **before midday**, and the
+procession crosses the city in **three incense sticks**. Ask: is today's ceremony the daily pillar-rite
+(interrupted by the prince's return), or a separate named rite? This sets the clock for ch5.
+
+**H4 — the elder name-knot (derived from your attributions; please confirm).** As dictated: the **sword**
+elder speaks first and addresses *"Augustus"*; the **spear** elder answers and addresses *"Aurelius"*;
+the **staff** elder (female) is addressed as *"Lisistrata"*; the **saber** elder is never named. So the
+consistent reading is **Aurelius = sword, Augustus = spear, Lisistrata = staff, saber elder unnamed**.
+Self-consistent, but the cross-addressing is easy to misread. Ask: (a) keep exactly as dictated, (b) add
+house tags ("says the elder of the Sword Saints") for clarity, and (c) name the saber elder?
+
+**H5 — "only letting the mark see you when you're about to end it."** No hits anywhere as an office. The
+natural reading is gorgeous: the Claw reveals itself only to the one it is about to kill. But `world.md`
+uses *"the one who bears the mark"* for the Convergence-Touched, so the phrase has two owners. Ask:
+confirm the meaning, and whether **the Mark** is a Xhilva office or an idiom of the Claw.
+
+**H6 — "Forget the contract."** Zero hits in guide, corpus and lore. Vex's indenture to her father in the
+legions? Her contract with Xhilva? Her bargain to keep hunting the heir? Ask, then I can record it.
+
+**H7 — Xhilva's Claw.** New office, kept exactly as dictated. One Claw at a time, or a rank with several
+holders? And does Raja hold it while posing as a legion drill-master (which is how ch1/ch2 present him)?
+
+**H8 — "take my firefoot."** Canon supports the animal handsomely (bestiary: *"Mount of the Caravan —
+Fire Feet"*, Stripe Paw-bred since the Third Tyrant, sure-footed, worked as one, *"shared the fire feet's
+breath on cold desert nights"*), but the house form is the plural collective **fire feet**. I rendered the
+singular as **"fire foot"** (two words). Ask: confirm, or restore your one-word **firefoot** as the
+Stripe Paws' own term for a road beast?
+
+**H9 — the caravans he calls are identifiable, and one old ask of mine closes.** The scroll ranks them
+biggest to smallest: 1 Red fire · 2 Violet Haze · 3 golden March · **4 Green Flower** · **5 White Eggs** ·
+**6 Purple Stings** · 7 Yellow Tongues · 8 Silver Ribbon · 9 Black Death · 10 Pink Peach · 11 Ochre Smoke ·
+12 Blue Shell. So "the fifth and the fourth" are **The White Eggs** and **The Green Flower** — the two
+ranks directly above Malakai's own. This **closes my §A24.7 pending ask**: the scroll itself places **The
+Purple Stings** sixth, so Malakai's caravan name stands confirmed. **New erratum, though: the scroll says
+thirteen caravans and lists twelve.** Ask: supply the thirteenth name, or amend the count to twelve?
+
+**H10 — regnal form.** Served canon writes **Uthgard IX** everywhere; the scroll counts the dynasty as
+*"Uthgard the Second through Uthgard the Ninth"*; Draft One's proclamation says *"son of Uthgard the
+Ninth."* I split the usage — dynastic words in formal speech, numerals in narration. Ask: confirm the
+split, or make both IX.
+
+**H11 — Layla vs Lyra.** The scroll's own sentence has *"his father having refused to have more heirs out
+of love for his wife, **Lyra**"*; Draft One and ch3 both say **Layla**. I keep Layla. Ask: leave a
+one-word correction in the scroll's Appendix A (I will not touch the guide body unbidden).
+
+**H12 — the doubled palace order (continuity).** Ch3 already has Uthgard say *"Take him to the palace."*
+Ch4 ends with *"TAKE THEM BOTH TO THE PALACE NOW!"* It reads — the first order was given while he held
+the cub, and the contingent arrives only on ch3's last line, so nobody was there to obey — but if you
+want it sealed, one clause would do it: *"He had given the order once already; this time someone could
+hear it."* Ask: keep as dictated, or add the clause?
+
+**H13 — "plexus."** Zero hits in the corpus; an anatomism from our world. Kept as dictated. Alternatives
+if you want it home-grown: *"the soft pit beneath his ribs"*, *"the nest of nerves under his breastbone"*.
+
+**H14 — the shoulder-to-hip wound.** Ch1 gives bite-scars on the arms and hinds, and L'vat's memory of a
+large gash in his chest. Is the deep shoulder-to-hip scar the Black Fire Tide Wolf's work seen from a new
+angle, or a harvest of the six years? Ask — it decides whether the reveal is one wound remembered or a
+chapter of wounds implied.
+
+**H15 — "three incense sticks."** A new unit of time; the corpus has only *fortnight*, *sundown*,
+*midday*, *half a day*. Ask: ratify the incense-stick as Styxian civic time, and how long is one? The
+procession crosses the city in three, while Raja's word is "before midday" — I can align them once you
+set the length.
+
+**H16 — the title.** "The Missing Heir" now sits on a shelf with *The Prodigal Son · Reunion at the Gates
+· Reunion · The Missing Heir* — and one word ("The Missing") is already used for a scene in Arc VII.
+No in-world clash. Your word stands unless you rule otherwise.
+
+**H17 — the formal formula.** *"This son greets Uthgard the Ninth, the light that shines over all of the
+Empire, the Sun who watches over all, Emperor of the Wengari and my father."* First time Ajani names
+Uthgard as **my father** in public, and the first time he kneels to him at all. Ask: ratify as the cub's
+formal self-address before the emperor, and record the formula in the guide's Language Style note?
+
+## 12.5 New canon minted on ratification
+
+**Xhilva's Claw** (office; its dread; "the mark" idiom) · **Raja** named, and Vex's father confirmed as
+Xhilva's agent in the legions · **the contract** (unnamed, load-bearing) · the Stripe Paws' rising-signal
+***"The sun is setting, a new sun will rise"*** · caravan ranks 4 and 5 identified in action · a **fire
+foot** as a courier beast · the **Bright Paw council of elders in session**, with Aurelius (sword),
+Augustus (spear), Lisistrata (staff) named and a rival candidate — the staff elder's son, three-of-four —
+with a ceremony today · Ajani's **scar map** (shoulder to hip) shown to the city · **incense-stick** time
+· Sylva's training failing her in public and the emperor silencing her with a glare · Xhilva committing
+itself openly, which Vex calls *announcing our presence before time*.
+
+## 12.6 Verification
+
+Structure 31/31 divs; all leakage gates **0** (raw-typo remnants, lowercase race/family names, British
+spellings, Earth terms, meta-voice, script-dash dialogue); doctrine counts clean (Empire 2/0 lower,
+my Sun 4/0 lower, Xhilva 2, no numeral regnal in speech); 29 quoted spans — 23 untouched, 6 itemised;
+16 repayment probes all `True`; Draft One's ch4 untouched; server not restarted; no commit.
+
+## 12.7 What awaits the word
+
+Publication of `chapter-arc1-04-the-missing-heir.md` → `chapters/chapter-arc1-04.md` at chapter close ·
+a cover, if you want one: the obvious plate is the **strip and the kneel** — rags down, the city seeing
+the scars and the stripes, the prince on one knee before an emperor who will not flinch, two advisors
+already turning to strike. Note that plate is **gated by F1** (the stripes ruling of Part 11, still
+unanswered, and this chapter raises it again: the whole city now sees his body). · and the older opens:
+H1–H17, F1–F13, §A24.7, §10.5, the cover verdicts on `arc1-01-v6`/`arc1-02-v8`, and the GitHub 403.
+
+---
+
+# PART 13 — CHAPTERS 3 AND 4 PUBLISHED (2026-12-04)
+
+## 13.1 Why the shelf still showed Draft One
+
+Ainz-sama asked why the site had not changed. The probe answered without favour: it was **my** gate, not
+the server's. `/api/chapters` still reported ch3 **The Pact** and ch4 **The Styx**, and the served files on
+disk were the untouched Draft One pair — `chapter-arc1-03.md` 9,835 B sha `f30fc1679959` and
+`chapter-arc1-04.md` 9,406 B sha `246721c9b132`, both last written 2026-09-04 10:35. My mends sat whole and
+unwired in `rewrite/` because §11.7 and §12.7 each withheld publication for the word. No cache was guilty:
+the chapter endpoints answer `Cache-Control: no-store, no-cache, must-revalidate, max-age=0` with `Pragma:
+no-cache`, so a browser could not have been holding the old text. Recorded so the lesson survives: **an
+unwired mend is an unpublished chapter, however verified its file is.**
+
+## 13.2 The publish (house pattern, Draft One preserved)
+
+Backed up first, then wrote, then proved — in that order.
+
+| Step | Evidence |
+|---|---|
+| Draft One preserved | `rewrite/source/chapter-arc1-03-draft-one-served.md` (9,835 B sha `f30fc1679959`) and `…arc1-04-draft-one-served.md` (9,406 B sha `246721c9b132`) — byte-identical to the bytes being replaced |
+| Provenance note stripped | Published files carry **no** italic DRAFT TWO line — verified against the two already-published chapters, whose heads are `## Chapter N: Title` then prose, and no served chapter contains the string `DRAFT TWO` |
+| ch3 published | `chapters/chapter-arc1-03.md` → **13,438 B sha `4f5112aee75b`**, H2 `## Chapter 3: Reunion`, divs **47/47** |
+| ch4 published | `chapters/chapter-arc1-04.md` → **7,986 B sha `178b55adecec`**, H2 `## Chapter 4: The Missing Heir`, divs **31/31** |
+| Live ch3 | `GET /api/chapter/arc1-ch03` → 13,905 B rendered: `Reunion` present, `The Pact` **absent**, no `DRAFT TWO`, prose marker `Kira` present |
+| Live ch4 | `GET /api/chapter/arc1-ch04` → 8,216 B rendered: `The Missing Heir` present, `The Styx` **absent**, no `DRAFT TWO`, prose marker `XHILVA` present |
+| Live shelf | `/api/chapters` now reads: ch1 The Prodigal Son · ch2 Reunion at the Gates · **ch3 Reunion** · **ch4 The Missing Heir** · ch5 The Four Pillars · ch6 The Passing |
+| Whole library | `/api/health` → `status ok`, arcs 7, **chapters 54** — no spine lost, no duplicate minted |
+| Server | **not restarted**; the endpoints re-read from disk, as the file convention promises |
+
+The byte drop from the mend file (13,672 → 13,438 and 8,211 → 7,986) is exactly the removed italic
+provenance line plus its blank — the story body is unchanged in the published copy.
+
+## 13.3 The sense I could not close
+
+I opened the shelf in the browser and it paints — seven Ajani volumes plus the five unwritten racks and the
+veil reading *"The shelf waits — choose a volume to open its chronicle."* My synthetic click dispatched (the
+`Arc I` volume resolved to one node, bbox 942×122 60×176) and the accessibility tree grew hidden nodes
+`The Missing Heir` and `Loading The Missing Heir…`, which proves the reader is wired to the new title — but
+the drawer never rendered a page for me, and `?section=story&chapter=arc1-ch03` is still not a route. So:
+**the text is proved live over HTTP and the shelf title is proved in the DOM; the painted page is not proved
+by my own eyes.** Ainz-sama's browser is the eye for that. The old opens stand: H1–H17, F1–F13, the F1
+stripes ruling that gates the ch4 plate, the cover verdicts on `arc1-01-v6`/`arc1-02-v8`, and the GitHub 403.

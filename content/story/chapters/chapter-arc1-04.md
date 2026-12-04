@@ -1,123 +1,201 @@
-## Chapter 4: The Styx
+## Chapter 4: The Missing Heir
 
-*It's just as L'vat described: the spiral stair, the faint lights... the air gets thinner... if I hadn't lived with them for a year I think I would have fainted by now. Here is the message, just where said it would be. "To my heir, if you are reading this, then you know, our blood is cursed, everyone who came before you and surely everyone who will come after has succumbed to the curse, there is only one way out, in." For the whiskers of Uthgard! Did the first need to be so cryptic as well? There's something... some noise... a voice?*
-
-
-The air thickened as Ajani descended, the faint green luminescence pulsing in rhythm with something deep beneath the rock. The voice—if it was a voice—seemed to come from everywhere and nowhere at once. Not words, not yet. More like the echo of words, the memory of a sound that had been spoken long ago and was only now reaching the surface.
-
-
-And then, ahead, the passage opened into a vast underground chamber. The ceiling soared into darkness. The walls were lined with the roots of the Kyre Tree—not the delicate flowers of the surface, but thick, gnarled trunks that pulsed with that pale green light. They twisted through the rock like serpents, converging at the chamber's center.
-
-
-There, suspended in a web of roots, hung a single blossom. It was enormous, easily the size of a Wengari, its petals closed tightly around something at its core. The light pulsed from within it, slow and rhythmic, like a heartbeat.
-
-
-The voice came again, clearer now. It did not speak in words. It spoke in images, in sensations, in memories that were not Ajani's own. He saw the Lightbringer standing in this very chamber, his hands raised, his face illuminated by the same green glow. He felt the weight of the pact being forged, the Tree's hunger pressing against the Lightbringer's will, the delicate balance of a bargain that had held for three thousand years.
-
-
-And then the image shifted. He saw the pact fraying. The roots withering. The gardens above crumbling to dust. The city screaming. The desert swallowing everything.
-
-
-The blossom at the chamber's center began to open.
-
-
-*Ok... here it goes. Press the palm to the flower and speak, just like in the marshes.*
+Raja, Vex's father, is the first to react. One moment he is beside Vex; the next he is standing before Uthgard, kneeling. Someone in the crowd says,
 
 <div class="dialogue-block">
-<p class="speech-line">"I am Ajani Brightmane, first of my name, Heir to the light that burns the shadow, Son of Layla, bearer of the pact... Chosen by the Deep."</p>
+<p class="speech-line">"IT'S XHILVA'S CLAW! WE'RE ALL DEAD!!"</p>
 </div>
 
-
-The blossom's petals unfurled with a sound like old leather stretching, revealing not a stamen or pistil, but a pool of viscous, amber fluid suspended in the heart of the flower. The liquid rippled at Ajani's words, and the green light in the chamber sharpened, intensified, as if the entire root network had turned its attention toward this single point.
-
-
-The voice came again—but now it was not images. It was words, dragged from some ancient depth, shaped by a consciousness that had been patient for millennia.
-
-
-*"Ajani Brightmane. First of your name. Heir to the light. Son of Layla. Bearer of the pact. Chosen by the Deep."*
-
-
-The words hung in the air, repeated back to him in a voice that was not a voice—a resonance that vibrated through the roots, through the stone, through his very bones.
-
-
-*"The Deep has not chosen a Bright Paw since the Lightbringer. The Laments do not walk for kings. They walk for White Dawns. They walk for endings. They walk for beginnings. You are both."*
-
-
-The amber pool rippled again, and an image formed on its surface. Ajani saw himself—not as he was now, but as he might become. He stood in the arena above, the Four Pillars blazing around him. The gathered races knelt. The Lament bowed its head. And behind him, a shadow loomed—a vast, indistinct shape — the Tree, perhaps, or something else entirely.
-
-
-*"The pact was never a bargain of equals. The Lightbringer understood this. He came to me not as a servant, but as a partner. He offered me something no king since has dared to offer. He offered me his life—not in tribute, not in tithe, but in risk. He staked his existence against the survival of his people. And I accepted."*
-
-
-The image shifted. Ajani saw Uthgar Lightbringer pressing his palm to the very pool that now held his reflection, saw the amber liquid climb up his arm, saw the Tyant's face contort with pain and determination as the pact was sealed.
-
-
-*"Every king since has paid the tithe. Every king since has kept the rituals. But none have offered what the Lightbringer offered. None have been what the Lightbringer was. The White Dawn comes, and the White Dawn goes, and the pact wears thin. Your father—Uthgard Ninth—has kept the gardens alive with his own life-force, bleeding himself into the soil year after year. He is a good king. He is not a White Dawn. And he is dying."*
-
-
-The blossom leaned closer. The amber pool rippled — impatience, curiosity, hunger; the Deep does not name its moods.
-
-
-*"But you, Son of Layla, Chosen by the Deep—you are what the Lightbringer was. The first true White Dawn to walk this desert in three thousand years. The pact can be renewed. The gardens can bloom for another age. The city can stand. But the price..."*
-
-
-The pool grew still.
-
-
-*"The price is not Styx feathers. The price is not the Four Pillars. The price is what the Lightbringer paid: a life willingly given, bound to the Tree, risked against the hunger of the desert. I will not compel you. The pact was built on choice, and choice must be freely made. But know this: if you refuse, the gardens will wither within a generation. The wells will run dry within two. And the city—the glorious city your mother gave her life to give you—will be dust within three."*
-
-
-The blossom drew back slightly, and the voice grew softer, almost gentle.
-
-
-*"What do you offer, Ajani Brightmane? What do you stake against the survival of your people?"*
-
+The crowd looks at one another, panicking. Then Uthgard speaks.
 
 <div class="dialogue-block">
-<p class="speech-line">"I am not Uthgard, I am Ajani, and I know what you are and what you are not, as much as I know what I am and what I am not, I will not make the mistakes Uthgard made, I do not offer my life, I offer prosperity, the Deep wishes for a corridor spanning from the marshes to the desert a stable highway for his Lament to pass and thrive. We the Wengari, the heirs of two White Dawns are the only ones strong enough to accomplish this, I offer you the chance to live beyond the desert, to see new things, to taste new things, you have felt it, the Deep dwells within me, He wishes to speak"</p>
+<p class="speech-line">"Raja, what is Xhilva's Claw doing in my capital?"</p>
 </div>
 
+Raja looks up, paws raised, and says,
 
-The Tree was silent.
+<div class="dialogue-block">
+<p class="speech-line">"My Sun, I must protect you from yourself. He can't be your heir; his aura is wrong. I am sure of it,"</p>
+</div>
 
+then drops his gaze again, quickly. Sylva walks calmly next to Raja and kneels as well.
 
-The amber pool stilled. The green luminescence that pulsed through the roots dimmed, then brightened, then dimmed again—a slow cycle: breathing, or thinking, or both. The great blossom hung motionless, its petals half-open, its attention fixed entirely on the young Wengari who stood before it.
+<div class="dialogue-block">
+<p class="speech-line">"My Sun, he is right. Look at him — his body is full of scars, and unclean. What prince of the Wengari would allow his body to be in this state?"</p>
+</div>
 
+Uthgard looks back to Nefere and Kareth and asks,
 
-*"You do not offer your life."*
+<div class="dialogue-block">
+<p class="speech-line">"Do you also believe he is an impostor?"</p>
+</div>
 
+Kareth speaks loudly.
 
-The words came slowly, as if the Tree were tasting each one, turning it over in a consciousness so ancient that the concept of a mortal refusing to kneel was almost incomprehensible.
+<div class="dialogue-block">
+<p class="speech-line">"No. This is the cub I trained. I would recognize his stance anywhere. He might have gotten sloppy, but it is clear as day."</p>
+</div>
 
+Nefere then speaks.
 
-*"You offer... a road."*
+<div class="dialogue-block">
+<p class="speech-line">"Only royal blood would be able to do what he did. His spear moved — only those who master light sorcery can decorate their spears."</p>
+</div>
 
+Vasha finally stands up and says,
 
-The roots shifted. Somewhere deep in the rock, stone ground against stone as the Tree rearranged itself, considering. The amber pool rippled, and a new image formed—the Flickermarch, its toxic soil and its wandering Laments, the Mycelial Deep humming beneath. Then the image pulled back, showing the vast distance between the March and the desert, the Rune-Belt lying between them like a green barrier.
+<div class="dialogue-block">
+<p class="speech-line">"I'm not sure about royal blood or whatever, but he defeated ten fire beetles single-handedly. I've only seen that done twice, my Sun — one was him, and one was you."</p>
+</div>
 
+While all that is happening, Kira keeps hitting Ajani.
 
-*"The Deep. You speak for the Deep. You—a Wengari, a Bright Paw, a creature of the sun—carry the Deep within you. The Laments do not choose lightly. They have not chosen at all since the Lightbringer broke the pact. And now they choose you."*
+<div class="dialogue-block">
+<p class="speech-line">"Wake up! Wake up! They're going to kill you!!!"</p>
+</div>
 
+Ajani groans and sits, while everyone looks, and Uthgard thinks,
 
-The blossom leaned closer. The amber pool reflected Ajani's face, his golden mane, his mother's eyes.
+<div class="thought-block">
+*'I hit him with my full force. He should have broken ribs — how is he getting up?'*
+</div>
 
+He gently places Kira on his knees and says,
 
-*"The Lightbringer came to me as a partner. He offered me his life, and I took it—not as a tithe, not as a meal, but as a bond. For three thousand years, that bond held. His descendants paid the tithe. They kept the rituals. But they did not partner with me. They did not speak to me as equals. They spoke to me as supplicants, as servants, as priests before an altar. And I..."*
+<div class="dialogue-block">
+<p class="speech-line">"I heard it all. Thank you for being on my side,"</p>
+</div>
 
+as he gently rubs her fur. Then he stands and takes off all of his rags, so everyone can see his body. It is full of scars everywhere, and a deep wound that travels all the way from his shoulder to the base of his hip — but it does not diminish his regal stance in any way.
 
-The voice grew quieter, almost contemplative.
+It is as if his whole demeanor has changed, and for the first time everyone in the crowd believes he might be the heir.
 
+He then kneels and speaks.
 
-*"I do not desire worship. I am not a god. I am old. I am patient. I am hungry. And I am lonely."*
+<div class="dialogue-block">
+<p class="speech-line">"This son greets Uthgard the Ninth, the light that shines over all of the Empire, the Sun who watches over all, Emperor of the Wengari and my father."</p>
+</div>
 
+Uthgard doesn't show any visible sign, but both Sylva and Raja are incensed. They turn immediately and aim for the kill, shouting in unison,
 
-The word hung in the air, strange and unexpected. Lonely. The Kyre Tree, the ancient horror of the desert, the hunger beneath the sand—lonely.
+<div class="dialogue-block">
+<p class="speech-line">"LIAR!"</p>
+</div>
 
+Ajani appears to do the same thing Raja did moments ago: one second he is kneeling, the next he is three paces away. Then he says, between his teeth, with clear rage but measured words,
 
-*"The Deep speaks to its children. The Sea Marsh sings to the Auruchs. The Abyssal Heart dreams with the Veylar. But I... I have only the Wengari. And the Wengari do not speak to me. They fear me. They feed me. They use my gifts and call it their glory. The Lightbringer was the last to speak to me as you are speaking now. The last to look upon me and see not a god or a monster, but a being. A partner."*
+<div class="dialogue-block">
+<p class="speech-line">"I'm talking with my father here. Please don't ruin this for me."</p>
+</div>
 
+In this moment his aura feels just like Uthgard's before the lunge, and everyone notices it. Raja feels his feet fail him and his blood turn to ice as he thinks,
 
-The roots trembled. The amber pool shimmered.
+<div class="thought-block">
+*'Was I wrong?'*
+</div>
 
+Sylva, on the other hand, only gets more incensed. She forgets her own training and shouts,
 
-*"You offer me a corridor. A road through the Rune-Belt. A way to extend my roots beyond this desert, to taste new soil, to feel the sun on leaves that grow in another land. You offer me... expansion. Growth. Change. These are things I have not known since the Lightbringer vanished."*
+<div class="dialogue-block">
+<p class="speech-line">"How dare you, you insolent vagrant!"</p>
+</div>
+
+and immediately follows up with a charge. Ajani sighs and lets her hit him; she lands a square blow to his plexus. He takes the hit in full and says, with visible effort,
+
+<div class="dialogue-block">
+<p class="speech-line">"May I speak now?"</p>
+</div>
+
+Uthgard yells,
+
+<div class="dialogue-block">
+<p class="speech-line">"ENOUGH! TAKE THEM BOTH TO THE PALACE NOW!"</p>
+</div>
+
+signalling Ajani and Kira.
+
+The guards seize them, and Ajani says to Kira,
+
+<div class="dialogue-block">
+<p class="speech-line">"Don't worry. It will be fine,"</p>
+</div>
+
+as they are escorted by the guards, who are very careful not to touch either. The emperor and his advisors follow them, leaving the crowd behind. As soon as they are out of sight, Vex rushes to her father. She says hurriedly,
+
+<div class="dialogue-block">
+<p class="speech-line">"Father, what was that?! You announced our presence before time! What happened to only letting the mark see you when you're about to end it!?"</p>
+</div>
+
+Raja, still in a daze, says, visibly shaken,
+
+<div class="dialogue-block">
+<p class="speech-line">"I was wrong... I raised my hand against the heir."</p>
+</div>
+
+Vex can't help but gloat as she says,
+
+<div class="dialogue-block">
+<p class="speech-line">"Now you believe me?"</p>
+</div>
+
+He looks at her, then recovers quickly and says,
+
+<div class="dialogue-block">
+<p class="speech-line">"Forget the contract. Quickly — go to every single member in the city. They must send word to Xhilva and any other elder in range. They need to be here before midday, and the rest before this is known in the Empire. The prince is back! He will need us. Quickly!"</p>
+</div>
+
+Then he vanishes, leaving her standing alone. She recovers her bearings after a few seconds and vanishes as well.
+
+In the crowd, Malakai grabs one of his aides by the clothes and says,
+
+<div class="dialogue-block">
+<p class="speech-line">"Quick. Listen to me and relay my words exactly as spoken to every caravan in range: 'The sun is setting, a new sun will rise.' Repeat it to me!"</p>
+</div>
+
+The aide, shaken, repeats the words. Malakai then says,
+
+<div class="dialogue-block">
+<p class="speech-line">"What are you still doing here?! I said quick! The fifth and the fourth are half a day away! Take my fire foot — they need to be here in full before sundown!"</p>
+</div>
+
+While the procession travels the city, everyone sees Ajani's head above the crowd, and whispers start to reach everyone in the city before long.
+
+In a chamber in the palace, the Bright Paw elders have gathered for an informal meeting.
+
+<div class="dialogue-block">
+<p class="speech-line">"Augustus, if he is alive we owe him our fealty,"</p>
+</div>
+
+speaks an old Bright Paw elder from the sword branch family.
+
+<div class="dialogue-block">
+<p class="speech-line">"Aurelius, you old fool — do you really think he is the heir? This is probably the emperor waning already; he can't recognize his kin anymore,"</p>
+</div>
+
+says the elder of the spear branch family, practically shouting.
+
+<div class="dialogue-block">
+<p class="speech-line">"It doesn't matter. My son is ready — he has mastery over three out of the four forms. Our emperor is already old; during today's ceremony it will be made apparent, and he will finally take his rightful place at the top,"</p>
+</div>
+
+exclaims the female elder of the staff branch family.
+
+<div class="dialogue-block">
+<p class="speech-line">"Lisistrata, your son has as much chance of being emperor as I do of being a Veylar in disguise. And has he not been beaten several times already in combat?"</p>
+</div>
+
+says the elder of the saber branch family, bringing everyone to a hush.
+
+At the front of the procession, Sylva tries to speak.
+
+<div class="dialogue-block">
+<p class="speech-line">"My Sun—"</p>
+</div>
+
+Uthgard shoots her a glare and says,
+
+<div class="dialogue-block">
+<p class="speech-line">"Not a word until we reach the palace."</p>
+</div>
+
+This is heard by everyone near, and the procession continues in silence until they reach the palace, three incense sticks later.
