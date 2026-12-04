@@ -240,16 +240,16 @@ intact, unpublished.
 
 ---
 
-# PART 10 — Chapter 2 "Skin and Bones": intake, mending, publication (2026-12-04)
+# PART 10 — Chapter 2 “Reunion at the Gates”: intake, mending, publication (2026-12-04)
 
 ## 10.1 Artifacts
 
 | File | Bytes | sha256/12 | Structure |
 |---|---|---|---|
-| `rewrite/chapter-arc1-02-skin-and-bones-raw.md` (Ainz-sama's dictation, verbatim) | 5,968 | — | 1 preamble + full scene |
-| `rewrite/chapter-arc1-02-skin-and-bones.md` (mended master) | 8,494 | — | 1,236 words, 41/41 divs, 34 speech + 7 thought blocks |
+| `rewrite/chapter-arc1-02-reunion-at-the-gates-raw.md` (Ainz-sama's dictation, verbatim) | 5,968 | — | 1 preamble + full scene |
+| `rewrite/chapter-arc1-02-reunion-at-the-gates.md` (mended master) | 8,494 | — | 1,236 words, 41/41 divs, 34 speech + 7 thought blocks |
 | `chapters/chapter-arc1-01.md` → **The Prodigal Son** (published) | 13,107 | `8b6301b40863` | 41/41 divs, 31 speech + 10 thought |
-| `chapters/chapter-arc1-02.md` → **Skin and Bones** (published) | 8,312 | `87978f8bece4` | 41/41 divs, 34 speech + 7 thought |
+| `chapters/chapter-arc1-02.md` → **Reunion at the Gates** (published) | 8,312 | `87978f8bece4` | 41/41 divs, 34 speech + 7 thought |
 
 Residual sweep on the mended chapter — all zero: lowercase family/city/people names, British spellings
 (`odour`/`materialise`/`colour`/`traveller`), the Earth modernism "Mr", broken forms (`loosing`, `hurted`, `asseses`,
@@ -321,3 +321,8 @@ design — which is exactly what a chapter-by-chapter rewrite looks like mid-fli
 Pyrinae ceiling 500 vs 600 · Tide interval 217 y · **"Silver Mane" — keep, wear-as-insult, or house form** ·
 **the spear-tall Stripe Paw at the cliffhanger: Vasha or Malakai** · P13 tense (this chapter votes present) · whether
 to forge new covers for arc1-ch01/02, which still wear Draft One's art.
+
+## 10.6 Title ruling
+
+**Title ruling (2026-12-04, Ainz-sama):** Chapter 2 is **“Reunion at the Gates”**. “Skin and Bones” was Mare's working title and is superseded; the phrase stands in the prose as Ajani's line to Kira.
+Filenames now carry it: `rewrite/chapter-arc1-02-reunion-at-the-gates.md` (+ `-raw`); the served path is unchanged at `chapters/chapter-arc1-02.md`, so no links break. Served title is read from the `## Chapter 2: …` line; `sub_titles` in `arcs.json` remain the frozen Draft One manifest and are not read by the server.

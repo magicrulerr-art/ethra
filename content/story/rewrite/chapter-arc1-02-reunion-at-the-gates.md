@@ -1,4 +1,4 @@
-## Chapter 2: Skin and Bones
+## Chapter 2: Reunion at the Gates
 
 *DRAFT TWO — mended for orthography and grammar. Ainz-sama's wording, tense and structure preserved. Three word-choice changes are itemised in `PRODIGAL-SON-LEDGER.md`, Part 10.*
 

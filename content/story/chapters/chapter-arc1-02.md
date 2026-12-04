@@ -1,4 +1,4 @@
-## Chapter 2: Skin and Bones
+## Chapter 2: Reunion at the Gates
 
 As Ajani enters Styxian, he is assaulted by a myriad of odors and sounds.
 
