@@ -1,0 +1,11 @@
+# Chapter 3 — Ainz-sama's dictation, 2026-12-05 (SEALED VERBATIM)
+
+Source: Ainz-sama, console, 2026-12-05. Reproduced byte-for-byte as received, typos and
+punctuation intact, per the standing order that original dictations are preserved verbatim in
+`rewrite/source/` before any mend or publication. **Not yet mended, not yet placed, not yet
+published.** Assessment and open rulings live in ledger PART 23 and in the reply to Ainz-sama.
+
+---
+
+I also have some edits for chapter 3>
+As Ajani enters styxian he thinks 'fifteen coin as tax?! It was only eight when I left!! The coin I got from grandfather won't even last me till sundown !!' he then feels stomach grumble 'Im so hungry, fire beetle meat does not agree with me, I'm sure that caravan merchant scammed me', just as he is past the gates he takes a moment to admire the city and thinks 'everything is just as I remember it, there's the sun seat at top of the Ludus, the market wall!, and the palace wall I used to jump off as a kid still there!' ,he unconsciously rubs his scalp then looks around and takes in his city, the imposing east gates behind him with reliefs of the legions greatest victories -'Where is it? It was just there' he thinks as he crouches and searches for something with his eyes 'aha!, still there', as he sees a smudged "A" in one hidden corner of the gates wall, he then rises and closes his eyes, his ears moving to take in the sounds of the capital: the forges and the barracks between the gates and the market wall mixing with the steps of the wengari rushing to the Ludus to get a good place for the yearly  ceremony , the shouts of the merchant stalls scattered between the palace and the market walls "fresh fire wine just one coin!!", "take your parchments for the ceremony, take them while they last!!", "charred vegetables!! Take your charred vegetables!!" And the shouts of wengari cubs rushing their parents "Quick! Quick! Well miss the legion generals !!!", "Dad come on !!, the emperor is going to be there! He's the strongest wengari !!!", he inhales deep moving his muzzle to detect the faint aroma of the gardens atop the city, and the smell of charred sweet vegetables his favorite dish, just as his stomach grumbles again he thinks for a second time  'Im home', let me know your thoughts on it

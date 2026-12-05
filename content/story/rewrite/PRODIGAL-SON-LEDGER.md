@@ -1335,3 +1335,475 @@ failsafe ring versus Arc VI's royal seal, *"as good as death"* against an unharm
 the arms/sorcery teaching split, Kareth's rank, the faint's cause) · the ch5/ch6 shelf question in §18.4 ·
 the ch6 title and completion · covers `arc1-01-v6` / `arc1-02-v8` · the GitHub **403** (now **7** commits
 ahead after this publish) · the scratch sweep.
+
+---
+
+# PART 19 — TWO RULINGS RECORDED: the Shadow Paw offices, and Ajani as a liger (2026-12-04)
+
+Ainz-sama ruled: **"Claws, eyes and ears are office names"**, and gave new canon: **"Ajani is a liger born of a
+stripe paw mother and a bright paw father, he is bigger than both but also gentler than both per panthera genus
+hybrids in real life, also like in real life his mane is shorter — does it track?"**
+
+## 19.1 Ruling S1 — Claws, Ears and Eyes are **offices**, not names
+
+So in ch6 the three Shadow Paws in the shack are addressed by office. This closes the ch6 ask "whether
+Claws/Ears/Eyes are names or offices." Recorded; the ch6 mend will treat them as titles. **Chandra** remains a
+separate person — *"the voice of the shadow paws in stixyan"* — which is a fourth office, and the question
+arises whether Chandra holds one of the three or stands above them.
+
+## 19.2 The answer: it tracks, and the published text already carries it
+
+**The world is already built on Panthera, so a liger is not an addition — it is a consequence.**
+
+- `story/raw/chapter-04.md:291` (design canon): *"The Wengari are anthropomorphic big cats, divided into four
+  families modeled after the great cats of Earth. The Bright Paws are the royal family, **lion-like,
+  golden-maned**… The Stripe Paws are **tiger-like**, the largest family."*
+- `creatures/steadfast-desert/bright-paw.md:18`: *"resembling **lion-like** humanoid felines. **Golden fur with
+  distinctive mane-like hair** around the head and shoulders."*
+- `creatures/rune-belt/stripe-paw.md:18`: *"resembling **tiger-like** humanoid felines."*
+- The design rationale already on file: *"The reader may not consciously recognize that the Bright Paws are
+  lions and the Stripe Paws are tigers, but they feel the rightness of it."*
+
+So **lion sire × tigress dam = liger**, and the term is zoologically exact: a liger is specifically male lion
+with female tiger; the reverse pairing is a **tigon**. His phrasing is correct, not loose.
+
+**Published ch3 already shows him.** Read back this hour:
+
+| line | text | what it now means |
+|---|---|---|
+| `chapter-arc1-03.md:44` | Vasha *"is fighting a **huge Wengari**"* | the recruit is enormous |
+| `:48` | Kareth: *"Vasha makes a fuss every year chasing her mysterious **unbeatable recruit**"* | that recruit is Ajani |
+| `:52` | *"The Wengari, my general — **he has stripes and a mane**"* | **stripes = the tigress dam; mane = the lion sire.** A pure Bright Paw cannot have both |
+| `:56` | Uthgard *"rises as if possessed, grabs him by the neck… 'What have you just said? Are you sure?'"* | the report is impossible, and he needs it to be |
+| `:136` | Raja: *"He's talented, but **he's not royal**"* | the doubt is about bearing, not skill |
+| `:140` | *'He does have stripes. I'm sorry, Layla — he can't be our son.'* | **Uthgard speaks to Layla as the mother** |
+| `:183` | *"the spear just grazes his mane, **taking out a tuft**. Uthgard then sees a **star-shaped scar** on Ajani's scalp. His body reacts before his mind"* | **R6 IS CLOSED** — see §19.4 |
+| `chapter-arc1-01.md:136` | *"How on Ethra do you lose a **spear-and-a-half-tall Bright Paw** in the desert… Explain it to me, **Vex**"* | ≈3 m at the 2 m spear; and **Vex lost him** |
+| `chapter-arc1-01.md:243` | *"At the east gate, a **spear-and-a-half figure** dressed in brown rags"* | the same measure on his arrival |
+| `chapter-arc1-06.md` (old) / Cefiro | Cefiro is *"a **2.60-meter** tall white Wengari"* | Ajani at ~3 m **out-towers the Snow Paw prince** — bigger than either parent, as heterosis requires |
+
+**O37 already made this ruling and it does the work.** Ainz-sama reversed my earlier proposal and established
+that **the Stripe Paws are the tallest Wengari** (tigers being the largest cats). A cub half-Stripe-Paw
+therefore exceeding every Wengari alive is *the same ruling*, not a second gift — and real liger gigantism
+(heterosis, the growth-inhibitor imbalance) is the mechanism that carries it.
+
+## 19.3 The three claims, judged separately — honestly
+
+| claim | real biology | verdict |
+|---|---|---|
+| **Bigger than both** | **True and well established.** Ligers show hybrid gigantism, commonly exceeding both parents; males largest. | Tracks, and O37 + the text already carry it |
+| **Mane is shorter** | **True.** Male ligers carry reduced or sparse manes — often only a trace along the belly and behind the head; many are near mane-less. | Tracks, and it does three jobs at once (§19.4) |
+| **Gentler than both** | **The weakest of the three.** Liger docility is captivity anecdote, not an established finding; nothing in the literature says a liger is gentler than *both* parents. | **Does not need biology.** It is already quadruple-attested in canon: ch2's mercy to the guards, ch4 taking Sylva's blow in full, ch5's *"as soft as the prince, always getting hurt trying to protect others"*, and ch6's Raja — *"I saw him offer mercy when no mercy was needed"* |
+
+So my answer to *"does it track?"* is: **the size and the mane are hard biology and the world was already built
+to receive them; the gentleness is not zoology, but it is the best-attested thing about him.**
+
+## 19.4 What the short mane already explains — R6 closed by the published text
+
+Ch3, line 183: Uthgard's spear **"grazes his mane, taking out a tuft."** Ch5, line 107: Ajani points to
+**"the empty space in his mane"** and says *"you took the few I had!"* — **and Uthgard looks guilty.**
+
+The guilty look was never a secret cruelty. **It is the tuft his own spear took out two chapters earlier.** So
+"I don't have much of it" is doubly true: a liger's short mane, minus a piece of it taken by his father's
+spear in front of the arena. And the same passage gives the **star-shaped scar** on his scalp, which the ch3
+flashback plants (*"hitting the back of his head in the fall… 'Again!'"* → Uthgard: *"He always did keep that
+mark"*) and which is the thing Uthgard's body recognizes before his mind does.
+
+**R6 is therefore closed by Ainz-sama's own published text.** It also upgrades **"Silver Mane"**: a liger's
+mane is not merely sparse but pale — so the name marks him twice over, once for what he lacks and once for the
+color that is not sun-gold. Against a house whose descriptor is *"golden fur with distinctive mane-like hair"*
+(`bright-paw.md:18`), a silver, sparse mane is visible otherness worn as a name.
+
+And ch6's secondhand report — *"a gigant wengari on the northern garrison… who had **mane and stripes**"* — is
+exactly what a tracker would see: both parental marks on one body, which is why it sounded like a monster and
+why Nefere bet her savings on it.
+
+## 19.5 One genuine conflict, put to him rather than resolved
+
+`chapter-arc1-03.md:140` — *'He does have stripes. **I'm sorry, Layla — he can't be our son.** His forms are
+all wrong; he did not take the strike.'*
+
+Uthgard notes the stripes **first**, then concludes the cub cannot be his son. That reasoning only holds if
+**stripes are anomalous in his child** — i.e. if Layla is *not* a Stripe Paw. But the new canon says the mother
+**is** a Stripe Paw, and then stripes would be *confirmation*, not doubt.
+
+Three ways out, all his: **(a)** Layla is a Stripe Paw and the ch3 thought needs its reason changed to the
+forms and the strike alone (drop the stripes from the doubt); **(b)** the Stripe Paw mother is **not** Layla —
+Layla is the Bright Paw consort, and the truth of the conception is the court's secret (which would make P10's
+*"the court never knew"* land hard); **(c)** Uthgard does not know Layla was a Stripe Paw, and the stripes
+frighten him because they mean something he was never told. **I have changed nothing** — this is a load-bearing
+sentence in a published chapter.
+
+**Second doctrine question.** `creatures/rune-belt/wengari.md` states: *"A White Dawn — a rare luminous-born
+heir — appears once in generations **among the Bright Paws**."* Ajani is the White Dawn (ch6: *"The White Dawn
+has risen"*) and is half-Stripe-Paw. Does the doctrine admit a hybrid, or is his whiteness something else
+entirely?
+
+**Third, and the one with the most fire in it.** In real biology **male ligers are sterile**, and ligers of
+either sex carry the costs of gigantism — organ strain, joint failure, shortened lifespan. A prior probe of mine
+recorded this as *"500 kg liger (lion sire × tigress dam), heterosis; subfertile"* and called subfertility
+*"the dynasty gun"*; a canon sweep confirmed both words are free — **"liger" appears in the corpus exactly
+once, inside *belligerent* (`bestiary.md:35`), and "subfertile" not at all.** If Ainz-sama wants it, an heir
+who cannot father an heir reframes everything already published: the nephew who can light three of four
+pillars, the four branch families scheming in ch4 (*"my son is ready"*), and a Pact whose price is *"a worthy
+heir each generation"* (`wengari.md`). **I will not write it without his word** — it is the largest single
+consequence available to him and it belongs to him.
+
+**Fourth, the word itself.** "Liger" is an Earth term. Ethra has its own vocabulary (Wengari, Pyrinae, Styx,
+Woh), and the style guide bars Latin prose in favour of cadence and loan words. Is *liger* in-world speech, or
+only shorthand between us? If in-world, what do the Wengari call a hybrid cub — and is it a slur that
+**"Silver Mane"** is already answering?
+
+## 19.6 Consequences for files, all pending his leave — nothing edited
+
+1. **`creatures/steadfast-desert/bright-paw.md`** says *"golden fur with distinctive mane-like hair"* and
+   `wengari.md` says *"the sun-gold manes of the Bright Paws."* A sparse silver mane breaks both. Needs an
+   exception clause or a hybrid entry — the same shape as the pending `pyrinae.md` height question.
+2. **The covers.** `arc1-01-v6` is the east-gate arrival, a backlit silhouette at ~3 m; `arc1-02-v8` is the
+   hard-light staff with the Shadow Paw cub. Both were forged before this canon. **A backlit silhouette forgives
+   colour but not proportion or mane** — a liger's outline is heavier-shouldered and less maned than a lion's.
+   These should be re-examined **before** Ainz-sama locks them.
+3. **Ch6's mend** will treat Claws / Ears / Eyes as offices (§19.1) and will keep *"mane and stripes"* exactly
+   as written, since it is now the most precise description in the chapter.
+
+---
+
+# PART 20 — LIGER REFINEMENT RULLED, AND THE STRIPE BAN THAT IS NOW VOID (2026-12-04)
+
+## 20.1 The ruling
+
+Ainz-sama: *"as for the liger he normally would die early but he's a convergence born and then deep shared
+some of his aura with him those two facts make up for the strain."*
+
+So the gigantism cost is **answered, not ignored**: a liger body would normally kill him young, and two
+canon facts offset it —
+
+1. **He is Convergence-born.** Already locked: **O39 — the Tide peaked into a Convergence the night Ajani was
+   born.** Nothing new is being invented here; the ruling *connects* an existing fact to the biology.
+2. **The Deep shared some of its aura with him.** Canon-adjacent already: the old ch5's Tree — *"You do not
+   merely speak for the Deep. **You are of the Deep**"*; `chapter-arc6-01.md` carries the title **"Brother of
+   the Deep"**; `bestiary.md:315` records that **L'vat** trained him with Iris Serpents. And aura is
+   established in Ethra as life-force itself — Uthgard *"kept the gardens alive with his own life-force,
+   bleeding himself into the soil."*
+
+**Do I agree? Yes, and the world's own mechanics are why.** Aura is not decoration in Ethra, it is the substance
+that keeps a body alive; a Convergence birth under two suns plus a share of the Deep's aura is exactly the kind
+of surplus that could carry a body built beyond its species' margin. The logic tracks *inside* the setting,
+which is the only place it has to.
+
+**One honest caveat, offered rather than buried:** this answers the **strain**, not the **sterility**. Real
+male-liger sterility is a chromosomal and meiotic matter, not a failure of vitality — so aura plausibly buys him
+the years, but it does not automatically buy him children. The Arc 1 sketch on file still reads *"500 kg liger
+(lion sire × tigress dam), heterosis; **subfertile**."* If Ainz-sama wants the dynasty gun unloaded or kept
+unloaded, that is a separate word from this one. **I have written neither.**
+
+## 20.2 The stripe ban is void — and it cost two forges
+
+`static/images/ARC1-REFORGE-BRIEFS-2026-12-04.md` and `CANONICAL_VERSIONS.md` record that today I **banned
+tiger striping** on arc1-01: *"v4 rejected (faint tiger-striping on haunch/tail — **Bright Paws are
+unmarked**), v5 rejected (striping worse despite ban; hence the silhouette strategy), v6 clean."*
+
+**That ban was wrong, and Ainz-sama's ruling is what proves it.** A Bright Paw is unmarked; **Ajani is not a
+pure Bright Paw** — he is lion sire × tigress dam, and `chapter-arc1-03.md:52` already says so in the guard's
+report: *"he has **stripes and a mane**."* So:
+
+- **arc1-01 v6 — the served cover — is a silhouette chosen to hide a mark he is supposed to have.** It is not
+  wrong art; it is wrong *reason*. A striped, heavier-shouldered, short-maned figure was available and I
+  banned it.
+- **arc1-02 v8** carries the same ban in its drift-set.
+- Both should be re-forged **with stripes** whenever Ainz-sama says so. He has now said *"let's add the
+  stripes to him,"* which I read as covering the new chapters; whether ch1 and ch2 are reforged too is **asked,
+  not assumed** — they are 🟡 pending his verdict and I will not supersede a pending cover on an inference.
+
+**Lesson recorded:** a drift-ban is a canon claim in disguise. "Bright Paws are unmarked" was true of the
+family and false of the heir, and I wrote it into a negative prompt as though it were physics.
+
+## 20.3 The three new covers — briefs anchored to the served text
+
+Existing served art for these slots is **Draft One artefacts illustrating deleted scenes**: `arc1-03` v4
+(7,251,939 B, 2026-08-24) illustrates **"The Pact"**, a chapter Draft Two deleted — the same defect already
+found on arc1-01 v3 ("Through the Long Dry") and arc1-02 v4 ("The Chamber"). `arc1-04` v2 and `arc1-05` are
+ledgered *"pre-Mare history, TBD."* All three are replaced.
+
+- **ch3 "Reunion"** — beat: the gates. Vasha charges (*"Roots! Vasha!"*), a Stripe Paw whose sweeping kick
+  **flares with fire**; Ajani switches to a hard-light sword, **never attacks, never moves from his spot**,
+  redirecting every blow away from her while the crowd swells and Kira begs to be let go.
+  Composition: one colossal figure, three-quarter back, no face, ground and still while the attacker's kick
+  trails fire; crowd as tiny distant back-viewed silhouettes at 40%; twin suns, larger pale disc low left.
+- **ch4 "The Missing Heir"** — beat: the accusation in the ring. Scarred, filthy, unclean, before a crowd that
+  has turned on him; *"May I speak now?"*; Sylva's blow to the plexus taken in full; *"IT'S XHILVA'S CLAW!"*
+  Composition: the stillness of a man about to be struck who does not deny anything, one paw raised, the crowd
+  a dark ring; no readable text.
+- **ch5 "My Son You're Back"** — beat: **the green serpent.** Nefere's static golden Woh in one hand; his own
+  open paw produces a **green serpent of light that moves as if alive, and her hand passes through it without
+  dissolving it**; a barely visible crest with an **"A"** on its head. Composition: three-quarter back, no
+  face, the serpent coiling from his open paw as the chapter's single light source in a vast dark chamber, one
+  distant throne silhouette at 40%, indoor so **no twin-suns block** (recorded as a deliberate waive).
+
+**Standing additions for all three, per the liger ruling:** faint dark stripes on tawny fur across haunches,
+flanks and tail; a **short, sparse mane** — never a full lion's ruff; heavier-shouldered and larger than any
+Wengari present. The `kitten / domestic cat / human face` bans stay on.
+
+Backend: local Lemonade, **`Qwen-Image-2.1-Turbo`** — the model that actually produced v6 and v8 today after
+`Qwen-Image-2512-GGUF` failures and Flux removal. No `-Steps`; inline negatives; cooldown between calls.
+
+---
+
+# PART 21 — FIRE FEET COMMITTED · LIGER LOGIC ACCEPTED WITH ONE CAVEAT · CH3 COVER SHIPPED, CH4/CH5 OPEN (2026-12-05)
+
+## 21.1 The fire feet commit
+
+Ainz-sama: *"Commit fire feet please."* Done — `content/bestiary.md` (4 insertions: the
+**Mount of the Caravan — Fire Feet** block and the caravan-mount trade line) plus the new
+`creatures/steadfast-desert/fire-feet.md` (7,293 B), committed as **`9d07031`**, now **9 ahead** of
+`origin/main`. The authorization question I raised in PART 19 is thereby closed by his word.
+
+## 21.2 The liger logic — accepted, with one caveat kept
+
+Ainz-sama: *"he normally would die early but he's a convergence born and then deep shared some of
+his aura with him those two facts make up for the strain."* **I agree, and §20.1 gives the reasons:**
+Convergence birth is already locked (O39), the Deep's share of aura is already implied by the old
+ch5 (*"You are of the Deep"*), the title *Brother of the Deep*, and L'vat's training; and aura is
+established in Ethra as life-force itself. The world's own mechanics carry it.
+
+**The caveat, kept rather than dropped:** this answers the **strain**, not the **sterility**. Real
+male-liger sterility is chromosomal, not a failure of vitality, so aura plausibly buys years but not
+automatically children. The Arc 1 sketch still reads *"500 kg liger … subfertile."* If he wants the
+dynasty gun loaded or unloaded, that is a separate word. **Neither has been written.**
+
+## 21.3 The stripes, and the ban they void
+
+*"Let's add the stripes to him"* — recorded. This **voids the stripe ban I wrote into arc1-01 and
+arc1-02** (`ARC1-REFORGE-BRIEFS-2026-12-04.md`: *"Bright Paws are unmarked"*), which is why v6 was
+forced into a silhouette. A Bright Paw is unmarked; **Ajani is not** — `chapter-arc1-03.md:52`
+already reports *"he has stripes and a mane."* Whether ch1 and ch2 are re-forged with stripes is
+**asked, not assumed**; they are 🟡 pending his verdict and I will not supersede a pending cover on
+an inference.
+
+## 21.4 Chapter 3 — shipped
+
+`chapter-arc1-03-v8.png` · 2,239,631 B · sha verified on copy · **clean at mandatory self-audit** ·
+sent to Ainz-sama · **site serves v8**. Trail: v5 rejected (war bonnet on the attacker, twin blades,
+full lion ruff, cyan drip), v6 rejected (bonnet migrated to the protagonist, flags), v7 near-clean
+(feather sprig, cyan specks). v5–v7 moved to `archive/images-of-ethra/` with a README annotation;
+sidecar `chapter-arc1-03-v8-PROMPT-RECORD.md` written; `CANONICAL_VERSIONS.md` row updated to 🟡
+pending v8. The old `arc1-03-v4` ("The Pact", a Draft Two scene) stays in `static/images` until his
+lock verdict, because moving pre-existing served art without his word is the more irreversible act.
+
+## 21.5 Chapters 4 and 5 — open
+
+**ch5:** v1 and v2 both rejected at audit (bonnet/feathers, scaled serpent with tongue and drips,
+crowned king with a face, a flag) and **moved to archive so the site cannot serve them**; the site
+still serves the old pre-Mare `chapter-arc1-05.png`. **ch4:** not forged at all.
+
+**Forge state:** `Qwen-Image-2.1-Turbo` is **DOWN** (`http=500` on a minimal prompt).
+`Qwen-Image-2512-GGUF` is alive but carries a model-intrinsic Plains-Indian attractor that survives
+an explicit ban set and migrates between figures; the only lever that reliably removed it was
+cropping the head out of frame (ch3 v8), which did not hold on ch5 v2. Two `http=0` failures came
+from the model unloading mid-request; a 150 s cooldown recovered both. ~8 min per 1024² image.
+
+---
+
+# PART 22 — CH4 COVER SHIPPED (v3, WITH A WAIVE) · CH5 STOPPED AT THREE REJECTS · A CLOBBER FOUND AND UNDONE (2026-12-05)
+
+## 22.1 Chapter 4 — the vacant throne
+
+Ainz-sama asked for chapters 3, 4 and 5 illustrated. **ch4 ships `chapter-arc1-04-v3.png`**
+(2,199,753 B, seed 20261211, `Qwen-Image-2512-GGUF`), sent to him, 🟡 pending verdict, site serves
+v3. The re-anchor was deliberate: **The Missing Heir is a chapter about an absence**, so the cover
+is the absence — the vacant throne on its dais, seat plainly empty, one shaft of light on the empty
+seat, empty rows, exactly two suns, **no figures at all**. Removing the feline figure removes the
+head the Plains-Indian attractor lands on.
+
+**The waive, stated plainly:** hanging banners remain along both galleries in v3 despite an explicit
+ban and a positive "no hanging cloth", and the mid-row seats still read upholstered. The same drift
+returned on two consecutive forges, so per the stop-after-two rule I did not burn a third attempt;
+the banners are canon-neutral decor in a dressed-but-empty hall and are recorded as a **waive** in
+the sidecar and the canonical table, for Ainz-sama to reject if he disagrees.
+
+## 22.2 The clobber, found by the canonical table and undone
+
+The arc1-04 row of `CANONICAL_VERSIONS.md` named `chapter-arc1-04-v2.png` as **pre-Mare history**.
+Checking before editing showed `git status` reporting it and its `.webp` as **modified** — my early
+forge had overwritten tracked art from the R20 baseline (`ebbd6a8`). Fixed in the same pass:
+`git checkout -- static/images/chapter-arc1-04-v2.png static/images/chapter-arc1-04-v2.webp`
+restored the originals; the clean forge was **renumbered to the free v3 slot**; the rejected first
+forge went to the archive. `git status` now shows the tracked v2 clean. The lesson recorded: **the
+canonical table is a collision guard, not just a ledger** — check `git ls-files` for the target name
+before writing any forge to `static/images`.
+
+## 22.3 Chapter 5 — stopped, honestly
+
+Three forges, three rejections, all on the same two priors: **feathers on the crown** (v1 full
+bonnet, v2 feathers on a cropped crown, v3 three feathers on a beaded band despite a neck-level
+crop) and **a scaled serpent with fangs, tongue and dripping green liquid** (all three). The
+stop-after-two rule is therefore invoked and **no v4 was forged**. v1–v3 are in
+`archive/images-of-ethra/` with a README note; `static/images` for arc1-05 holds only the pre-Mare
+unversioned cover, which the site continues to serve. The green-serpent beat is not lost — it is
+**queued for `Qwen-Image-2.1-Turbo`**, the model that did not carry these priors yesterday, once it
+is repaired.
+
+## 22.4 State of the forge, for the next pass
+
+`Qwen-Image-2.1-Turbo` **DOWN** (`http=500` on a minimal prompt). `Qwen-Image-2512-GGUF` alive;
+~8 min per 1024² image; unloads mid-request twice tonight (`http=0`), recovered by a 150 s cooldown;
+carries a model-intrinsic Plains-Indian attractor that survives an explicit ban set and migrates
+between figures, and a scaled-serpent prior. Levers that worked: crop the head out of frame (ch3 v8);
+remove the feline figure entirely (ch4 v3). Levers that did not hold on ch5: neck-level crop.
+
+---
+
+# PART 23 — CH3 HOMECOMING DICTATION INTAKED AND ASSESSED; EIGHT RULINGS OPEN (2026-12-05)
+
+## 23.1 Intake
+
+Ainz-sama dictated new material for chapter 3 on the console: a homecoming panorama in which Ajani
+passes the east gates, grumbles at a fifteen-coin tax and at fire-beetle meat, admires the city
+(sun seat at top of the Ludus, the market wall, the palace wall he jumped from as a cub), rubs his
+scalp, finds a smudged "A" he carved as a child in a hidden corner of the gate wall, closes his ears
+to the capital (forges and barracks, the Ludus stampede for the yearly ceremony, merchant cries,
+cubs rushing their parents), smells the gardens and his favorite charred sweet vegetables, and —
+the stomach grumbling a second time — thinks *"I'm home"*.
+
+**Sealed verbatim** at `rewrite/source/chapter-arc1-03-ainz-dictation-2026-12-05.md` before any
+mend, per the standing order. **The live `chapter-arc1-03.md` is untouched.** Nothing published.
+
+## 23.2 Assessment — what the beat earns
+
+- **The scalp-rub is a canon echo, whether or not it was placed deliberately.** The live ch3 already
+  carries a star-shaped scalp scar from the childhood fall over the wall (*"the spear just grazes
+  his mane, taking out a tuft. Uthgard then sees a star-shaped scar on Ajani's scalp"*). The rub is
+  the body remembering what the mind has not named.
+- **The smudged "A" converts sightseeing into belonging.** A two-meter man crouching in the dirt to
+  find his own childhood graffiti — *"Where is it? It was just there … aha!, still there."*
+- **The double stomach grumble is structure.** First grumble = hunger and a grumble at the merchant;
+  second = *"I'm home"*. A bodily gag turned into the chapter's emotional landing, one breath before
+  Vasha comes flying at him. Peace, then violence.
+- **The soundscape is canon-clean.** Forges and barracks between the gates and the market wall match
+  the style guide's outer-to-middle band (*"the commons and the slums, the barracks, the merchant
+  stalls and the armories"*); the Ludus stampede matches Ludus Magnus and ch1's yearly ceremony;
+  the east gate with legion reliefs matches the east-gate canon. Thoughts in single quotes, street
+  cries in double, no slip of the Tree, no Latin.
+
+## 23.3 The seam
+
+The live ch3 opens mid-confrontation (*"Ajani has barely any time to turn before a charging Stripe
+Paw comes practically flying at him"*), so the new material has no existing slot. **Proposal: plant
+it at the head of ch3**, before that first line, so the chapter opens on home and is cut by
+violence. Alternative: the tail of ch2. Mare's vote: head of ch3. **Awaiting Ainz-sama.**
+
+## 23.4 The eight open rulings
+
+1. **Same day as ch1?** The Ludus stampede and *"take your parchments for the ceremony, while they
+   last"* put the beat on ceremony day or its eve. ch1 is ceremony day. If ch3 is later, soften.
+2. **"fresh fire wine"** breaks the standing wine ban (sweep gate `wine` = 0; sanctioned terms are
+   rune-berry juice and bitter ale). Swap the cry, or rule *fire wine* a distinct drink with an
+   exemption?
+3. **"fire beetle meat"** is new canon (beetles are the foe; chitin armor and woven bellies are
+   established, meat is not). Ratify? Mare would ratify — a cheap scam meal is darkly right.
+4. **"the sun seat at top of the Ludus"** — zero corpus hits; a new landmark. Ratify, and clarify
+   *top of*: upper stands, or the dais where the Sun speaks?
+5. **Wall names.** Canon names three walls without proper names; *market wall* / *palace wall* read
+   as in-world names for middle and inner. Ratify? Friction: the dictation puts the merchant stalls
+   between the palace and the market walls, but the guide puts the stalls in the outer-to-middle
+   band. Clarify and align.
+6. **"gardens atop the city"** — the guide's gardens sit at ground level in the residential band.
+   Rooftop gardens would be new; or the inner-city gardens carried on the wind from the gate?
+7. **Which grandfather** gave the coin — Uthgard's father, or Layla's?
+8. **Mechanical mends** on his go: *Well miss* → *We'll miss*; *Im* → *I'm* (both); *styxian* →
+   *Styxian*; doubled spaces before punctuation. The `!!` stays — published prose uses it for shouts.
+
+## 23.5 CORRECTION — the seam is the head of CHAPTER 2, not ch3 (Ainz-sama, 2026-12-05)
+
+Ainz-sama corrected the placement: the homecoming beat belongs at the **beginning of chapter 2**
+(*Reunion at the Gates*), not ch3. This changes the shape of the mend, because the live ch2 **already
+opens on his entry**:
+
+> *As Ajani enters Styxian, he is assaulted by a myriad of odors and sounds.*
+> *'Was it always this loud and foul-smelling? My time in the marsh must have dulled my senses.'*
+> *As he thinks this, he feels a slight tug on his belt.* (the Kira thief scene begins)
+
+So the new material is **not an insertion but a replacement or augmentation of the opening two
+lines**, and the seam is the Kira tug, whose connective *"As he thinks this"* points at the marsh
+thought and must be re-anchored if that thought moves.
+
+**The marsh thought is load-bearing and cannot simply be cut.** The marsh is the spine of the whole
+saga: ch1 (*"We lost track of him after he exited the marshes"*), ch2's opening thought, Arc II's
+pact and L'vat (*"I travelled, and found myself on the marshes"*), Ember carrying him a year, the
+green fire called marsh-born throughout Arcs II–VII. **Proposal:** fold the marsh clause into the
+new beat as its hinge — a year of marsh air dulled his senses, and the city returns them in a breath
+— which preserves the canon and makes *"I'm home"* land harder. Awaiting his go before writing.
+
+**One flag from 23.4 now resolves itself from canon:** ch1 is ceremony day (cubs escorted to the
+Ludus, Malakai at the east gates that same day) and ch2 reads as the same day (*"dead before
+sundown"*), so the Ludus stampede and the *"parchments for the ceremony"* cries are consistent.
+Flag 1 of 23.4 is closed without needing a ruling.
+
+**Still open:** fire wine against the wine ban; ratifying fire-beetle meat; the sun seat and what
+*top of the Ludus* means; the wall names and which band the merchant stalls sit in; gardens atop
+versus at ground; which grandfather gave the coin; and the go-ahead on the mechanical mends.
+
+## 23.6 RULING — the wine cry becomes "warm melon juice" (Ainz-sama, 2026-12-05)
+
+Ainz-sama: *"Right let's replace fire wine for 'warm melon juice'."* Applied to the seam draft
+(`rewrite/chapter-arc1-02-homecoming-seam-DRAFT-2026-12-05.md`): the merchant cry now reads
+*"Warm melon juice, just one coin!!"*
+
+**Note on the standing wine law:** the speaker-keyed rule (frostfire in the snow cities, rune berry
+juice when Hummans speak or serve it, Bitter Ale when Wengari speak of it) governs references to
+*wine*. A melon juice is not wine, so this line never engages that rule — recorded as a new
+street-food term, **not** as an exemption to the ban. The sweep gate stays green.
+
+Remaining open questions re-listed to Ainz-sama the same turn: fire-beetle meat, the sun seat and
+what *top of the Ludus* means, the wall names, which band the merchant stalls sit in, gardens atop
+versus at ground, which grandfather gave the coin, the three cuttable connectives, and whether the
+assault line survives as the hook.
+
+### 23.6 addendum — "melon" is not an orphan term
+
+Verified before leaving the ruling standing: **desert melon is established canon.** Published ch3
+(`chapter-arc3-02.md:234`) serves *"a bowl of sliced desert melon and dried figs"*, and published ch6
+(`chapter-arc6-04.md:1100`) lists *"dates and figs and desert melons"* among the desert's food. The
+street cry *"Warm melon juice, just one coin!!"* therefore echoes fruit the reader has already
+tasted, and the Rune-Belt produce line in the style guide (*"residents cultivate fruits and
+vegetables from the Rune-Belt"*) carries it. No new-canon debt attaches to this ruling.
+
+---
+
+# PART 24 — ALL NINE RULINGS RECEIVED; CH2 MENDED IN FULL AND HELD (2026-12-05)
+
+## 24.1 The rulings, as given
+
+1. **Fire beetle meat** — *"they dry their meat and use it as desert rations due to high protein and
+   calorick content, you can add dry / salted fire beetle meat."* → mended to **dried fire beetle
+   meat**; salted recorded as an allowed variant.
+2. **Sun seat** — *"it's how they call the dais from where the emperor addresses the city, it's in
+   the guide."* → verified against the guide at **L233** (palace central arena and dais, highest
+   point, acoustics carrying across the city). Ratified; text unchanged.
+3. **Wall names** — *"yes gate wall, market wall and Palace wall."* → three names ratified.
+4. **Stall band** — *"align to the guide."* → merchant stalls moved to between the **gate wall and
+   the market wall** (outer-to-middle band).
+5. **Gardens** — *"ground level residential gardens, let's adhere to the guide."* → mended to the
+   **residential gardens beyond the market wall**; "atop the city" removed.
+6. **Grandfather** — *"it's from the deep, Ajani calls him grandfather because he calls him grandson,
+   it's in chapter 1."* → verified in published ch1: the Father of the Deep says *"My grandson will be
+   fine"* and is asked *"since when did you start calling him grandson?"*; the same Father is the
+   aura-giver. Ratified; text unchanged.
+7. **The ✂ connectives** — *"show me the complete text."* → the complete mended chapter is presented
+   to Ainz-sama for his ruling on the three connectives; they remain marked in the file.
+8. **The hook** — *"replace."* → the beat replaces both opening lines; the marsh canon survives in
+   the ✂ hinge.
+9. **Mechanical mends** — go-ahead given (blank answer read as yes): *Styxian*, both *I'm*s,
+   *We'll miss*, *legion's*, doubled spaces; his `!!` / `!!!` kept.
+
+## 24.2 The mend
+
+Complete chapter written to
+`rewrite/chapter-arc1-02-reunion-at-the-gates-mended-2026-12-05.md` — **12,218 bytes**. The tail
+from *"He immediately hoists"* onward was spliced **programmatically from the live file** so it is
+verbatim (`tail_identical True` after a first attempt that re-wrapped paragraphs and failed the
+check). Structure verified: **51/51 divs**, 39 dialogue-blocks (live 34 + five street cries),
+12 thought-blocks (live 6 after the splice point + six in the new opening).
+
+**The live `chapters/chapter-arc1-02.md` is untouched.** Publication is HELD pending his word and
+his ruling on the three ✂ connectives.

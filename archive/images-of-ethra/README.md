@@ -122,3 +122,51 @@ egg count explicit. Sidecar for v4 lives in static/images/.
 - chapter-arc7-03-v7.png/.webp: v7 REJECT (constriction composition right, but wurm head regrew cat ears + teeth, and Ajani ear-crown peeked). Superseded by v8.
 
 - chapter-arc7-03-v8.png/.webp + v8 sidecar: v8 shipped then PIXEL-EDITED into v9 at Ainz's request ("he looks a bit bald... edit the image and not regenerate it"): the hidden king's bare crown dome dissolved into the dark coil hatch via mirrored texture patch, no regeneration. Superseded by v9.
+
+## 2026-12-05 — chapter-arc1-03 refoge rejects (Mare)
+
+`chapter-arc1-03-v5.*`, `-v6.*`, `-v7.*` (png/webp, plus the v5 jpg) moved out of `static/images/`
+per the 2026-08-25 archive ruling. All three were rejected at mandatory self-audit during the Draft
+Two **"Reunion"** refoge: **v5** = Plains-Indian war bonnet on the charging figure, twin blades,
+full lion ruff, cyan drip off the sword; **v6** = the bonnet migrated to the protagonist's head,
+flags along the arena wall; **v7** = feather sprig between the ears, cyan specks on the sand.
+The successor **`chapter-arc1-03-v8.png`** passed audit and ships 🟡 pending Ainz-sama's verdict.
+Note for future forges: **`Qwen-Image-2.1-Turbo` was DOWN that night** (`http=500` on a minimal
+prompt); v5–v8 were all forged on **`Qwen-Image-2512-GGUF`**. The Plains-Indian attractor survived
+an explicit ban set on this model and migrated between figures — crop the head out of frame and
+empty the paws, as v8 does.
+
+## 2026-12-05 — chapter-arc1-05 refoge rejects, and the state of the forge (Mare)
+
+`chapter-arc1-05-v1.*` and `-v2.*` (png/webp) moved out of `static/images/` **because a rejected
+image left in `static/images` is served** — `get_chapter_images()` takes the highest version. Neither
+ships. **v1**: full Plains-Indian war bonnet plus a feathered earring on the protagonist; the
+serpent rendered as a solid painted snake with scales, a red tongue and green drips; face visible
+in profile. **v2**: head cropped but **two feathers still sprout from the crown**; serpent with
+scales, fangs, tongue and a white drip; the throne holds a **crowned king with a visible face**;
+a flag beside the dais. No ch5 cover exists yet; the site still serves the old pre-Mare
+`chapter-arc1-05.png`.
+
+**Forge state, recorded so the next pass does not relearn it:** `Qwen-Image-2.1-Turbo` is **DOWN**
+(`http=500` on a minimal prompt). `Qwen-Image-2512-GGUF` is alive but carries a **model-intrinsic
+Plains-Indian attractor** that survives an explicit ban set and **migrates between figures** —
+ch3 v5 (attacker), ch3 v6 (protagonist), ch5 v1 (protagonist), ch5 v2 (crown feathers). The one
+lever that reliably removed it so far is **cropping the head out of frame** (ch3 v8), though it
+failed to hold on ch5 v2. Two `http=0` failures occurred when the model unloaded mid-request; the
+150 s cooldown recovered both. Cost is ~8 min per 1024² image on 2512-GGUF.
+
+## 2026-12-05 — chapter-arc1-05: three rejects, stop rule invoked (Mare)
+
+`chapter-arc1-05-v3.*` (png/webp) moved out of `static/images/` — a rejected image left there is
+served. **v3**: neck-level crop failed; three feathers on a beaded band sit on the crown anyway;
+the serpent still has scales, an open mouth, fangs, a tongue and dripping green droplets. With v1
+(full bonnet + feathered earring, scaled serpent with drips, profile face) and v2 (feathers on a
+cropped crown, scaled serpent with a drip, crowned king with a face, a flag), the **same drift
+returned three times**, so per the stop-after-two rule **no v4 was forged**. No ch5 cover ships;
+the site still serves the pre-Mare `chapter-arc1-05.png`.
+
+The green-serpent beat needs a backend without the Plains-Indian and scaled-serpent priors — i.e.
+`Qwen-Image-2.1-Turbo`, currently **DOWN** (`http=500` on a minimal prompt). Recorded in ledger
+PART 22. Note also the arc1-04 incident: a tracked pre-Mare `chapter-arc1-04-v2.png` (R20 baseline
+`ebbd6a8`) was overwritten by an early forge and restored with `git checkout`; the clean forge was
+renumbered to the free v3 slot.
