@@ -1840,3 +1840,41 @@ Arcs II–VII — so no canon debt attaches to the removal.
   restored seam line.
 
 Push remains blocked on the write-scope credential; the commit is local and safe.
+
+---
+
+# PART 26 — CH6 MECHANICAL MEND COMPLETE AND HELD; SEVEN ASKS OPEN (2026-12-05)
+
+## 26.1 The mend
+
+Ainz-sama's sealed ch6 dictation (3,754 B, sha `bf181ff64190`) is mechanically mended at
+`rewrite/chapter-arc1-06-the-families-move-mended-2026-12-05.md` — **6,955 bytes**, 19/19 divs,
+18 dialogue-blocks + 1 thought-block, zero-tolerance battery 0/0. **Held; not published.** Title
+taken from his seal header (*"the families move"*) and awaits confirmation — no title invented.
+
+Mechanical class only: *He's*, *thinking*, *Uthgard* ×2, *Bright Paw*, *Motted Paw*, *Styxian* ×2,
+*Nefere* ×2, *Kareth*, *Xhilva*, *I've*, *I'm*, *daughter's*, *legion's*-class possessives,
+*seconds later*, *in the first three*, *gigantic*, *northern*, space-before-`?` removed, his
+run-on bullets converted to house dialogue-blocks, his interior line to a thought-block. Claws, Ears
+and Eyes rendered as office titles per the standing ruling; *My Sun* capitalised as epithet while the
+star stays lowercase.
+
+## 26.2 Verified against canon, not assumed
+
+- **Sylva is the Motted Paw advisor** — published at `chapter-arc1-01.md:15`. Raja's "hit to the
+  same place by the Motted Paw advisor" is consistent; no ask.
+- **"Xhilva's Claw" is already published** at `chapter-arc1-04.md:12`; the seal's "contract the Claw
+  of Xhilva… best tracker in the empire" is consistent. No ask.
+- Ceremony-day timing consistent with ch1/ch2.
+
+## 26.3 The measured new term and the one contradiction
+
+- **beacon — 0 hits** in published chapters. New canon; ask C2.
+- **"Just as Ajani was being beaten by kareth"** contradicts ch3, where Uthgard knees Ajani flat and
+  Kareth and Sylva restrain the emperor — Kareth never strikes him. Ask C3.
+
+## 26.4 The asks
+
+C1 title; C2 beacon; C3 the Kareth line; C4 offices (Raja = the Eyes, who holds Claws, and whether
+Chandra holds one of the three or stands above them); C5 whose daughter; C6 Nefere's six-year
+private search, robe and measurements; C7 the four-scene intercut order and the closing cull threat.
