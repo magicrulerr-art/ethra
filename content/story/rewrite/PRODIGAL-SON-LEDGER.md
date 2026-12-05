@@ -1976,3 +1976,18 @@ future forge lifts the scale ban.
 *woh*→*Woh*; *cant*→*can't*; *neferes*→*Nefere's*; *emoeror*→*emperor*; *beggining*→*beginning*;
 *its not golden colored*→*it's not golden-coloured*-class; *speaks is vision*→*his vision*;
 *infront*→*in front*; doubled spaces.
+
+---
+
+# PART 30 — CH5 REVISED SCENE MENDED AND HELD SO THE FOLD TAKES MINUTES (2026-12-05)
+
+The revised Nefere scene is now mended in house markup at
+`rewrite/chapter-arc1-05-revised-scene-mended-HELD-2026-12-05.md` — **4,116 bytes, 13/13 divs,
+13 dialogue-blocks, zero-tolerance battery 0/0.** It carries Ainz-sama's words as dictated, with the
+mechanical lane applied, and **the revision's disclosure line ("never discloses… not even to the
+parents") pending R1** — if the published birth-disclosure governs instead, beat 10 reverts and the
+rest of the scene stands.
+
+**HELD, not published; the published `chapters/chapter-arc1-05.md` is untouched.** Building the mend
+before the rulings land means the fold, when R1–R6 arrive, is a splice and a verification rather than
+an hour of transcription.
