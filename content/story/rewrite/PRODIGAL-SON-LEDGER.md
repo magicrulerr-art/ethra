@@ -1807,3 +1807,36 @@ check). Structure verified: **51/51 divs**, 39 dialogue-blocks (live 34 + five s
 
 **The live `chapters/chapter-arc1-02.md` is untouched.** Publication is HELD pending his word and
 his ruling on the three ✂ connectives.
+
+---
+
+# PART 25 — CONNECTIVES REJECTED; CH2 PUBLISHED WITHOUT THEM (2026-12-05)
+
+## 25.1 The ruling
+
+Ainz-sama: *"I don't approve the connectives."* All four ✂ sentences are **removed**: the
+toll-and-stomach opener, the grumble-answers hinge, the marsh hinge, and the re-anchored tug line.
+The published opening now carries **only Ainz-sama's own narration**, mechanically mended
+(*Styxian*, *I'm* ×2, *We'll miss*, *legion's*, doubled spaces, *Dried fire beetle meat* per
+ruling 1, residential gardens per ruling 5, gate-wall/market-wall stall band per ruling 4). The
+live seam line *"As he thinks this, he feels a slight tug on his belt."* is **restored verbatim**,
+so the splice from the existing scene is byte-identical (`tail_identical True`).
+
+**Consequence recorded, not hidden:** the marsh hinge is gone from ch2, so ch2 no longer names the
+marsh. The canon survives elsewhere — ch1's *"We lost track of him after he exited the marshes"* and
+Arcs II–VII — so no canon debt attaches to the removal.
+
+## 25.2 The publish
+
+- Displaced Draft Two bytes backed up to
+  `rewrite/superseded/chapter-arc1-02-drafttwo-2026-12-04-superseded.md` — 8,318 B, sha
+  `2a64411eda7c`.
+- Corrected chapter placed at `content/story/chapters/chapter-arc1-02.md` — **10,471 B, sha
+  `3cfbb1a045bf`**, 51/51 divs, zero-tolerance battery 0/0.
+- Corrected opening kept as its own record:
+  `rewrite/chapter-arc1-02-homecoming-opening-CORRECTED-2026-12-05.md`.
+- **HTTP proof** over `/api/chapter/arc1-ch02`: the served payload carries *"Fifteen coin as
+  tax?!"*, the smudged-"A" paragraph, *"Warm melon juice, just one coin!!"*, *'I'm home.'* and the
+  restored seam line.
+
+Push remains blocked on the write-scope credential; the commit is local and safe.
