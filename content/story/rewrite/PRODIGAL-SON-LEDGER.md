@@ -1925,3 +1925,54 @@ pre-Mare unversioned cover, which the site continues to serve. `CANONICAL_VERSIO
 **Conclusion recorded:** the green-serpent beat is blocked on the backend, not on the brief. It waits
 for `Qwen-Image-2.1-Turbo` (currently DOWN, `http=500` on a minimal prompt) or a ruling from
 Ainz-sama. Chapter 5 ships no cover until then.
+
+---
+
+# PART 29 — CH5 REVISION INTAKED: ONE INVERSION, ONE SCOPE CHANGE, ONE NEW DEVICE (2026-12-05)
+
+Ainz-sama revised the Nefere illusion-test / sigil-reveal scene of `chapter-arc1-05.md`. Sealed
+verbatim at `rewrite/source/chapter-arc1-05-revision-2026-12-05.md` (2,915 B). **The published chapter
+is untouched; nothing mended or published without his word.**
+
+## 29.1 What repays canon
+
+- The **incense-stick clock** opener ties the scene to the established ceremony clock
+  (`chapter-arc3-03.md:364`) and settles which ceremony "today" is.
+- **Ajani's ringing ears, blurring vision and the buzz in his head** carry ch3's concussion through
+  the test, raising the stakes of a concussed cub still passing it.
+- The **green death** line stays triple-grounded (bestiary Iris Serpent; L'vat's training; the
+  `chapter-arc7-01.md:49` pit).
+- The **sigil** lands on established heraldry: family sigils (`chapter-arc6-02.md:454`) and Kira's
+  crooked Brightmane sigil (`chapter-arc4-05.md:358`). The "A" crest finally has a mechanism.
+- **Three thousand years of the Empire** matches the published Empire age.
+
+## 29.2 The one inversion
+
+Published: *"My clan only discloses this mark to the parents of the heir the moment he is born."*
+Revision: *"My clan never discloses this mark not even to the parents of the royal heirs."* Both
+cannot stand. If the revision governs, the **published ch5 must be re-mended**, not merely amended
+here. Ask R1.
+
+## 29.3 The scope change and the new device
+
+- Published *"Every royal has their own sigil"* vs revision *"every cub we have trained since the
+  beginning of the empire has its own sigil… as a training aid."* Does the clan train non-royal
+  cubs? Ask R2.
+- **"signet" is 0 hits** in the published corpus, while `chapter-arc6-02.md:514` already carries a
+  **royal seal** — a golden disk etched with the four pillars. Two royal authentication devices now
+  exist. Ask R3.
+- New title form *"his royal highness Ajani"* (R4) and the secrecy clause *"it must never leave this
+  chamber"* (R5).
+
+## 29.4 A correction to MY own record
+
+The revision states the serpent's **scales shine with the light** — so scales are authorial canon. My
+ch5 cover negatives banned scales as drift; **that ban was my over-reach, not Ainz-sama's canon.** The
+v1–v4 rejections stand only on fangs, tongue, drips, the human hand and the photoreal render; any
+future forge lifts the scale ban.
+
+## 29.5 Mechanical lane (on his go)
+
+*woh*→*Woh*; *cant*→*can't*; *neferes*→*Nefere's*; *emoeror*→*emperor*; *beggining*→*beginning*;
+*its not golden colored*→*it's not golden-coloured*-class; *speaks is vision*→*his vision*;
+*infront*→*in front*; doubled spaces.
