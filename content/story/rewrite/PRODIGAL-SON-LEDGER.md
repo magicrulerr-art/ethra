@@ -761,3 +761,577 @@ the drawer never rendered a page for me, and `?section=story&chapter=arc1-ch03` 
 **the text is proved live over HTTP and the shelf title is proved in the DOM; the painted page is not proved
 by my own eyes.** Ainz-sama's browser is the eye for that. The old opens stand: H1–H17, F1–F13, the F1
 stripes ruling that gates the ch4 plate, the cover verdicts on `arc1-01-v6`/`arc1-02-v8`, and the GitHub 403.
+
+## 13.4 The second surface — and the likelier answer to "I don't see it"
+
+Probing further found a cause no local edit can touch. The site has **two** delivery surfaces, and they are
+not in sync:
+
+| Surface | What it is | State today |
+|---|---|---|
+| `http://127.0.0.1:8790` (and Tailscale) | the live Flask writer, reads `content/` per request | **Draft Two** — ch3 *Reunion*, ch4 *The Missing Heir* (proved in §13.2) |
+| `https://magicrulerr-art.github.io/ethra/` | GitHub Pages, served from a **baked** mirror | **frozen at the last successful push** |
+
+The public endpoint was fetched, not assumed: `GET https://magicrulerr-art.github.io/ethra/api/chapters`
+returns `The Pact` ×3, `The Styx` ×3, `The Missing Heir` ×0, `"Reunion"` ×0 — the local mirror on disk was in
+the same state, every baked file stamped **2026-08-25 11:28**.
+
+How the mirror is made, from `.github/workflows/pages.yml`: a push to `main` checks out the repo, installs
+flask, runs `python tools/export_static.py`, and uploads `_pages/` to Pages. `_pages/` is **gitignored**
+(line 28) — build output, never committed. So the public site is exactly as fresh as the last commit that
+reached `origin/main`, and that commit is **`d2ad91c`, 2026-10-05 18:32** — two months of work, **6 commits and
+85 files (34,691 insertions)** including the whole Draft Two publication of Arc I, is stranded locally by the
+403.
+
+I re-baked locally (`python tools/export_static.py` → *exported 126 documents, 596.8 MB*) and verified the
+baked artefacts themselves: `_pages/api/chapters` now reads `MissingHeir` ×3, `Reunion` ×3, `Pact` ×0,
+`Styx` ×0; `_pages/api/chapter/arc1-ch03` 13,905 B with `Reunion` and no `The Pact`; `…arc1-ch04` 8,216 B
+with `The Missing Heir` and no `The Styx` — byte-for-byte what the local server renders. The bake costs the
+repository nothing (gitignored), so the mirror is ready the instant a push succeeds.
+
+**Conclusion for the record:** one successful `git push origin main` is the single gate between the public
+site and Draft Two — CI does the rest. Until the credential is fixed, anything I publish is visible only on
+the local/Tailscale surface.
+
+## 13.5 Correction to §13.3, and the reader's true fetch path
+
+Two refinements to what I wrote above, both from reading `static/js/ethra_core.js` (both copies identical,
+35,720 B, served 200 at `/static/js/ethra_core.js?v=25`).
+
+1. The veil is **not removed**, only classed `gone` — so counting the words *"The shelf waits"* in the
+   accessibility tree measures presence, not visibility. My earlier conclusion ("drawer never rendered")
+   rested on a bad instrument as much as on the automation.
+2. The reader is lazy: `selectArc()` wakes the first `.chapter-tab`, and the tab fetches
+   **`/ethra/api/chapter/<id>`** — the `/ethra` prefix, stripped by the local PrefixMiddleware, which is also
+   the path Pages serves baked. I probed that exact URL: `arc1-ch03` → 200, 13,865 B, `Reunion` present,
+   `The Pact` absent; `arc1-ch04` → 200, 8,196 B, `The Missing Heir` present, `The Styx` absent. **That is the
+   body the folio injects**, so the painted page is proved one hop from the DOM.
+3. The shelf's 20 `.arc-tab` spines were enumerated and the six Arc I chapter tabs read, in order: *The
+   Prodigal Son · Reunion at the Gates · Reunion · The Missing Heir · The Four Pillars · The Passing* — the
+   new spines are in the reader's own navigation. What I could **not** do is fire the `click` listener: the
+   locator resolved to one node, the event dispatched, `bounding_box` returned 942×110 60×176, and
+   `#section-story` never gained `reading` (the class `selectArc` sets). `Space` is unsupported by this
+   backend's `press`, and `Enter` did nothing, so the tabs are not keyboard-activating either. I report this
+   as an **unresolved automation limit**, not as a defect in the shelf — I have no evidence a real pointer
+   fails, and Ainz-sama's own click is the cleanest test of it.
+
+---
+
+# PART 14 — EDITORIAL VERDICT: DRAFT ONE ch1–4 vs DRAFT TWO ch1–4 (2026-12-04)
+
+Ainz-sama asked which set of four is better, with metrics. Six measurement passes were run over the eight
+files; two passes had to be discarded as instrument error, recorded below so the number can be trusted.
+
+## 14.0 The instrument error, stated first
+
+My first duplication counts were wrong in both directions. The scrub `re.sub(r"[*>#`]+", " ", raw)` ran
+**before** tag removal, so it ate the `>` of every `<div class="dialogue-block">` and left the attribute words
+behind as ordinary prose. Since those words repeat once per dialogue block, raw duplication became a proxy for
+*block count*: Draft Two's "repetition" measured 60–106/1k against Draft One's 25–48/1k — an artifact, because
+Draft Two has 132 dialogue blocks to Draft One's 49. The tell was the gram list itself: `31× div class
+dialogue-block p`. Corrected, the honest measures are (a) **narration-only** duplication (block lines removed
+entirely) and (b) whole-text duplication with tags removed *first* (pass v4). Both favour Draft Two. Speech
+attribution was also measured twice, with a 2-line and a 3-line lead-in window (11.3% vs 38.6% for Draft One);
+the range is quoted rather than one figure.
+
+## 14.1 The seven axes (measured on the same battery)
+
+| Axis | Draft One | Draft Two | Better |
+|---|---|---|---|
+| Canon anchor density (anchors/1k words) | 44.0 | **70.2** (+60%) | TWO |
+| Interiority — thought as % of words | **0.0** (0 thought-blocks in four chapters) | **6.3** (28 blocks) | TWO |
+| Speech attribution (% turns with a name or speech-verb at hand) | 11–39% | **64–67%** | TWO |
+| Duplication, narration only (dup-4g/1k) | 9.57 | **4.44** (−54%) | TWO |
+| Duplication, whole text, tags stripped first | 19.41 | **4.14** (−79%) | TWO |
+| Lexical variety (TTR) | 34.1% | **37.9%** | TWO |
+| Sensory vocabulary (/1k words) | **11.79** | 5.64 (−52%) | ONE |
+| Stage-direction connectives ("then", "immediately", "in an instant", "executes") /1k narration | **1.76** | 13.23 (7.5×) | ONE |
+| Present-tense share of narration — the other 48 chapters average **0.4%** (median 0.0, max 3.4) | ~15% | **81%** (ch2 95.3, ch3 94.7, ch4 100.0) | ONE |
+| Turn length (mean words per speech turn) | 56.6 (oratory) | 16.0 (volley) | register choice |
+| Chapter length (mean / rms spread) | 1,702 / ±43 | 1,538 / **±517** (2,261 · 1,349 · 2,195 · 1,347) | ONE (pacing) |
+| True voice leaks in the published text | 3 — *"Ok... here it goes. Press the palm to the door…"* (ch4), "amongst", "slow, rhythmic" | 1 — "informal meeting" (ch1) | TWO |
+
+## 14.2 Weighted total — book-first weighting
+
+Weights: canon .20 · interiority .15 · dialogue craft .15 · duplication .15 · sensory texture .15 · tense
+consistency .10 · scene-not-summary .10. Winner of an axis = 10, loser = 10 × (its value ÷ winner's).
+
+| | Draft One | Draft Two |
+|---|---|---|
+| canon .20 | 1.25 | 2.00 |
+| interiority .15 | 0.00 | 1.50 |
+| dialogue .15 | 0.54 | 1.50 |
+| duplication .15 | 0.32 | 1.50 |
+| sensory .15 | 1.50 | 0.72 |
+| tense .10 | 1.00 | 0.19 |
+| summary .10 | 1.00 | 0.13 |
+| **TOTAL** | **5.6 / 10** | **7.5 / 10** |
+
+**Verdict: the new four are the better set** — decisively on the axes that decide whether the world holds
+together and whether a scene reads as a scene.
+
+## 14.3 Sensitivity — prose-first weighting flips it
+
+Re-weight for sentence-level beauty instead (sensory .30 · tense .20 · summary .20 · canon .10 · interiority
+.10 · dialogue .05 · duplication .05): **Draft One 7.9, Draft Two 5.1.** So the honest sentence is:
+
+> **Draft Two is the better book; Draft One is the better prose.**
+
+Where Draft One genuinely wins, it wins for real reasons: sensory vocabulary 2.1× richer
+(*"the smell of blood and musk was so thick it was almost a taste"*), no connective choreography, and past
+tense that matches the other 48 chapters. Its mythic register in ch4 is deliberate litany, not slippage
+(*"chosen by the deep"* ×3, *"the amber pool rippled"* ×3) — protected material, and it stays protected.
+
+## 14.4 Per-chapter notes
+
+- **Two ch1 "The Prodigal Son"** — strongest single chapter in either set: 2,261 words, 31 turns, 13.0%
+  interiority, narration duplication 3.50/1k.
+- **Two ch3 "Reunion"** — best canon density anywhere: 76.5 anchors/1k, 81.6% attribution, 0.71/1k duplication.
+- **Two ch4 "The Missing Heir"** — weakest prose of the new set: 100% present tense, 22.9 connectives/1k,
+  3.0 sensory/1k, 1,347 words. It is a shot list wearing a chapter's clothes.
+- **One ch4 "The Styx"** — the beautiful one and the leaky one at once: 18.1 figurative/1k, and the author's
+  own voice inside the prose (*"Ok... here it goes."*).
+
+## 14.5 What metrics cannot see (my dissent against my own table)
+
+The numbers cannot feel Uthgard's speeches — Draft One's king speaks in 56-word periods of genuine grief, and
+part of that amplitude is deliberately protected (the Kyre-Tree negotiation, the mythic passages, Ajani's
+dual register). Draft Two's 16-word turns read faster but cost some of that solemnity. And the new four are
+Ainz-sama's own dictation: the comparison is partly his instinct of November against his instinct of June,
+which is why "which is better" is a question about the author, not only the text.
+
+## 14.6 The three-number fix list for a Draft Two.5
+
+Nothing here asks for a rewrite — it asks for a polish pass with targets taken from Draft One's own strengths:
+
+1. **Tense**: narration present-tense share 81% → **≤5%**, to match the library's 0.4%. Speech unaffected.
+2. **Connective choreography**: 13.23/1k → **≤4/1k**; replace "then / immediately / in an instant" with the
+   action itself.
+3. **Sensory density**: 5.64/1k → **≥10/1k**, weighted to smell (Ethra's signature; only 0.84/1k today
+   against 28.4/1k of sight-language in the old draft).
+
+Length is a fourth, softer target: two chapters at ~1,350 words against two at ~2,200 — either give ch2/ch4 a
+second scene or let them stand as interludes. Ainz-sama's call, not mine.
+
+---
+
+# PART 15 — MARE'S OPINION (asked for directly, 2026-12-04)
+
+Ainz-sama: "you did not give me your opinion." Correct. Part 14 measured; this part judges. Read with the
+text open, not from memory.
+
+## 15.1 The two sets are not drafts of one text — they are two architectures
+
+- **Draft One Arc I** is *places*: ch1 "The White Dawn" (arena walk → Chamber of Reflection), ch4 "The Styx"
+  (the blossom). A prince moves through a world and the world is shown.
+- **Draft Two Arc I (published)** is *arguments*: ch1 "The Prodigal Son" (war table, four guilty advisors),
+  ch2 "Reunion at the Gates", ch3 "Reunion", ch4 "The Missing Heir" (impostor scene), ch5 "The Four Pillars"
+  (the pact), ch6 "The Passing". Powers contend and a thesis is proved.
+
+A chapter is better when it has a claim it is making. Draft One ch1 shows; Draft Two ch1 proves
+*"the Empire is a machine sustained by four people's guilt"* — the withered hand Uthgard hides, Nefere's
+commissioned fake mane, Kareth's student who never lost a spar, Sylva's thirteen years and her triple-checked
+omens, and then the release valve: *"This is all my fault," thought the four in unison.*
+
+## 15.2 The keystone exists in BOTH — and the new one is better, because it argues
+
+Verified: the corridor/pact scene is Draft One **ch4 "The Styx"** and Draft Two **ch5 "The Four Pillars"**.
+Draft One's Tree monologues and accepts Ajani's gift. Draft Two's Tree **objects**:
+
+> "But the Rune-Belt is not yours to give... It would change the balance of power among the races in ways even
+> I cannot foresee... does the Rune-Belt desire it?"
+
+That is the superior engine. In Draft One Ajani solves the plot by *offering*; in Draft Two the Tree points out
+that the offer harms the wolves, the lotus, the Hummans, the Stripe Paws, the Pyrinae and the Threx, who were
+never consulted. A corridor through the Rune-Belt is not neutral — it displaces six peoples. **That paragraph
+is the moral engine of every arc after this one, and Draft One does not contain it.**
+
+## 15.3 What Draft Two lost, verified by grep
+
+`lonely` — **zero occurrences anywhere in published Arc I.** The Tree's character in Draft One is:
+
+> "I do not desire worship. I am not a god. I am old. I am patient. I am hungry. And I am lonely."
+
+and the tithe-inversion:
+
+> "He offered me his life—not in tribute, not in tithe, but in risk."
+
+Draft Two ch5 gives the Tree a *position*; Draft One ch4 gives it a *character*. The position is better drama.
+The character is the one worth more. Also absent from Draft Two: the arena walk that introduces six races in one
+continuous camera move — Bright Paw veterans, Shadow Paws in the northern tiers, Stripe Paws thumping tails,
+Pyrinae Hydromancers with rune-glass staves, Humman merchants scribbling — and above all the Lament introduced
+by what it refuses to do:
+
+> "The Lament does not move. Its multifaceted eyes track Ajani across the sand, but it offers no gesture, no
+> hum, no sign of acknowledgment. Its silence is absolute."
+
+## 15.4 Ranking
+
+1. **Draft Two ch1 "The Prodigal Son"** — best chapter in either set. It is a machine with four levers.
+2. **Draft One ch4 "The Styx"** — best passage-set; the keystone, and still holds the loneliness beat.
+3. **Draft Two ch5 "The Four Pillars"** — best *argument*; worse *voice* than its own source.
+4. **Draft Two ch6 "The Passing"** — earns its ending; the Lightbringer's fire passing and the old king fading
+   is the right close.
+5. **Draft One ch1 "The White Dawn"** — finest world-introduction, weakest plot; carries two authorial
+   intrusions ("Your move, Ajani.", and in ch4 "Ok... here it goes.").
+6. **Draft Two ch4 "The Missing Heir"** — weakest. 100% present tense, connective choreography, and **no
+   interiority for Ajani at all** in a scene where he is knocked unconscious for half of it. Its one jewel is
+   the closing measure: *"until they reach the palace, three incense sticks later."*
+
+## 15.5 The opinion, in one sentence
+
+**Draft Two is the better novel; Draft One is the better mine — and three veins in it have not been struck yet.**
+The right move is a graft, not a choice.
+
+## 15.6 Three surgical transfers I would propose (awaiting his word — nothing started)
+
+1. **The walk** — Draft One's arena arrival (six races + the Lament's absolute silence) into Draft Two ch2
+   "Reunion at the Gates", which already opens on the odors and sounds of Styxian.
+2. **The loneliness beat** — "I am old. I am patient. I am hungry. And I am lonely." plus the tithe-inversion,
+   into Draft Two ch5. **Consequence to name:** this makes loneliness a canonical attribute of the Kyre Tree
+   and should be recorded in `bestiary.md` / the world lore, not left as dialogue only.
+3. **The three leaks out** — "Ok... here it goes.", "Your move, Ajani.", "the Tyant's face".
+
+Tense and connective polish (Part 14 §14.6) now ranks **below** this graft: tense is a surface uniformity
+problem, the missing loneliness is a structural loss.
+
+---
+
+# PART 16 — CORRECTION TO PART 15 (2026-12-04): I COMPARED HIS NEW WORK AGAINST THE OLD AND CALLED IT NEW
+
+Ainz-sama: *"I haven't gotten that far, I've only given you four chapters so far... the last chapter ended on
+Ajani fainting in the royal chamber."* PART 15 is therefore wrong in three places. Recorded, not rewritten.
+
+## 16.1 The inventory, by hash
+
+| File | Bytes | sha256[:12] | Whose |
+|---|---|---|---|
+| `draft_one/chapter-arc1-05.md` "The Four Pillars" | 9,148 | `517a16ed12ab` | OLD |
+| `chapters/chapter-arc1-05.md` (live) "The Four Pillars" | 9,148 | `517a16ed12ab` | **byte-identical to OLD** |
+| `draft_one/chapter-arc1-06.md` "The Passing" | 6,172 | `8da0c33a38a4` | OLD |
+| `chapters/chapter-arc1-06.md` (live) "The Passing" | 6,172 | `8da0c33a38a4` | **byte-identical to OLD** |
+
+Old Arc I: 1 The White Dawn · 2 The Chamber · 3 The Pact · 4 The Styx · 5 The Four Pillars · 6 The Passing.
+New Arc I (Ainz-sama's dictation, four chapters only): 1 The Prodigal Son · 2 Reunion at the Gates ·
+3 Reunion · 4 The Missing Heir.
+
+**So live Arc I is a hybrid: four new chapters over two old ones.** PART 15 §15.2 praised "the new pact scene"
+— the Rune-Belt objection at `chapter-arc1-05.md:6` — and that sentence is **Draft One's own**, old text,
+not his. §15.3's "what the new architecture lost" is likewise mis-framed: the loneliness beat lives in Draft
+One ch4 "The Styx", and the new four have not reached the Tree at all. §15.4's rankings for "new ch5" and
+"new ch6" are struck. §15.6's graft targets do not exist — there is no new ch5 to graft into.
+
+PART 14 stands untouched: it compared `draft_one/chapter-arc1-01..04` against `rewrite/chapter-arc1-01..04`,
+the right files on both sides.
+
+## 16.2 The seam defect — live on the site right now
+
+New ch4 ends:
+
+> "This is heard by everyone near, and the procession continues in silence until they reach the palace, three
+> incense sticks later."
+
+Old ch5 — byte-identical on the live site — opens **mid-negotiation, underground**:
+
+> "The blossom drew back, and the voice hardened—not with anger, but with the slow, grinding weight of a
+> decision being made."
+
+with the corridor already offered, the green spear already blazing, and Ajani already in the chamber beneath
+the earth. A reader passing from chapter 4 to chapter 5 on the public site jumps from a palace procession in
+the city to an underground scene in progress: no descent, no meeting, no offer. **Arc I as published does not
+join.** This is invisible to every metric in PART 14 and only visible by reading the seam.
+
+## 16.3 What the two sets actually are
+
+They are not rival versions of one half. They are **different halves**.
+
+- Old 1–4: arena return → the Chamber (Uthgard explains the Lightbringer's fire) → the Pact → the Styx. Fast
+  into the mythic; the world's central event lands by chapter 4.
+- New 1–4: war table → the east gate → the reunion → the arena accusation. Slower, ensemble, political; the
+  mythic has not begun.
+
+So the corrected opinion: **the new four are the better opening; the old four are the better second half;
+neither is yet the better novel, because neither is finished.** The new four make the Empire a machine of
+guilty people and make Ajani's return a factional event (Raja, Sylva, Vex, Malakai, the four branch families)
+rather than a ceremonial walk. The old four deliver the mythic quickly and beautifully, and still hold the
+best single argument in the project — the Rune-Belt objection, that a corridor of roots displaces six peoples
+who were never consulted.
+
+## 16.4 What survives of PART 15
+
+- The arena walk in Draft One ch1 (six races in one camera move; the Lament's *"silence is absolute"*) is
+  still world-introduction the new four lack, and is still worth salvaging into new ch2 or ch4.
+- The loneliness beat and the tithe-inversion in Draft One ch4 are still the Tree's best lines, and are still
+  unsaid anywhere in the new four — but as *material waiting for him*, not as a loss he caused.
+- The three leaks ("Ok... here it goes.", "Your move, Ajani.", "the Tyant's face") are all in old text.
+
+## 16.5 Open question put to Ainz-sama
+
+He says the last chapter ended on **Ajani fainting in the royal chamber**. The fourth chapter I hold ends on
+the procession to the palace, *"three incense sticks later"* — no fainting, no royal chamber. Either a chapter
+never reached me, or he is recalling Draft One ch2 "The Chamber". **Not guessed at; asked.**
+
+## 16.6 Recommendations, all blocked on his word
+
+1. **The seam** — either take live ch5/ch6 down and mark Arc I "four chapters published, to be continued", or
+   leave it and bridge when he writes ch5. I will not alter the live site unilaterally.
+2. **When he writes the new ch5**, Draft One ch4 and ch5 are the quarry: the loneliness beat, the
+   tithe-inversion, and the Rune-Belt objection are all his own already-written lines.
+3. **The graft of PART 15 §15.6 is withdrawn** until a new ch5 exists.
+
+---
+
+# PART 17 — CHAPTER 5 INTAKE: "THE ROYAL CHAMBER" (dictated 2026-12-04, sealed, NOT published)
+
+Ainz-sama supplied the chapter I was missing — the one that ends on Ajani fainting. Verbatim intake first, per
+the standing protocol; **no manuscript edit made**, and §17.6 says why.
+
+## 17.1 The seal
+
+| | |
+|---|---|
+| `rewrite/source/chapter-arc1-05-ainz-dictation-2026-12-04.md` | **7,009 B** |
+| sha256 | `34924a02c8f3a872820888325c82ee4fc64cfafb5bba2eefa4052e075064acec` |
+| Size | 1,299 words · 50 lines · 39 quoted turns |
+
+Nothing altered. His spellings stand as given, including **Utghard** (×5) against the house form **Uthgard**,
+and the orphaned opening line `>My son you're back`, which appears before the prose and never again (§17.5 R1).
+
+## 17.2 The beats
+
+Procession enters the palace · Uthgard says **"Leave us"** and motions Ajani into the royal chamber · Sylva,
+Kareth and Nefere object in unison, *"My sun!"*, and are repeated down · Kareth questions a terrified Kira
+outside while father and son go in · Ajani waits **practically naked** · Uthgard reaches behind the throne for
+**an exquisitely made purple robe, golden embroidery on the sleeves, the coat of arms of the Wengari on the
+back**, rubs it affectionately, tosses it at his feet: *"Put that on."* · *"So, you are my son? that is what
+you claim?"* · *"I know I am not thirteen anymore, but do you really do not recognize me father?"* · *"My son
+left this place seven years ago, we exchanged only one word before he left."* He walks down menacingly:
+**"What did I say?"** · Ajani's cold sweat, *'is he going to kill me for real?'*, and the stammered
+**"all I can remember is crying over my mothers bed, she died before my birthday"** · **Uthgard breaks**,
+lifts him off the ground — *"My Son!!! its truly you!!! you're Alive!!!!"* — sets him down, *"Ejem.. yes"*,
+recovers the persona, **"Let them enter!"**, and thinks *'Not a single broken bone… he took my blow in full
+force and Sylvas next… our son grew into a fine wengari Layla'* · the advisors enter, Kira pulls the robe, he
+kneels with visible strain, Sylva grins, Kareth and Nefere smile warmly · *"Are you really the prince?"* /
+*"I told you!!"* · **"I am convinced the wengari standing before us, is My son Ajani Brightmane"** ·
+**"Silvermane, I go by Silver Mane now, but I might need to go by No mane soon father… you took the few I
+had!"** — pointing to the empty space in his mane · Uthgard guilty, then **"You might test him now"** ·
+*'Grandfather told me it would be like this, that no one would believe me'* · **Kareth fights him** — grabs the
+new robe, elbow to the face, a great clap, Kira covers her eyes, Uthgard: *"Look little one, your friend is
+doing fine"*, and the elbow is **parried with a paw** · knee to the plexus again, elbow evaded, a scratch:
+*"a shadow paw scratch is as good as death"* / *"does it sting harder than the green death venom?"* · Kareth
+stops, undone: *"Hes sloppy, dull and utterly unwengari, but I couldn't land a single clean blow… he is as
+soft as the prince, always getting hurt trying to protect others"* · Nefere: the ceremony is **a couple of
+incense sticks away** · *"how did you make the light move?"* / *"my ears are ringing"* · Nefere speaks
+**"woh"** — a static, perfect three-dimensional Woh in her hand, **golden** · Ajani opens his hand and a
+**serpent** comes out, **green**, scales shining, **moving as if alive**; Nefere passes her hand through it
+and **it does not dissolve** · *"I just pictured how a real green death looks, I have.. intimate experience
+with them"* · **the royal sigil**: every royal carries their own, taught from birth, marked into every
+sorcery — a barely visible crest with an **"A"** on the serpent's head · the clan discloses the mark only to
+the parents at the heir's birth · **Uthgard's ring**, *"Light"*, projects the same symbol on the ground —
+*"in three thousand years of the empire, this is the first time my clan has had to use it"* · Nefere kneels:
+*"My prince, this tutor welcomes you back"* · Kareth: *"It's been a long time"* · Sylva, begrudgingly: *"My
+prince"* — **and Ajani faints**, the sorcery focus and the plexus blows having taken their toll.
+
+## 17.3 What the chapter repays — verified against the corpus, not memory
+
+1. **The green serpent is the best-grounded invention in the dictation.** `bestiary.md:315` names the
+   **"green death"** as the **Iris Serpent**, apex predator of the Flickermarch, and states plainly:
+   *"Used by L'vat to train Ajani."* `chapter-arc7-01.md:49` has L'vat drop him into a pit of them and never
+   say *well done*. `chapter-arc6-04.md:594` gives Ajani's own fifth form — **"Serpent's Fang"** — modeled on
+   Iris Serpents he fought for a year. And the old ch5 already established his light as **green**, "not the
+   warm gold of the Bright Paw legacy but… the deep green of the Flickermarch, of the Mycelial Deep." So the
+   serpent is not a flourish: it is his trauma, his form, and his light in one image, and **"I have intimate
+   experience with them" is literally true in canon.**
+2. **"Silver Mane" was already his name in published ch2** — `chapter-arc1-02.md:126`: *"My name is Ajani.
+   Ajani Silver Mane. My father is the emperor, Uthgard IX."* This chapter therefore **closes the open ledger
+   ask** recorded at line 321 ("keep, wear-as-insult, or house form"): he wears it as a joke about his own
+   missing mane. That is the third option, and it is the best one.
+3. **Kareth's testimony is the right proof.** He cannot refute the claim, so he testifies to what a fake
+   cannot imitate: *"he is as soft as the prince, always getting hurt trying to protect others."* Identity,
+   not skill. It also pays ch1's Kareth — *"Did I not train that cub enough?"*
+4. **Uthgard's thought reconciles with ch4 exactly** — *"he took my blow in full force and Sylvas next and he
+   is only barely bruised"* against ch4's *"I hit him with my full force. He should have broken ribs."*
+5. **"Three thousand years of the empire"** matches the old ch1 (*vanished three thousand years ago*) and the
+   old ch2 (*three millennia* of gardens).
+6. **The sigil doctrine lands on established heraldry** — family sigils golden/striped/shadowed/mottled
+   (`chapter-arc6-02.md:454`), Kira's own *"small, crooked Brightmane sigil"* (`chapter-arc4-05.md:358`), and
+   the royal seal *"a small, golden disk etched with the four pillars"* (`chapter-arc6-02.md:514`). The new
+   claim is only that **sorcery itself carries the mark**.
+7. **Nefere's "crybaby who always reached for his mother… tried to skip the sorcery lessons" does not
+   contradict ch1's Kareth — "He never lost a spar."** Kareth taught arms (fifth legion, Ludus Magnus tutor);
+   Nefere taught sorcery. Talent in one, negligence in the other, and both were guilty for different reasons.
+   That is a reconciliation, not a conflict.
+
+## 17.4 Two of my own earlier claims, corrected by this chapter's greps
+
+- **H13 ("plexus", ledger line 671) claimed zero hits in the corpus. That was WRONG.** It is attested in
+  Arc III: `chapter-arc3-05.md:224` and `:232` — *"Styx style, first form: aim for her shoulder, when she
+  deflects point to the plexus. Dead in two moves."* — and `:235`, *"toward her solar plexus."* So *plexus*
+  is house vocabulary, and it is **Ajani's own doctrine**. H13 closed; not an anatomism from our world.
+- **H15 ("three incense sticks", ledger line 679) claimed a new unit with only *fortnight* and *sundown* in
+  the corpus. Also WRONG.** Arc III measures a whole tournament phase on it: `chapter-arc3-03.md:337` *"Three
+  incense sticks to fight"*, `:364` *"a single incense stick—thick as a Wengari's thumb, dark with age and
+  fragrant with desert herbs"*, `:389` *"less than a quarter of an incense stick"*, `:460` *"crumbled into
+  ash."* The unit is established, physically described, and used as a clock. **H15 closed by the corpus** —
+  and this chapter's *"a couple of incense sticks away"* is the same clock, which also partly answers the
+  ch4 ask about which ceremony is "today's".
+
+## 17.5 Asks — R1 to R14 (all blocked on his word; none acted on)
+
+- **R1 — the orphaned opening.** `>My son you're back` appears before the prose and never again. Is it
+  Uthgard's greeting at the palace door to be worked into the scene, or the chapter's title? **What is the
+  chapter called?** I will not invent one.
+- **R2 — "Go with my father, I need to do this."** Uthgard is in the room. Does Kira withdraw with the
+  advisors, or is "my father" a slip for someone else?
+- **R3 — the one word is never revealed.** *"We exchanged only one word before he left"* / *"What did I
+  say?"* — the reader is never told what it was. Deliberate (the test was always the grief, not the word), or
+  a thread to pay later?
+- **R4 — when did Layla die?** The ch1 asks (P10) carried *died at his birth*. This chapter and published ch1
+  both place it in his thirteenth year: *"she died before my birthday"* and *"so soon after his wife died."*
+  Which stands? Load-bearing for the whole grief.
+- **R5 — the robe.** Kept behind the throne for seven years. Whose is it — the heir's, from his childhood?
+  And is **purple with gold** now the royal livery? If so it belongs in the style guide.
+- **R6 — the empty space in his mane.** *"You took the few I had!"* and Uthgard looks guilty. What took his
+  mane — shaved, burned, or torn — and does the guilt mean Uthgard did it?
+- **R7 — "Silvermane" / "Silver Mane" in one line.** Published ch2 uses two words. Normalize? (See §17.3.2 —
+  this chapter closes that ask either way.)
+- **R8 — the crest is an "A", but the house is Brightmane.** A personal initial of Ajani, or the house device?
+- **R9 — the failsafe ring versus the royal seal of Arc VI** (*a golden disk etched with the four pillars*).
+  Two regalia, or one object?
+- **R10 — "a shadow paw scratch is as good as death" against an unharmed Ajani.** As written the claim and the
+  scene disagree. Proverbial, or did Kareth hold back?
+- **R11 — "Grandfather."** Uthgard's father — the one who told him *"you must be as the sun"* in ch1 — or
+  Layla's father? Living or dead?
+- **R12 — confirm the reconciliation at §17.3.7** (Kareth = arms, Nefere = sorcery) so the style guide can
+  record who taught what.
+- **R13 — Kareth as "the general of the legions"** against ch1's *"an old Shadow Paw veteran of the fifth
+  legion"* and Vasha's command. Rank order?
+- **R14 — the faint.** Cumulative plexus trauma (Sylva in ch4, Kareth's knee here) plus the sorcery focus.
+  Confirm, so the collapse reads as caused and not arbitrary.
+
+## 17.6 The mend is held, deliberately
+
+Mechanical fixes are ready and unapplied — **Utghard→Uthgard** (×5), **Ajanis→Ajani's**, **Sylvas→Sylva's**,
+**neferes→Nefere's**, **inmense→immense**, **embroderie→embroidery**, **tridimensional→three-dimensional**,
+**begruddingly→begrudgingly**, **tree of them→the three of them**, **infront→in front**, **of the ground→off
+the ground**, **whos→whose**, **is vision→his vision**, **a heir→an heir**, *Ejem*→*Ahem*, contractions
+restored, **Empire / Wengari / Sun** capitalized per the house rules, and the whole set laid into
+`dialogue-block` / `speech-line` / `thought-block` markup.
+
+Held because four points are **authorial, not mechanical**: R1 (no title, and an orphaned first line), R2, R3
+and R4 each change what the sentences say. Baking in my guesses would be worse than waiting. **The moment you
+rule, the mend takes minutes** — and nothing is published until you say so.
+
+## 17.7 The seam, now sharper
+
+Your ch4 ends on the procession to the palace; your ch5 ends on **Ajani fainting in the royal chamber**. The
+live ch5 is still the old "The Four Pillars", opening mid-negotiation underground. So publishing this chapter
+makes the join *worse*, not better: procession → faint → a Tree conversation already in progress. **Arc I on
+the public site needs ch5 and ch6 taken down, or a bridge, before ch5 goes up.** Your call; I will not touch
+the live site unilaterally.
+
+---
+
+# PART 18 — CHAPTER 5 PUBLISHED AS "MY SON YOU'RE BACK" · CHAPTER 6 SEALED (2026-12-04)
+
+Ainz-sama ruled R1 — **"The chapter is called 'My son you're back'"** — and gave the word to publish. He also
+supplied Chapter 6, marked *"what I have so far."*
+
+## 18.1 The publication
+
+| artifact | state |
+|---|---|
+| `chapters/chapter-arc1-05.md` | **"My Son You're Back"** · **9,548 B** · sha **`3aab1bf477b3`** · 1,675 words |
+| markup | **34 `dialogue-block` + 3 `thought-block` = 37 opens, 37 `</div>` closes — balanced**; 34 `speech-line` |
+| residuals | **zero** — no `Utghard`, `Ajanis`, `Sylvas`, `neferes`, `inmense`, `embroderie`, `tridimensional`, `begruddingly`, `tree of them`, `infront`, `Ejem`, `unwengari`, `a heir`, `imposter`; **zero lowercase** `shadow paw / empire / wengari / woh / my sun / bright paw`; 13 capitalized house terms |
+| Draft One preserved | `rewrite/source/chapter-arc1-05-draft-one-served.md` · 9,148 B · sha **`517a16ed12ab`** — **sha-identical to the bytes overwritten**, and to `draft_one/chapter-arc1-05.md` |
+| mended master | `rewrite/chapter-arc1-05-my-son-youre-back.md` · 9,518 B |
+| verbatim seal | `rewrite/source/chapter-arc1-05-ainz-dictation-2026-12-04.md` · 7,009 B · sha `34924a02c8f3…` — untouched |
+
+**Live, over HTTP, no server restart:** `/api/chapter/arc1-ch05` → **9,822 B** with *"My Son You're Back"*
+present, *"The Four Pillars"* **absent**, `blossom` **absent**, `green death` / `sigil` / `Silver Mane`
+present. Shelf JSON: `arc1-ch04` "The Missing Heir" → `next_id: arc1-ch05`, **`next_title: "My Son You're
+Back"`**. `/api/health` → **ok, 7 arcs, 54 chapters**. Arc I now reads: *The Prodigal Son · Reunion at the
+Gates · Reunion · The Missing Heir · My Son You're Back · The Passing.*
+
+## 18.2 Mechanical fixes applied (all itemized, no authorial change)
+
+`Utghard`→**Uthgard** (×5) · `Ajanis`→Ajani's · `Sylvas`→Sylva's · `neferes`→Nefere's · `inmense`→immense ·
+`embroderie`→embroidery · `tridimensional`→three-dimensional · `begruddingly`→begrudgingly · `tree of them`→
+the three of them · `infront`→in front · `of the ground`→off the ground · `whos`→whose · `is vision`→his
+vision · `a heir`→an heir · `Ejem`→Ahem · `unwengari`→un-Wengari · **`woh`→Woh** (house form, per `woh.md`
+and "Woh riders") · `shadow paw`→Shadow Paw · contractions restored (`cant, dont, Im, ive, im, its`) ·
+**stacked `!!!` reduced** per the ch2 precedent (*"My Son!!! its truly you!!! you're Alive!!!!"* → *"My Son!
+It's truly you! You're alive!"*) · chat-dashes and the `- ` speech prefixes removed · **Empire / Wengari /
+Sun** capitalized per house rules · the whole set laid into `dialogue-block` / `speech-line` /
+`thought-block` markup · run-on seams separated.
+
+## 18.3 Three judgment calls, flagged for reversal
+
+1. **The title is title-cased without a comma** — *"My Son You're Back"*, following the ch2 precedent
+   (*"reunion at the gates"* → "Reunion at the Gates"). **No comma added**, because he did not write one.
+   If he wants *"My Son, You're Back"*, it is a one-line change.
+2. **The orphaned first line is consumed by the title and does NOT appear in the body.** Reading it as Uthgard's
+   greeting at the door is the obvious intent, but placing it as a spoken turn would be an authorial addition,
+   not a mechanical one. Say the word and it goes in before *"Leave us."*
+3. **`Silvermane` → `Silver Mane`** normalized to the published ch2 form, but the **double naming kept** as
+   dictated (*"Silver Mane. I go by Silver Mane now…"*) — whether that repetition is deliberate is R7, still
+   open.
+
+## 18.4 The consequence he should know about — the Tree scene is off the shelf
+
+Publishing ch5 over the old ch5 **removed "The Four Pillars" from the live shelf.** Arc I now runs: procession
+(ch4) → recognition and faint (ch5) → **"The Passing"** (ch6, the old coronation, opening *"Above, the sky was
+full of Styx"*). So the live arc **jumps from Ajani fainting to the ceremony's ending**: the descent, the
+blossom, the corridor offer and the **Rune-Belt objection are no longer on the page anywhere.**
+
+That is a *gap*, not the old contradiction — better than PART 17 §17.7's broken join, but Arc I still does
+not contain the pact. Three ways to close it, all his call: **(a)** re-publish the Tree scene as ch6 and move
+"The Passing" to ch7; **(b)** he writes a new Tree scene for the new architecture; **(c)** leave the gap and
+let ch6 "The Families Move" bridge it. Nothing is lost either way — the scene survives byte-identical in
+`draft_one/chapter-arc1-05.md` and `rewrite/source/chapter-arc1-05-draft-one-served.md`, sha `517a16ed12ab`.
+
+## 18.5 Chapter 6 sealed, NOT mended, NOT published
+
+`rewrite/source/chapter-arc1-06-ainz-dictation-2026-12-04.md` · **3,754 B** · sha
+**`bf181ff641903487c18ee52ecae8f12ee33df2e4e5e93cb595238e8a7695f59d`** · **714 words**. Verbatim, spellings
+intact. **Held from the mend** because he called it *"what I have so far"* — an incomplete chapter, and
+`"the families move"` is not yet ruled as a title (it may be one, or a note to me).
+
+**What the fragment already repays, verified against the corpus:**
+
+- **The robe mystery is answered.** Nefere: *"I got the measurements from him. I thought even if he was an
+  impostor, if he was alive he would be that size."* She spent **six years of her own coin** on search parties,
+  heard of **a gigantic Wengari on the northern garrison, undefeated, using green fire, with mane and
+  stripes**, and spent all her savings contracting **the Claw of Xhilva, the best tracker in the Empire**. So
+  the robe that *"fit him as if it was made for him"* fit because she measured a man she was not sure was
+  alive. **R5 is answered by the chapter itself** — and "mane and stripes" is the same clue as **Silver Mane**.
+- **Vex pays off.** *"Your daughter's fantasies have rubbed on you"* — Raja's daughter is Vex, who has been
+  insisting on the heir since ch4. The scoff at Raja is the reader being reminded of her.
+- **Shadow Paw elite canon, new:** the **beacon**, and the **glowing arm bracelets** that identify them, and
+  the epithets **Claws / Ears / Eyes**. Raja is one of the elite.
+- **Xhilva's office, new and load-bearing:** *"Xhilva was looking for the impostors on behalf of the crown, we
+  have culled many but the real one, the one we all saw at some point was the true heir… there is only one way
+  to clean our shame."* So the Shadow Paws **saw the real heir seven years ago**, culled impostors for the
+  crown, and now owe a public backing. **Chandra** is named as **the voice of the Shadow Paws in Styxian**, and
+  the stake is stated flatly: *"if this doesn't work out, the bright paws will cull us."*
+- **Raja's verdict is the chapter's best line** and it contradicts the scoff exactly: *"I saw him offer mercy
+  when no mercy was needed, and be angry for those he should not be angry for… he is the most unsuited royal I
+  have ever seen or heard from."* Mercy-without-need is ch2; anger-for-those-he-shouldn't is ch4.
+- **One structural flag:** the elders' quarters scene is framed as happening *"just as Ajani was being beaten
+  by Kareth"* — a **flashback inside ch6 to a fight ch5 already showed**. Workable, but it should be marked as
+  such or moved, or the reader will think the timeline slipped.
+
+**Asks carried into ch6 (to be ruled when the chapter is complete):** the title; whether Claws/Ears/Eyes are
+Raja's companions' names or offices; **six years versus seven** (he left seven years ago — did the search
+start late, or is the giant recent?); who authorized the robe's making, since Uthgard kept it behind the
+throne and rubbed it affectionately; and whether "the Claw of Xhilva" is a person or an office.
+
+## 18.6 Still blocked on Ainz-sama
+
+R2–R14 of PART 17 (the orphaned line now ruled; *"Go with my father"*, the unrevealed word, **when Layla
+died**, the robe's provenance now answered, **what took his mane**, the "A" crest against Brightmane, the
+failsafe ring versus Arc VI's royal seal, *"as good as death"* against an unharmed Ajani, which grandfather,
+the arms/sorcery teaching split, Kareth's rank, the faint's cause) · the ch5/ch6 shelf question in §18.4 ·
+the ch6 title and completion · covers `arc1-01-v6` / `arc1-02-v8` · the GitHub **403** (now **7** commits
+ahead after this publish) · the scratch sweep.
