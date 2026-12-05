@@ -1902,3 +1902,26 @@ block and ruling appendix; **the mend remains held and unpublished.**
   of Xhilva) **ratified** as canon.
 - **C7 — the chapter is not finished.** More dictation expected; the four-scene order is provisional
   and publication waits.
+
+---
+
+# PART 28 — CH5 COVER v4 REJECTED; STOP RULE ABSOLUTE; FOURTH SCALED-SERPENT RECURRENCE (2026-12-05)
+
+The last re-anchor available for chapter 5 was tried and measured. v4 cropped the whole composition to
+**two paws and the light serpent — no heads, no bodies, no throne** (seed 20261213, 2,333,459 B). It
+succeeded on one attractor and failed on two:
+
+- **Success:** the Plains-Indian bonnet is **gone entirely** — the first ch5 attempt with no head
+  ornament at all, confirming the head-crop lever works when the head is truly absent.
+- **Failure 1:** the **scaled serpent returned for the fourth consecutive time** (v1, v2, v3, v4) —
+  open mouth, fangs, tongue and dripping green droplets. Four recurrences is past the stop-after-two
+  rule; **no v5 will be forged on `Qwen-Image-2512-GGUF`.**
+- **Failure 2:** the aged paw rendered as a bare **human hand**, and the plate came back
+  photorealistic rather than ink wash.
+
+v4 moved to `archive/images-of-ethra/` with a README note; `static/images` for arc1-05 holds only the
+pre-Mare unversioned cover, which the site continues to serve. `CANONICAL_VERSIONS.md` updated.
+
+**Conclusion recorded:** the green-serpent beat is blocked on the backend, not on the brief. It waits
+for `Qwen-Image-2.1-Turbo` (currently DOWN, `http=500` on a minimal prompt) or a ruling from
+Ainz-sama. Chapter 5 ships no cover until then.

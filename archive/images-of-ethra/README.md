@@ -170,3 +170,15 @@ The green-serpent beat needs a backend without the Plains-Indian and scaled-serp
 PART 22. Note also the arc1-04 incident: a tracked pre-Mare `chapter-arc1-04-v2.png` (R20 baseline
 `ebbd6a8`) was overwritten by an early forge and restored with `git checkout`; the clean forge was
 renumbered to the free v3 slot.
+
+## 2026-12-05 — chapter-arc1-05 v4 rejected; the stop rule is absolute (Mare)
+
+`chapter-arc1-05-v4.*` (png/webp) moved out of `static/images/` for the same reason as v1–v3: a
+rejected image left there is served. v4 re-anchored the whole composition to **two paws and the
+light serpent — no heads, no bodies, no throne** — and it worked on one attractor: **the Plains-Indian
+bonnet is gone entirely**, the first ch5 attempt with no head ornament at all. But the
+**scaled-serpent prior returned for the fourth consecutive time** (v1, v2, v3, v4): open mouth, fangs,
+tongue and dripping green droplets. The aged paw also rendered as a bare **human hand**, and the whole
+plate came back photorealistic rather than ink wash. Four recurrences is past the stop-after-two rule;
+**no v5 will be forged on `Qwen-Image-2512-GGUF`.** The green-serpent beat waits for
+`Qwen-Image-2.1-Turbo` (currently DOWN) or a ruling from Ainz-sama.
