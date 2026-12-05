@@ -264,6 +264,9 @@ They hunt in packs and are extremely hard to kill. Killing a Tide Wolf is a **ri
 **Mount — Desert Woh:**
 A desert-adapted theropod mount bred by the Bright Paw Wengari.<span class="creature-inline-img"><picture><source srcset="/static/images/desert-woh-v6.webp" type="image/webp" /><source srcset="/static/images/desert-woh-v6.jpg" type="image/jpeg" /><img src="/static/images/desert-woh-v6.png" alt="Desert Woh" class="creature-portrait" style="max-width:200px;float:right;margin:0 0 0.5em 0.5em;border:1px solid #555;"></picture></span> A cross between a T-Rex and a Stegosaurus — powerful bipedal dinosaur with bony plates along its back, a thick hump, huge toothy head, and padded feet for shifting sand.
 
+**Mount of the Caravan — Fire Feet:**
+Three-meter black lizards with red feet that leave faint scorch marks on the stone — hence the name. Steadfast-attuned, with a homeostatic aura adaptation that holds their body temperature constant through scorching days and freezing nights, which is the only reason a desert crossing is survivable at all. Quick, smart, herbivorous, devoted to the grasses of the Rune-Belt, good swimmers, sure-footed on steep ground — and deadly afraid of fire. The Stripe Paws have bred them since the Third Tyrant's era; their caravans consist entirely of fire feet, and no other Wengari family breeds them. Speed, load and war lines, plus a rare pale breed with red feet and white flank stripes, bred by Korr of the Ghost Wind and thought lost with it. Thirty to thirty-five years. The desert's phrase for a road companion is one who has shared the fire feet's breath on cold desert nights. Full dossier: *creatures/steadfast-desert/fire-feet*.
+
 **Creatures — Fire Beetles:**
 Flicker-attuned, fire-proof predators with massive black chitin that absorbs heat.<span class="creature-inline-img"><picture><source srcset="/static/images/fire-beetle.webp" type="image/webp" /><source srcset="/static/images/fire-beetle.jpg" type="image/jpeg" /><img src="/static/images/fire-beetle.png" alt="Fire Beetles swarming at dusk" class="creature-portrait" style="max-width:200px;float:right;margin:0 0 0.5em 0.5em;border:1px solid #555;"></picture></span> They press against the northern borders of Bright Paw territory, swarm at dawn and dusk, and require constant garrison deployment. The Wallbreaker beetle that breached the west wall is a named historical event in Bright Paw memory. Active at dawn and dusk when Flicker's influence is strongest.
 
@@ -279,6 +282,7 @@ Flicker-attuned, fire-proof predators with massive black chitin that absorbs hea
 **Trade Goods:**
 - Rune-glass (Sorcerously imbued glass)
 - Styx feathers
+- Fire feet — Stripe Paw-bred caravan mounts, sold from the pens in the market districts
 
 ---
 
