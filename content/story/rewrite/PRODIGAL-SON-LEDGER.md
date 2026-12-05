@@ -1245,7 +1245,7 @@ supplied Chapter 6, marked *"what I have so far."*
 | markup | **34 `dialogue-block` + 3 `thought-block` = 37 opens, 37 `</div>` closes — balanced**; 34 `speech-line` |
 | residuals | **zero** — no `Utghard`, `Ajanis`, `Sylvas`, `neferes`, `inmense`, `embroderie`, `tridimensional`, `begruddingly`, `tree of them`, `infront`, `Ejem`, `unwengari`, `a heir`, `imposter`; **zero lowercase** `shadow paw / empire / wengari / woh / my sun / bright paw`; 13 capitalized house terms |
 | Draft One preserved | `rewrite/source/chapter-arc1-05-draft-one-served.md` · 9,148 B · sha **`517a16ed12ab`** — **sha-identical to the bytes overwritten**, and to `draft_one/chapter-arc1-05.md` |
-| mended master | `rewrite/chapter-arc1-05-my-son-youre-back.md` · 9,518 B |
+| mended master | `rewrite/chapter-arc1-05-my-son-youre-back.md` · **9,548 B** · 238 lines, pure LF · **byte-identical to the published copy** (`c == b` verified) |
 | verbatim seal | `rewrite/source/chapter-arc1-05-ainz-dictation-2026-12-04.md` · 7,009 B · sha `34924a02c8f3…` — untouched |
 
 **Live, over HTTP, no server restart:** `/api/chapter/arc1-ch05` → **9,822 B** with *"My Son You're Back"*
