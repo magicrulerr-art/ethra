@@ -1878,3 +1878,27 @@ star stays lowercase.
 C1 title; C2 beacon; C3 the Kareth line; C4 offices (Raja = the Eyes, who holds Claws, and whether
 Chandra holds one of the three or stands above them); C5 whose daughter; C6 Nefere's six-year
 private search, robe and measurements; C7 the four-scene intercut order and the closing cull threat.
+
+---
+
+# PART 27 — CH6 RULINGS C1–C4, C6, C7 RECEIVED; C5 OPEN; MEND HELD (2026-12-05)
+
+Ainz-sama ruled the seven ch6 asks in one line each. Recorded and applied to the mend file's status
+block and ruling appendix; **the mend remains held and unpublished.**
+
+- **C1 — title confirmed:** *The Families Move*, from his seal header. No title was invented.
+- **C2 — beacon ratified** as the Shadow Paw emergency device; the previously zero-hit term is now
+  canon.
+- **C3 — the Kareth anchor** refers to *the immediate previous scene where they spar*. Measured
+  before recording: **no such spar scene exists yet.** Arc I's only sparring is the childhood memory
+  at `chapter-arc1-03.md:143`; Arc IV's is Sera's at `chapter-arc4-03.md:60-72`. Combined with C7
+  ("chapter is not done yet"), the anchor line is **held pending a scene that has not been dictated**,
+  not corrected.
+- **C4 — office roster updated:** **Raja = the Claws.** **Chandra = the elder Shadow Paw stationed in
+  Styxian, functionally similar to a Roman senator.** The Ears and the Eyes remain unnamed in the
+  seal. The standing ruling that Claws/Ears/Eyes are offices now has its first named holder.
+- **C5 — the daughter:** not answered; remains open.
+- **C6 — Nefere's six-year private search** (search parties, the robe, the measurements from the Claw
+  of Xhilva) **ratified** as canon.
+- **C7 — the chapter is not finished.** More dictation expected; the four-scene order is provisional
+  and publication waits.

@@ -2,7 +2,13 @@
 
 **Status:** mechanical mend of Ainz-sama's sealed dictation
 (`rewrite/source/chapter-arc1-06-ainz-dictation-2026-12-04.md`, 3,754 B, sha `bf181ff64190`).
-**NOT published.** Title taken from his seal header line and awaits his confirmation (ask C1).
+**NOT published.** Ruled 2026-12-05 (ledger PART 27): **C1** title *The Families Move* confirmed;
+**C2** *beacon* ratified as the Shadow Paw emergency device; **C4** Raja = the **Claws**, and
+Chandra = the elder Shadow Paw stationed in Styxian, senator-equivalent; **C6** Nefere's six-year
+private search, robe and measurements ratified. **C3 and C7 keep this held:** the Kareth anchor
+points at an immediate previous spar scene that does not yet exist in the corpus — the only sparring
+in Arc I is a childhood memory at `chapter-arc1-03.md:143` — and Ainz-sama says the chapter is not
+finished, so more dictation is expected before publication.
 Mechanical class only: spelling, apostrophes, family/office capitalisation, speech/thought markup,
 doubled spaces, space-before-question-mark. **No authorial change.** Numbered asks C1–C7 at the
 foot and in ledger PART 26.
@@ -183,3 +189,20 @@ Bright Paws will cull us. You are aware of that fact, correct?"</p>
   the Claw are new canon. Ratify, or trim.
 - **C7 — Intercut.** Confirm the four-scene order and that the chapter ends on Chandra's cull
   threat.
+
+## Rulings received 2026-12-05 (ledger PART 27)
+
+- **C1 — TITLE.** *The Families Move* confirmed from the seal header. Shelf title set.
+- **C2 — BEACON.** Ratified as the **Shadow Paw emergency device**. The zero-hit term is now canon.
+- **C3 — THE KARETH ANCHOR.** Ruled: it refers to *the immediate previous scene where they spar*.
+  **Measured:** no such spar scene exists yet in the corpus — Arc I's only sparring is the childhood
+  memory at `chapter-arc1-03.md:143`, and Arc IV's is Sera's at `chapter-arc4-03.md:60-72`. The
+  anchor line is therefore **held pending that scene**, not corrected.
+- **C4 — OFFICES.** **Raja = the Claws.** **Chandra = the elder Shadow Paw stationed in Styxian,
+  functionally similar to a Roman senator.** The Ears and the Eyes remain unnamed in the seal; Raja's
+  scoff-attribution ("the one Raja called the Eyes") and the Ears' reply are unaffected by the ruling.
+- **C5 — THE DAUGHTER.** Not answered; still open.
+- **C6 — NEFERE'S SEARCH.** Ratified: six years of private search parties, the robe, and the
+  measurements taken from the Claw of Xhilva are canon.
+- **C7 — INTERCUT.** Ruled: **the chapter is not done yet.** More dictation expected; this mend is
+  held, not published, and the four-scene order is provisional.
