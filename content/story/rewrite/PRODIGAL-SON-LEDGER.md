@@ -2027,3 +2027,51 @@ Ainz-sama: *"for mechanical passes you have an always approve rule, no need to c
 now on, mechanical class (spelling, apostrophes, capitalisation, doubled spaces, speech/thought
 markup, div balance) is applied **without asking**, and only authorial class (plot, canon, naming,
 titles, disclosure rules, scope) returns to him as numbered asks.
+## PART 32 — R2 ruled (royal cubs), the L'vat line that isn't there, and a corpus-wide speech check (2026-12-05)
+
+**R2 — the sigil scope, ruled.** Ainz-sama: *"It means royal every royal cub."* Applied to the live
+ch5 as a one-word insert: `Every cub we have trained…` → `Every royal cub we have trained since the
+beginning of the Empire has its own sigil.` (`chapter-arc1-05.md`, **10,087 B**, sha
+`774ae16ef35e`, 40/40 divs, "royal cub" ×1, lowercase "empire" ×0). HTTP-proved on
+`/api/chapter/arc1-ch05`. **R3 remains unanswered** (the incomplete sentence: *"…only reference"*).
+
+**The L'vat line — absent from the corpus.** Ainz-sama asked that L'vat say *"if you had given me
+twenty more floral seasons"* instead of *"twenty more years"* in Act 1. Measured: `twenty more
+years` = **0 hits** across all of `content/` (54 served chapters, rewrite masters, sealed
+dictations); `floral season` = **0 hits** corpus-wide. L'vat has **no dialogue at all in Arc I** —
+he appears twice, both narration/thought: `chapter-arc1-01.md:240` (*'Just a few more moments. He
+should be arriving by now.'* — L'vat thinks) and `chapter-arc1-02.md:268` (*'L'vat was right all
+along. We are brutes.'*). So there is no line to replace, and **"floral seasons" would be a new
+time unit** (first attestation). Ask: where does the line go — a scene not yet written, or one of
+the two Arc I references? And is a "floral season" a Threx/marsh measure (L'vat's register) or an
+imperial one?
+
+**Speech check — Arc I is clean; the corpus has four findings.** Instrument: a sweep of every
+`<span class="speech">` / `<p class="speech-line">` block in all 54 served chapters against the
+guide's binding speech laws — §A11 (*"the Tree is never named in speech"*) and §A12.3's canon
+oath-address inventory (*the Golden Sun, the Lightbringer, the whiskers of Uthgard, the Tree, the
+lord of the desert*) — plus race-name and Empire capitalization inside speech. Raw hits **12**;
+after stripping narration that merely shares a line with a speech block: **4 genuine, 4 exempt,
+and Arc I clean**.
+
+| # | Where | Spoken text | Verdict |
+|---|---|---|---|
+| 1 | `arc7-01:64` | "You are the White Dawn. **You faced the Kyre Tree.**" | **§A11 violation** — a character uses the banned name as his own, not as a reported outsider's word. Fix: "the Tree". |
+| 2 | `arc6-01:374` | Kira: "The **kyre flowers** are its eyes." | **Borderline** — the law bans naming the *Tree*; the flowers are a different object. Ruling needed: exempt, or "the flowers of the Tree". |
+| 3 | `arc4-01:444` | "…the only thing a **wengari** needs…" (+ "doesn't becomes") | **Capitalization** violation in speech, plus a grammar slip. |
+| 4 | `arc4-02:445` | "…would any **wengari** have done that ?" | **Capitalization** violation, plus French spacing before "?". |
+
+**Exempt** (narration sharing a line with speech, or the sanctioned reported word): `arc2-01:80`
+(Kareth reporting the Pyrinae whisper — the one instance §A11 itself cites), `arc2-02:44`
+(narration "Kyre Tree"; the speech says "the lord of the desert" and "the Tree" ✓), `arc2-03:9`
+(narration inside a speech-line block; Kareth's spoken roar is "THE WENGARI!" ✓), `arc4-04:308`
+(narration; Sylva's speech is clean ✓).
+
+**Arc I verdict:** ch1–ch5 carry **zero** speech-law hits — no spoken "kyre", no lowercase
+"my sun" / "empire" / "wengari" inside any speech block. Arc I ch6 (still Draft One bytes) carries
+4 span-speech + 4 speech-line blocks and is likewise clean of the four laws.
+
+**Asks:** **(S1)** ruling on `arc7-01:64`; **(S2)** ruling on `arc6-01:374`; **(S3)** leave to
+mechanically capitalize the two `wengari` speech instances and fix "doesn't becomes" / " ?" in
+`arc4-01` / `arc4-02`; **(S4)** where the L'vat "floral seasons" line belongs; **(S5)** R3 still
+open. **Nothing outside ch5 was edited this turn.**

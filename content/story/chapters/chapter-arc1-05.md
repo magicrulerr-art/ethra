@@ -215,7 +215,7 @@ Nefere then speaks,
 <div class="dialogue-block">
 <p class="speech-line">"This goes beyond my art — beyond what anyone in my clan can do. The cub I
 trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons.
-Every cub we have trained since the beginning of the Empire has its own sigil. We teach it from
+Every royal cub we have trained since the beginning of the Empire has its own sigil. We teach it from
 birth as a training aid. Every light he shows will forever be etched with it. Look at the head of
 the serpent."</p>
 </div>
