@@ -1,5 +1,11 @@
 # Chapter 6 — "The Families Move" (MENDED, HELD FOR PUBLISH) — 2026-12-05
 
+> **SUPERSEDED 2026-12-06** by
+> `rewrite/chapter-arc1-06-the-families-move-mended-2026-12-06.md` (23,179 B, sha `217866d5f840`),
+> cut from Ainz-sama's **complete** dictation. This file is **kept, not deleted** (archive-not-delete);
+> its scenes 1–4 body is a **verified byte-exact prefix** of the 2026-12-06 mend. The C1–C7 rulings
+> recorded here still stand and are carried forward.
+
 **Status:** mechanical mend of Ainz-sama's sealed dictation
 (`rewrite/source/chapter-arc1-06-ainz-dictation-2026-12-04.md`, 3,754 B, sha `bf181ff64190`).
 **NOT published.** Ruled 2026-12-05 (ledger PART 27): **C1** title *The Families Move* confirmed;
