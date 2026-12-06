@@ -2074,4 +2074,10 @@ and Arc I clean**.
 **Asks:** **(S1)** ruling on `arc7-01:64`; **(S2)** ruling on `arc6-01:374`; **(S3)** leave to
 mechanically capitalize the two `wengari` speech instances and fix "doesn't becomes" / " ?" in
 `arc4-01` / `arc4-02`; **(S4)** where the L'vat "floral seasons" line belongs; **(S5)** R3 still
-open. **Nothing outside ch5 was edited this turn.**
+open. **Nothing outside ch5 was edited this turn.****Addendum (same turn).** Two loose ends closed after the commit above. (1) The rewrite master
+`chapter-arc1-05-revised-scene-mended-HELD-2026-12-05.md:74` still carried the pre-ruling wording
+once the published file had been edited; it is now aligned to `Every royal cub…`, so the mend seed
+and the served text agree and a future re-mend cannot resurrect the old scope. (2) The
+delivery-surface question is settled: `server.py` exposes **no** `/chapter/<id>` HTML route — the
+reader is the SPA served at `/`, fed by `/api/chapter/<chapter_id>`, so the API probe *is* the
+served surface (`/` returns 200).
