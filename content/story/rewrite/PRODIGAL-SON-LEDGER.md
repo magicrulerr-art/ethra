@@ -2495,3 +2495,107 @@ Dawn, Ajani"). Scratch `_apply_b.py` removed.
 
 **Still open:** the fruiting unit (year vs season — kept "just twenty" as year-equivalent); R3 (the
 unfinished sentence); the scratch sweep; GitHub credentials.
+---
+
+# PART 38 — Honorific register: what the corpus already has, and candidates for a Wengari "His Imperial Highness" (2026-12-06, PROPOSAL — nothing ratified)
+
+Ainz-sama: *"I want to pick your brain, I'm searching for an equivalent to his highness or his Imperial
+Highness but for the wengari, ideas?"* Measured from disk, not from taste.
+
+## A. What ALREADY exists (the register is not empty)
+
+- **`ethra_races_style_guide.md:127`** — *"The Wengari refer to their emperors as **'the Sun'**,
+  **'The Lightbringer'**, **'the light of the Wengari'** and when exceptional or wanting to show utmost
+  respect **'The Heir of the White Dawn'**."* Titled as the four honorifics at **`:1359`**. So the guide
+  already carries a **four-rung ladder for the emperor** — the gap Ainz-sama is feeling is a **heir's**
+  style, and a native form to replace the borrowed one.
+- **`:119` — the ritual itself:** *"they must demonstrate the ability to wield the royal style by **lighting
+  four rune-glass pillars each year during the entrance ceremony for the ludus**, the materials for each
+  pillar are **supplied by each of the four families** and are **crafted by the Pyrinae**, when an emperor
+  is no longer able to perform the ritual he will step in the arena and declare **'My time as the Sun of the
+  Wengari has come to an end; a new sun must rise'** and **the heir will step up to perform the ritual**."*
+- **`:1369`** — `creatures/rune-belt/wengari.md`: *"A White Dawn — a rare **luminous-born heir** — appears
+  once in…"* → **luminous-born heir** is canon-adjacent.
+- **`:805`** — Ajani's canonical epithets: *Ajani Brightmane, first of his name, Heir of the Lightbringer,
+  Bearer of the Pact, Chosen of the Deep, the White Dawn*.
+- **Address form:** **"My Sun"** (P15 at `:2267`: 7 capital `Sun`, four of them spoken "My Sun").
+- **Borrowed Terran forms already on the page:** **"His Royal Highness"** (`arc1-05:249` — *"It's the
+  prince — His Royal Highness Ajani!"*), **"Your Majesty"** (`arc4-02:202/333`), **"Your Highness"**
+  (dozens, arc V–VI), **"His Highness"** (`arc5-18:88`, `arc7-01:128`, `arc7-03:108/112`).
+- **The abstract-noun shape is proven native:** the Humman Sultan is **"His Wealthiness"**
+  (`arc4-06:495`, `arc5-01:280`, `arc7-01:220`), and **Sylva sneers at it in print** — `arc4-06:512`:
+  *"She had heard the title — 'His Wealthiness', **as if wealth were a virtue**, as if coin could
+  substitute for strength."* So *His/Your + [abstract noun]* is a form the setting already knows, and the
+  Wengari already consider it a foreign mannerism.
+
+## B. The structural insight
+
+The Wengari do not style by **territory** (Imperial / Royal / Majesty) but by **place on a ladder of
+light**. So the equivalent should not translate *His Imperial Highness*; it should name **what the heir is
+relative to the Sun** — and the empire's own theology already supplies the grammar: the emperor **is** the
+Sun, the heir is **light that is not yet the Sun**.
+
+## C. Candidates, ranked (each with its grounding and its collision check)
+
+1. **the Radiance** — *Mare's pick.* `radiance` appears ~15× in 54 chapters but **always descriptively**
+   (*"the crown's radiance"* arc4-06:204, *"pearlescent radiance"* arc5-11:147, *"blazing with the
+   **radiance of the Steadfast itself**"* arc5-17:15, *"nine meters of living radiance"* arc5-20:19) and
+   **never as a title**. It is the one word in the language meaning *light emitted by a source without
+   being the source* — precisely an heir. Address **"My Radiance"**; chant **"HAIL THE RADIANCE"**;
+   document *the Radiance*. Tiers cleanly under **the Sun**.
+2. **the First Light** — grounded three ways: *"the **first light** of the Steadfast every morning"*
+   (arc3-02:99), *"the first light of dawn"* (arc4-03:53, arc4-06:489, arc5-02:141), and ch7 part 2's
+   *"from the darkness light is beget."* The heir is the light that precedes the sun. Chant-strong
+   (**"HAIL THE FIRST LIGHT"**), clunky in the possessive address.
+3. **the Herald** — richest grounding in the **pact** vocabulary: *"Not a gift. **A herald**."*
+   (arc1-06:54, Draft One's The Passing), *"The Styx have **heralded** you"* (arc2-05:34), *"The Styx have
+   heralded him"* (arc3-02:111), *"The Styx was a herald of your pact with the marsh. This must be a herald
+   of our pact"* (arc4-03:190). The Styx herald him — so the heir is the one who **announces** the sun.
+   Works as an epithet; weak as a possessive address.
+4. **the Kindling** — from *"embers waiting for **kindling**"* (arc4-03:243) and *"loyalty, newly
+   **kindled**"* (arc2-03:188), and it is the ritual's own word (the pillars are lit). The heir is what the
+   next sun is **lit from** — he burns so the sun may rise. Bleak and beautiful; Mare reads it as an
+   **inside word** (the families' private irony) rather than a court style.
+5. **the Unrisen** — **0 hits**; says what he is *not yet*. Best used as the **pre-rite** state, with
+   **the Radiance** as the post-rite one.
+6. **the Dawning** — `dawning` appears 8× but always as *dawning realization / awe / horror*, never as a
+   noun-title. Free, but reads as a mood rather than a rank.
+7. **the Luminous-Born** — straight from `wengari.md`'s *"a rare **luminous-born heir**"*; ties his right
+   to the **twin-sun theology** (Convergence-born) rather than to blood alone. Clunky in short address.
+
+## D. Collisions to avoid — all measured
+
+| taken by | word | evidence |
+|---|---|---|
+| **Ajani's fire foot** | *Ember* | arc3-02:38 onward, dozens of hits |
+| **the lord of the desert (Kyre Tree)** | *Golden Sun* | arc4-03:243, arc4-04:3, arc6-05:679 *"I swear it on the Golden Sun"* |
+| **the faith, Uthgar the First, every tyrant since, and Ajani's epithet** | *White Dawn* | **212 hits / 40 files** (guide:1121) — "Dawn" alone reads as the king or the religion |
+| **the reigning emperor** | *the Sun* | guide:127; P15's 7 capital `Sun` |
+| **Uthgar the Third, the founder** | *Lightbringer* | guide:127 |
+| **the royal family** | *Bright* | Bright Paw, Brightmane |
+| **the Flicker** | *a second sun / lesser sun* | the twin suns — Steadfast and Flicker |
+| **the Motted Paws' deity** | *Sister Moon* | guide:215 — **lunar imagery belongs to the Motteds**, a real reason to keep "Moon" off the crown |
+| **the Shadow Paws / the Stripe Paws** | *Mother Night* / *Coin* | guide:215 |
+
+## E. The ladder Mare would propose (a system, not a word)
+
+**the Unrisen** (heir before the rite — or no style at all, since `:125` says the title **is not
+hereditary** and is passed by aura density and fighting) → **the Radiance** (heir who has lit the pillars)
+→ **the Sun** (emperor) → **the Lightbringer** (Uthgar, the founder) — with the abdication formula
+*"a new sun must rise"* as the sentence that moves a man from the second rung to the third.
+Diplomatic note: Humman scribes would gloss **the Radiance** as *His Imperial Highness* in a treaty, so the
+Wengari term stays native and the foreign one stays a translation — and Sylva's sneer at "His Wealthiness"
+becomes two-way: *ours is light, not coin.*
+
+## F. Two things the measurement turned up in passing
+
+1. **Ch7's title is the abdication formula.** `guide:119` — the emperor who can no longer light the
+   pillars declares *"My time as the Sun of the Wengari has come to an end; **a new sun must rise**."*
+   So **"A New Sun Must Rise"** is not a poetic title but **the liturgical sentence that ends a reign** —
+   which makes ch7 either foreshadowing Uthgard's stepping down or the most elegant title in the arc.
+2. **Who lights the pillars is now in tension.** `guide:119` says the **emperor** lights them each year and
+   the **heir** steps up only when he can no longer; `arc1-01:18` has Nefere say *"Perhaps **he** can light
+   the pillars"* (the nephew); and ch7 part 2 has Ajani say *"**father** must light the pillars in order."*
+   Either Ajani is misremembering — which *"or… something, right?"* admits — or the rite has two hands.
+   Given that the title is **not hereditary** and must be *demonstrated*, the lighting may be the **test**
+   rather than the duty. This may be the seeded mystery D1 names.
