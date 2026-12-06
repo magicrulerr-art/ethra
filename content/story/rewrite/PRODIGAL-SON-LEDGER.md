@@ -2201,3 +2201,45 @@ publish word was given, and none of `chapters/` was touched this turn.
 as it stands here is the corrected text (it also fixes my first draft's wrong reference to
 `chapter-arc1-05.md` where **the PART 26 mend's body** was meant). The worktree/HEAD byte gap on this
 file is `core.autocrlf=true`, not drift.
+
+---
+
+## PART 35 — Twelve rulings on ch6's asks; C3 and C5 close on disk; Mare's C3 instrument error (2026-12-06)
+
+Ainz-sama ruled D2–D10 and C3/C5 in one message and challenged D1's provenance. Recorded here; the full
+text with quotes lives at the foot of `chapter-arc1-06-the-families-move-mended-2026-12-06.md`.
+**Zero prose changes resulted** — every ruling is a reading of his dictated words or a future work item.
+
+| # | Ruling | Requires a write? |
+|---|---|---|
+| D1 | *"Where is D1 coming from? When did raja ask that?"* — **answered from disk**: Raja's line is Ainz-sama's own dictation at `source/…-2026-12-04.md:26` / `…-2026-12-06-complete.md:24`; weighed against `arc1-01:44` (*"how could he fail the trial?"*) and `guide:185` (trial-passed youth only) | none yet — **his ruling still owed** |
+| D2 | Vasha's thinking, not statute | no |
+| D3 | *"no legion tours"* sketch void | no (sketch is not a chapter) |
+| D4 | the Draft One High Priest Solen **will be renamed** in the Arc III rewrite | **pending work item** |
+| D5 | eyes brighten at the thought of coin, not aura | no |
+| D6 | the arena won't need him until Uthgard steps in | no |
+| D7 | *"at the same time"* = the royal chamber | no |
+| D8 | keep *"the sun"* plain; the Steadfast not named | no |
+| D9 | **Sylva strikes him — published** at `arc1-04:97-103`, *"a square blow to his plexus"*; matches Raja's *"the same place"* and `arc1-05:139` | no |
+| D10 | the emperor can override, but won't | no |
+| C3 | **CLOSED** — the chamber spar is published at `arc1-05:127-157` | no; **hold lifted** |
+| C5 | **CLOSED** — `arc1-04:3` *"Raja, Vex's father"*; Vex female at `:123`/`:135` | no new canon |
+
+**Mare's instrument error, confessed.** PART 26/34 held C3 open because *"no such spar scene exists"* —
+measured on the words `spar`/`sparring`, which return only the childhood memory at `arc1-03:143`. The
+anchor says **beaten**, not sparred, and the beating has been live since ch5 published: *"My prince,
+forgive me, but I need to be sure"* → elbow → *"the knee to the plexus"* → *"You forgot your training!"*
+→ Kareth's *"I couldn't land a single clean blow on him."* The lesson is the one already in the
+claim-hygiene record: **grep for the scene the author names, not for the word the author would have
+used for it.** Zero hits on a keyword is not a missing scene.
+
+**C5 needed no new canon at all** — the fatherhood is already published, which means the scoff *"your
+daughter's fantasies"* was answerable from the corpus on 2026-12-04 and Mare asked anyway.
+
+**New ask E1:** *"Meeting at the Gates"* has **0 hits** under `ethra_site/`; the chapter carrying Sylva's
+blow is titled **The Missing Heir**. Rename ch4 on his word, or was the name loose? Nothing invented
+either way.
+
+**Still open after this turn:** **D1** (provenance answered, ruling owed) · **E1** (ch4 title) · the
+publish word for ch6 · and the push credential (`8c39e80` and counting, `origin/main` frozen at
+`d2ad91c`).

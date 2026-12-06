@@ -422,3 +422,70 @@ If any of these seven is unwanted, say the word and Mare restores his exact lett
   emperor or the council override her? Her whole scene's leverage rests on this.
 - **Carried and unanswered: C3** (the spar anchor line, still verbatim in this dictation) and **C5**
   (whose daughter).
+
+
+---
+
+## Rulings received 2026-12-06 (ledger PART 35) — twelve answered, one new ask
+
+Ainz-sama: *"D2 vashas thinking, D3 sketch void, D4 the priest will be called different, D5 her eyes
+brighten at the thought of coin, d6 the arena won't need him until uthgard steps in, d7 royal chamber,
+d8 keep it plain, D9 Silva strikes him in the chapter 'meeting at the gates', d10 the emperor can
+override but he won't, c3 he beats him in the chamber in a spar, C5 rajas his daughter is vex"* — and on
+D1, *"Where is D1 coming from? When did raja ask that?"*
+
+**No prose changes follow any of these.** Every ruling is either a reading of his own dictated words or
+a future work item, and per the standing order a ruling is not permission to write.
+
+- **D1 — PROVENANCE ANSWERED, ask still open.** *Raja asked it in Ainz-sama's own dictation*, not in a
+  chapter: `rewrite/source/chapter-arc1-06-ainz-dictation-2026-12-04.md:26`, carried verbatim at
+  `…-2026-12-06-complete.md:24` — *"we need to make sure to have proof he passed the rite and he served
+  in the legions."* My ask weighed that line against two places: `chapter-arc1-01.md:44` (Kareth — *"He
+  never lost a spar, and he was the biggest of his generation by far — how could he fail the trial?"*)
+  and `ethra_races_style_guide.md:185` (only youth who **passed their trial** are sent to Styxian for the
+  three-year education). So Raja demands proof of a rite the record says Ajani failed. Ainz-sama asked
+  whence the question came; his ruling on it is still owed.
+- **D2 — VASHA'S THINKING.** Her *"by law… or he can't ascend"* is her own reasoning, not statute. The
+  guide's softer *"or he won't be respected"* (`:121`) stands. No edit.
+- **D3 — SKETCH VOID.** `source/arc1-sketch-2026-12-02.md:27` *"No Collegium, no legion tours"* is
+  **void**; the two years under Vasha stand. No edit to a chapter (the sketch is not one).
+- **D4 — THE PRIEST WILL BE CALLED DIFFERENT.** The Draft One Bright Paw **High Priest** Solen
+  (`arc3-03:36`, `arc4-01:37/210`) will be **renamed** when Arc III is rewritten; this chapter's Solen
+  stays as Vasha's legion adjutant. **Logged as pending work, not applied** — Arc III is not being
+  rewritten yet.
+- **D5 — EYES BRIGHTEN AT COIN.** *"shinning with a golden hue"* is her eyes brightening at the thought
+  of favor, **not** literal aura. No edit; the dictated words stand as her intent.
+- **D6 — THE CLOCK.** The arena **will not need him until Uthgard steps in**, so the sun's peak is not a
+  countdown the scene is failing. No edit.
+- **D7 — SIMULTANEOUS WITH THE ROYAL CHAMBER.** *"At the same time"* aligns Vasha's scene with the
+  **chamber** (scene 1/scene 4), not with the Styxian flashback.
+- **D8 — KEEP IT PLAIN.** *"the sun"* stays; **the Steadfast is not named** here. No edit.
+- **D9 — CLOSED ON DISK.** Sylva's blow is **published**: `chapter-arc1-04.md:97-103` — *"Sylva, on the
+  other hand, only gets more incensed… and immediately follows up with a charge. Ajani sighs and lets her
+  hit him; **she lands a square blow to his plexus**. He takes the hit in full."* Raja's *"a hit to the
+  **same place** by the motted paw advisor"* is that plexus, and the phrase also matches
+  `chapter-arc1-05.md:139` (*"Ajani takes the knee to the plexus again"*). Both witnesses are now on
+  the page.
+- **D10 — THE EMPEROR CAN OVERRIDE, BUT WON'T.** Vasha's release power is real in practice and
+  defeasible on paper. Her leverage stands. No edit.
+- **C3 — CLOSED, AND MY ASK WAS WRONG.** *"he beats him in the chamber in a spar"* — and **that spar is
+  already published**, at `chapter-arc1-05.md:127-157`: *"My prince, forgive me, but I need to be sure"*,
+  the elbow, *"Ajani takes the knee to the plexus again"*, *"You forgot your training! A Shadow Paw
+  scratch is as good as death!"*, and Kareth's verdict *"I couldn't land a single clean blow on him."*
+  **Mare's instrument error:** I had measured the words *spar*/*sparring* and found only the childhood
+  memory at `arc1-03:143`, then declared the scene missing. The anchor line says *beaten*, not *sparred*
+  — and the beating has been live since ch5 was published. **The hold on C3 is lifted.** One observation
+  left standing: *"Just as Ajani was being beaten by Kareth"* reads as a **callback** rather than true
+  simultaneity, since the chamber beating precedes ch6's own order; it costs nothing as written.
+- **C5 — CLOSED, AND NO NEW CANON WAS NEEDED.** Raja is **Vex's father in the published chapter**:
+  `chapter-arc1-04.md:3` — *"**Raja, Vex's father**, is the first to react."* Vex is female on the page
+  (`:123` *"Vex rushes to **her** father"*, `:135` *"as **she** says"*). So the scoff *"your daughter's
+  fantasies have rubbed on you"* already has its holder, and the Vex line *"It feels… comforting"* reads
+  against her father's presence in the same chapter.
+
+### E1 — one new ask, opened by the D9 ruling
+
+*"the chapter 'meeting at the gates'"* — that title has **0 hits** anywhere under `ethra_site/`. The
+chapter carrying Sylva's blow (`chapter-arc1-04.md:103`) is titled **The Missing Heir** on the shelf.
+Is **Meeting at the Gates** a ruling to rename ch4 (one stroke on its `## Chapter` line), or was the
+name given loosely and the chapter keeps its title? No title is invented either way.
