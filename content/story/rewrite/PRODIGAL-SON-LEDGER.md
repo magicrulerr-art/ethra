@@ -2662,4 +2662,34 @@ The standing lesson joins the 2026-12-02 one: *measure the corpus before inventi
 now, *a register that is wrong everywhere still reads as right until a rule says otherwise.*
 
 (Numbering note: this is **PART 39**; the earlier duplicate **PART 34** — the B ruling — is already
-recorded and left un-renumbered by PART 38.1.)
+recorded and left un-renumbered by PART 38.1.)## PART 40 — The rule reaches the binding guide: royal → imperial in the Wengari scroll (2026-12-06)
+
+**The ruling.** Ainz-sama: *"The style guide should also read imperial for the wengari."* PART 39
+corrected the chapters; the BINDING race guide must carry the same register.
+
+**Where the guide lives (measured).** `style_guides/ethra_races_style_guide.md` sits at the
+project-directory level — `D:\.qwenpaw\workspaces\default\style_guides\` — a **sibling of
+`ethra_site/`**. `git rev-parse --show-toplevel` from `ethra_site` returns `ethra_site`,
+`git ls-files` carries **no** `style_guide` path, and there is **no parent `.git`**. The guide is
+therefore an **unversioned working file**; the ledger is where the ruling is recorded.
+
+**The census.** Guide: **`royal` 36 lines / 44 occurrences**, `royale` **0**, `imperial` **8** (the
+register was already half-present). Companions `speech_and_custom_specimen.md` and
+`wengari_demographics_and_legions.md`: **`royal` 0**. Source excerpts (`arc1-sketch`,
+`government-excerpt`): **`royal` 3**, left untouched as verbatim source.
+
+**The pass.** `_guide_royal.py`, `\broyal\b` case-preserving, on the guide alone: **44
+replacements**; guide now **229,229 B, sha `5fba2e3aed18`**, **residual `royal` = 0**, `imperial`
+**53**. Spot-proved: `:119` "the **imperial** family… wield the **imperial** style"; `:155` heading
+"Styxian and the **Imperial** Family"; `:279` "The **Imperial Style**… the Bright Paw **imperial**
+family"; the appendix cross-checks now quote the chapters at their new register.
+
+**Snow Paws flagged (same question as PART 39).** Guide `:373` "only the **imperial** line… use ice
+weapons" and `:391` "the castle dwellers and the **imperial** family" are the **Snow Paws'** own
+monarchy — a Tsar-dom. Applied under the blanket pass for consistency with the chapters, and flagged
+with them: if Ainz-sama restores `royal` for the fifth family, it reverts here (`:373`, `:391`) and in
+the chapters' Snow Paw lines together.
+
+**Source preserved.** The three `royal` in `style_guides/source/` stay — verbatim originals, per the
+standing rule. The government-excerpt's resync guard already prevents it re-splicing over the
+corrected body.
