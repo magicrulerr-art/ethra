@@ -2375,3 +2375,88 @@ above **ch4**. Its weakness is architectural, not verbal.
 seeded *"perhaps he can **light the pillars**"*, and for 700 words the pillars stand **dark** while the
 empire kneels. Ch7's light-words run at 23.77/1k and **not one of them is a light that actually comes on**.
 The chapter is asking for one literal light, and the title is already promising it.
+
+---
+
+# PART 37 — Chapter 7 part 2 intaked: the chamber, the filthy prince, and the order of the lighting (2026-12-06)
+
+*"Next part, feedback please."* Sealed verbatim to
+`rewrite/source/chapter-arc1-07-ainz-dictation-2026-12-06-part2.md` — **1,080 B**, sha
+**`6a4809d008036adb5e37023f4cae17a5e2f98b13fdc9a96573e68239e0f72452`**, **192 words**, 2 lines, **one
+paragraph**, 19 commas. With part 1 (669 w) ch7 stands at **~861 words** — shorter than any of ch1–ch6
+(1,008–2,002).
+
+## Measurements (all off disk)
+
+- **"Advisor" as a spoken vocative = 0 hits in Arc I.** The noun appears **six times**, always in narration
+  or plural: `arc1-01:15` *"Sylva, the Motted Paw **advisor**"*, `:18` *"listen to your **advisors**"*,
+  `arc1-03:209` *"his most trusted **advisor**"*, `arc1-04:123` *"the emperor and his **advisors**"*,
+  `arc1-05:83` *"The three **advisors** enter"*, `:109` *"looks at the **advisors**"*. So the attendant's
+  *"Advisor, it's almost…"* is the **first vocative use of the office** — new usage, not a new term.
+- ***begot* / *beget* / *begets* = 0 ritual hits.** The only cognate in 54 chapters is `arc5-19:44`
+  *"she who **begets** the rivers and seas"* (the Shiva chant). **"From the darkness light is beget" is
+  new ritual language**, and it is the first time the rite's *reason* is ever stated.
+- **The darkness→light rhyme is already in the corpus twice:** Cefiro's Bulwark chant *"When the darkness
+  swallows it all and the night seems to fall, the bulwark of paws will rise, the light of the Wengari will
+  shine"* (`arc5-11:102`, repeated `:144`, and again `arc6-02:849`), and the prayer it comes from
+  (`arc5-17:30` *"The spear that cleaves through the darkness. The light that shines upon us."*).
+- **The cardinal array exists:** `arc5-22:13` — *"fire at the **east**, ice at the **south**, light at the
+  **west**, darkness at the **north**."* Ch7 part 1 seats Bright **east**, Stripe **south**, Shadow
+  **west** — and names **no north**.
+- **Kira is in the chamber by canon:** `arc1-05:11` *"A terrified Kira is left with the three of them."*
+- **The fruit is from the meal spread:** ch6's attendants bring *"sweet dried fruit"* and *"fresh melon
+  juice"*; part 2's tossed fruit is that spread, not a new object.
+- **Attendant:** 1 hit in Arc I (`arc1-06:26`, Draft One's *"attendants before a king"*) plus the new
+  ch6 mend's *"bright paw palace attendants"*.
+
+## Repayments found in the part
+
+1. **The rule answers the chapter's own arithmetic.** *"The prince must go out when the pillars are in
+   place!!"* — the reason the prince was absent from part 1 is now a **law**, not an oversight. N1 is
+   answered by the scene that explains it.
+2. **The lighting order is the exact reverse of the entry order.** Entry: Bright (east) → Stripe (south) →
+   Shadow (west) → [Motted]. Lighting: **Motted → Shadow → Stripe → Bright**. "Reverse of the sun, from
+   the darkness light is beget."
+3. **Sylva completes her own ch5 line.** In ch5 she begrudgingly kneels and says ***"My prince…"*** — and
+   **he faints before she can finish** (`arc1-05.md` tail). Here she says ***"My prince, come with me"***
+   and drags him out by the paw. Across three chapters: doubt (ch1:48) → vindication (ch6's close) →
+   **agency** (ch7).
+4. **Ch6 made him filthy; part 2 spends it.** The meal's *"mixed juices of it all"* becomes *"He's
+   filthy!!!!"* — setup and payoff two scenes apart, and the empire's biggest secret nearly undone by
+   dinner.
+5. **The catch is a one-clause proof.** *"Ajani catches it without even looking"* — his inhuman reflexes
+   inside a comic beat, no explanation spent.
+6. **"I…" Munch, swallow ..wasn't finished!!!** — a prince who served two years still eats like a
+   legionary, interrupted by the woman who just proved she was right.
+7. **The closing question is D1 paying off.** *"do you remember what the emperor does?"* is the impostor
+   test asked out loud, and *"or… something, right?"* is the perfect answer — right enough to be the heir,
+   vague enough to be a fraud.
+
+## Mare's feedback (delivered, ranked by what repays canon)
+
+**The part does three things at once and does all three:** it closes the chapter's missing arithmetic with
+a rule, it states the rite's logic for the first time in 54 chapters, and it is funny. The best beat is
+Sylva's — she stops the attendant, tosses the fruit, catches his grin, and *takes his paw without waiting
+for an answer*, which is the first time in Arc I that anyone leads Ajani instead of following him.
+
+**Faults, honestly:**
+1. **One paragraph, 192 words, 19 commas, one breath.** The funniest way to read it and the hardest way to
+   breathe. The mend can break it at three joints without touching a word.
+2. ***"clean her"*** — the one line a reader will re-read. Attendant cleans Kira, Kira cleans the prince,
+   or Ajani cleans Kira? One word settles it (**N14**).
+3. **The fruit toss has no visible intent** — the reader must infer it is for cleaning; the grin may carry
+   it, or a clause may be wanted (**N15**).
+4. **Kira has no reaction.** She is the witness the line exists for (*"so she can witness the ceremony"*)
+   and she is given none (**N16**).
+5. **The rite's logic arrives inside a mouth-full retort.** Charming — and it means the biggest piece of
+   lore in the chapter is delivered as a joke (**N17**).
+6. **No north seat is named**, though the lighting order implies one (**N12**).
+
+**Asks N12–N20** (continuing the ch7 sequence): the fourth seat · *"reverse of the sun"* · who cleans whom
+· Sylva's fruit intent · Kira's reaction · the retort-delivered lore · *"Munch, swallow"* as inline stage
+direction · ratifying **"Advisor"** as the first spoken vocative · whether *"the prince must go out when
+the pillars are in place"* is law or custom.
+
+**Mend state:** part 2 is **sealed and measured, not yet folded** into the ch7 mend — the chapter is
+presumably still arriving, and the ch6 precedent is that a mend waits for the complete dictation.
+`chapters/` untouched.
