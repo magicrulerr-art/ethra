@@ -2093,4 +2093,41 @@ does remain **0 hits** corpus-wide and is genuinely a new coinage. Context measu
 appears once in 54 chapters (`arc4-04:353`, narration only — *"even in the driest seasons"*), so no
 character has ever counted time in seasons; and the guide's **Threx section is an empty skeleton**
 (rev 6 §#5, "heading and empty section skeleton only"), so no guide rule governs Threx time-reckoning
-either way.
+either way.## PART 33 — "Fruiting" ruled and applied; the ch5 re-send is the 12-04 dictation, already live (2026-12-05)
+
+**Fruiting — applied.** Ainz-sama: *"Let's use fruiting."* The marsh watcher's line in Arc I ch1 now
+reads *"If you had only let me train him a few more **fruiting seasons** — just twenty — he would be a
+true son of the Deep!"* Applied to the served `chapter-arc1-01.md:200` (13,118 B, sha
+`349d8393809a`, 41/41 divs) and the master `chapter-arc1-01-the-prodigal-son.md:202` (13,329 B, sha
+`83c994ffb6b6`, 41/41 divs); HTTP-proved on `/api/chapter/arc1-ch01`. **Unit caveat carried forward:**
+Ainz-sama ruled the *word* (fruiting, not floral) but not the *scale* — I kept *"just twenty"* and am
+treating one fruiting season as a year-equivalent, so twenty = twenty years. If he means literal
+seasons (~3 months), the number must rescale (e.g. "four score"). Flagged, not silently resolved.
+
+**The ch5 re-send is the 2026-12-04 dictation — already sealed and published.** Ainz-sama re-sent the
+"My Son You're Back" scene asking whether the changes improve it. Measured against the sealed source
+`rewrite/source/chapter-arc1-05-ainz-dictation-2026-12-04.md` and the live chapter
+(`chapter-arc1-05.md`, 10,087 B, sha `774ae16ef35e`, 40/40 divs): the live ch5 **already contains this
+scene in full** — the procession and "Leave us", the purple robe, the recognition breakdown and hug,
+Kareth's test, the woh and the green serpent, the sigil disclosure ("never discloses… not even to the
+parents of the royal heirs"), the signet-ring projection, the chamber clause, the kneeling, and the
+faint. The R1/R2/chamber revisions he re-sent are **already live**.
+
+**The only deltas are the final beats**, and they collide with confirmed rulings:
+
+| Line | Live ch5 (published) | Ainz-sama's re-send | Status |
+|---|---|---|---|
+| Nefere's climax | "…His Royal **Highness Ajani**!" | "…the rightfull heir of the empire, **THE LIGHT OF DAWN AJANI**!!" | **R4 confirmed** "His Royal Highness Ajani" as the title form (ledger:2004). Re-send overrides it. |
+| Nefere kneeling | "this tutor **welcomes you back**" | "this tutor **is glad to be under your light again**" | Creative swap; the "light" motif is warmer. |
+| Kareth | "My prince. **It's been a long time.**" | "My prince, **may the might of your light shine upon us all**" | "It's been a long time" carries Kareth's prior service; the blessing is warmer. |
+| Nefere's failsafe | "couldn't hide or **fake**" | "couldn't hide or **mimic**" | Cosmetic. |
+
+**Canon check:** `Light of Dawn` = **0 hits** in the whole corpus; `rightful heir` = **0 hits**. Both
+would be **new** coinages, not established canon.
+
+**Verdict & hold.** The Light-motif ending is a genuine warmth/theme gain — it rhymes with the sigil
+reveal's own *"every light he shows will forever be etched with it"* — but it (a) introduces two
+non-canon phrases and (b) overrides the confirmed R4 title form. Per the surface-and-wait rule I have
+**not** silently overwritten a ruling. Ainz-sama chooses: **(A)** keep the published R4 ending, or
+**(B)** adopt the Light-motif ending, which supersedes R4 and establishes "Light of Dawn" as canon.
+Nothing in ch5 was edited this turn.

@@ -197,7 +197,7 @@ At the edge of the marsh, just where it begins to turn into desert, a lone figur
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">— How can he be fine, Father? His sorcery is barely passable!!! His combat style is still that of the brutes!! If you had only let me train him a few more years — just twenty — he would be a true son of the Deep!</p>
+<p class="speech-line">— How can he be fine, Father? His sorcery is barely passable!!! His combat style is still that of the brutes!! If you had only let me train him a few more fruiting seasons — just twenty — he would be a true son of the Deep!</p>
 </div>
 
 The voice seems to chuckle as it says,
