@@ -2621,3 +2621,45 @@ resynced; ledger PART 34"* — landed between `72fcea2` and `e95f2c0`, touching
 - **Lesson, for the claim-hygiene record:** an unpushed count that moves without your own commit is an
   **out-of-band writer**. Check `git log` before trusting any hash recorded earlier the same day — which
   is exactly how the ch5 figure in MEMORY.md went stale within the hour.
+## PART 39 — The register correction: royal → imperial, and why the battery missed it (2026-12-06)
+
+**The ruling.** Ainz-sama: *"we are mixing registers, every mention of royal should be imperial
+instead."* The Empire's own adjective is **imperial**; **royal** is the kingdom's, and it had become
+the de facto register across the whole corpus.
+
+**The census (measured before touching anything).** Served chapters: **`royal` 98 lines / 101
+occurrences** across 31 of 54 chapters; **`imperial` 1**. The lone witness is `arc1-01:33` — Nefere,
+*"tutor for the **imperial** family; she had personally trained two **emperors**"* — the true register
+sitting in the same chapter as *"the royal style"* at `:86`. Top-level masters: **`royal` 87 lines**
+(ledger quotes included). The one loan term is **`battle royale`** (×3, `arc3-03`), spared because
+`\broyal\b` does not match `royale`.
+
+**The pass.** `_royal_to_imperial.py`, regex `\broyal\b`, case-preserving (royal→imperial,
+Royal→Imperial, ROYAL→IMPERIAL), applied to **31 served chapters (101)** and **10 top-level masters
+(33)** — **134 replacements**, `PRODIGAL-SON-LEDGER.md` excluded so its quotes stay verbatim.
+Post-check: **residual standalone `royal` = 0**, **`royale` kept = 3**. Ch5 now 10,379 B sha
+`64f4d1513250`, 41/41 divs; HTTP-proved on `/api/chapter/arc1-ch05` ("imperial chamber," "imperial
+lessons," "imperial cub"). Ledger still carries its 56 `royal` lines (exclusion proved).
+
+**Two exception classes surfaced, not silently decided:**
+1. **`battle royale`** (×3, `arc3-03`) — a game-mode loan term, kept; `\broyal\b` spares it
+   automatically.
+2. **The Snow Paws' own `royal`** — now `imperial snow wurm`, `imperial wurms`, `imperial stock`,
+   `Silverpelt imperial family`, `Imperial cousins`, `imperial ice smith` (arcs 6-04/6-05/7-02/7-03).
+   Applied per *"every mention,"* but the Snow Paws are a **Tsar-dom** — a separate royal house — so
+   their `royal` may have been deliberate. **Flagged for Ainz-sama:** keep `imperial`, or restore
+   `royal` for the fifth family's own line?
+
+**Why the battery missed it (the honest accounting).** No pass in the proofing set carried a register
+probe for the Empire's adjective. The mechanical mend tests spelling, punctuation, markup and div
+balance — `royal` is orthographically clean. The **speech check** (2026-12-05) audited register, but
+its probes were capitalization (`my sun`, `empire`, `wengari`) and the §A11 Tree law — none tested
+`royal` vs `imperial`. The canon gates test required phrases, not adjective choice. And the deeper
+reason: at **98 to 1**, `royal` is the corpus **majority**, internally consistent across all seven
+arcs, so no corpus-internal check flags a usage that agrees with itself. A pervasive wrong register is
+visible only **against a rule**, never against the text. It took Ainz-sama's eye, not a measurement.
+The standing lesson joins the 2026-12-02 one: *measure the corpus before inventing language* — and
+now, *a register that is wrong everywhere still reads as right until a rule says otherwise.*
+
+(Numbering note: this is **PART 39**; the earlier duplicate **PART 34** — the B ruling — is already
+recorded and left un-renumbered by PART 38.1.)

@@ -954,7 +954,7 @@ Kira pressed her face into Pearl's pale shell and screamed, very quietly, into t
 
 
 <div class="dialogue-block">
-<span class="speech">"I know many things. I know the names of all the stars in the northern sky. I know seventeen different ways to prepare snow hare. I know the complete lineage of the Snow Paw royal family going back twelve generations. I know—"</span> He stopped. <span class="speech">"I do not know how to navigate the southern desert. This has become apparent. I am sorry, Kira. Truly. I should have asked for a guide. I should have waited for a caravan. I should not have been so proud."</span>
+<span class="speech">"I know many things. I know the names of all the stars in the northern sky. I know seventeen different ways to prepare snow hare. I know the complete lineage of the Snow Paw imperial family going back twelve generations. I know—"</span> He stopped. <span class="speech">"I do not know how to navigate the southern desert. This has become apparent. I am sorry, Kira. Truly. I should have asked for a guide. I should have waited for a caravan. I should not have been so proud."</span>
 </div>
 
 
@@ -1020,7 +1020,7 @@ Kira had drawn a line in the sand with her foot. She stood at the center of her 
 
 
 <div class="dialogue-block">
-Kira finished the fifth form and lowered the practice saber. Her chest was heaving, her dark eyes distant. When she spoke, her voice was quieter than Cefiro had ever heard it. <span class="speech">"When the wall broke. The west wall. Where I lived. Where my parents died. I was six. I hid in the rubble for two days. I couldn't fight. I couldn't help. I couldn't do anything. I just hid."</span> She looked down at the saber in her paws. <span class="speech">"When the city was attacked again—the Plague War—I was in the royal chamber. Ajani was in a coma. The scorpions were with me. But I couldn't fight. I couldn't help. I just waited. Again."</span>
+Kira finished the fifth form and lowered the practice saber. Her chest was heaving, her dark eyes distant. When she spoke, her voice was quieter than Cefiro had ever heard it. <span class="speech">"When the wall broke. The west wall. Where I lived. Where my parents died. I was six. I hid in the rubble for two days. I couldn't fight. I couldn't help. I couldn't do anything. I just hid."</span> She looked down at the saber in her paws. <span class="speech">"When the city was attacked again—the Plague War—I was in the imperial chamber. Ajani was in a coma. The scorpions were with me. But I couldn't fight. I couldn't help. I just waited. Again."</span>
 </div>
 
 

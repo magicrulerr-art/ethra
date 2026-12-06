@@ -369,7 +369,7 @@ The room was thick with fear and exhaustion and the particular desperation of pe
 
 Sylva inclined her head. It was not trust. It was the acknowledgment of a shared interest, and it would have to be enough.
 
-The assassination attempt on Kira happened that night. The Bright Paw assassin had disguised himself as a guard, his golden mane tucked beneath a borrowed helm, his claws painted to look like the ceremonial talons of the royal protectors. He slipped into Kira's chambers during the guard change, when Sera was briefing her replacement and Vex was escorting the healers to Ajani's room. He found the cub asleep in her bed, the white scorpion curled beside her on the pillow, its pale shell shimmering faintly in the darkness.
+The assassination attempt on Kira happened that night. The Bright Paw assassin had disguised himself as a guard, his golden mane tucked beneath a borrowed helm, his claws painted to look like the ceremonial talons of the imperial protectors. He slipped into Kira's chambers during the guard change, when Sera was briefing her replacement and Vex was escorting the healers to Ajani's room. He found the cub asleep in her bed, the white scorpion curled beside her on the pillow, its pale shell shimmering faintly in the darkness.
 
 The white scorpion deflected the first blow. It was not large—barely a meter and a half, still the smallest of the three—but it was fast. Its tail caught the assassin's blade and turned it aside, the edge screeching against the chitin. Kira woke screaming. The assassin raised his blade for a second strike. And Black Fire and Red Fire came through the doorway.
 

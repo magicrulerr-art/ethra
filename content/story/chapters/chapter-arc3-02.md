@@ -200,7 +200,7 @@ But he was also a young man who overslept and needed someone to tell him to brus
 </div>
 
 
-Mara, who had served in the palace since Uthgard IX was young and had seen more than her share of royal panics, calmly reached for a polished silver mirror and held it before the king's face. The reflection that stared back was not the regal figure who had faced down four delegations the day before. The golden mane was flattened on one side, sticking up in wild tufts on the other, and there was a small piece of dried vegetation lodged behind one ear—a remnant, perhaps, of his journey through the hanging gardens weeks ago.
+Mara, who had served in the palace since Uthgard IX was young and had seen more than her share of imperial panics, calmly reached for a polished silver mirror and held it before the king's face. The reflection that stared back was not the regal figure who had faced down four delegations the day before. The golden mane was flattened on one side, sticking up in wild tufts on the other, and there was a small piece of dried vegetation lodged behind one ear—a remnant, perhaps, of his journey through the hanging gardens weeks ago.
 
 
 <div class="dialogue-block">
@@ -219,11 +219,11 @@ Mara shot her a look that could have melted stone. The younger maid's ears flatt
 *Forty minutes?! That's not enough!*
 
 <div class="dialogue-block">
-<p class="speech-line">"Send for the royal armor. I'll skip breakfast... and bath. Perhaps just some fruit. I need clothes, quick! WHY DID NO ONE WAKE ME?!"</p>
+<p class="speech-line">"Send for the imperial armor. I'll skip breakfast... and bath. Perhaps just some fruit. I need clothes, quick! WHY DID NO ONE WAKE ME?!"</p>
 </div>
 
 
-The maids erupted into motion. Mara snapped orders at the younger attendants, who scattered like leaves before a sandstorm—one running for the royal armory, another for the kitchens, a third for the wardrobe where the ceremonial robes were kept. The young maid with the brush stood her ground, already working the knots out of Ajani's mane with quick, practiced strokes.
+The maids erupted into motion. Mara snapped orders at the younger attendants, who scattered like leaves before a sandstorm—one running for the imperial armory, another for the kitchens, a third for the wardrobe where the ceremonial robes were kept. The young maid with the brush stood her ground, already working the knots out of Ajani's mane with quick, practiced strokes.
 
 
 <div class="dialogue-block">
@@ -262,11 +262,11 @@ Ajani bowed. *'What did father always say? "Never cross a maid or you'll wake in
 
 
 <div class="dialogue-block">
-The maids scattered like leaves before a sandstorm as Ajani bolted from his chambers, still fumbling with the clasp of his father's white cloak. The young maid with the brush stood frozen, her eyes wide, while Mara—who had served the royal household for forty-seven years—simply shook her head and smiled. <span class="speech">"Forty-seven years I've dressed kings,"</span> she murmured to no one in particular. <span class="speech">"And that one is my favorite."</span>
+The maids scattered like leaves before a sandstorm as Ajani bolted from his chambers, still fumbling with the clasp of his father's white cloak. The young maid with the brush stood frozen, her eyes wide, while Mara—who had served the imperial household for forty-seven years—simply shook her head and smiled. <span class="speech">"Forty-seven years I've dressed kings,"</span> she murmured to no one in particular. <span class="speech">"And that one is my favorite."</span>
 </div>
 
 
-The corridors of the palace blurred past. Servants flattened themselves against walls. Guards snapped to attention, their golden eyes wide with surprise as their king sprinted past them with a piece of dried fig still clutched in one paw. T'van, who had been waiting outside the royal chambers with a stack of parchment, barely had time to yelp before Ajani grabbed him by the shoulder and dragged him along.
+The corridors of the palace blurred past. Servants flattened themselves against walls. Guards snapped to attention, their golden eyes wide with surprise as their king sprinted past them with a piece of dried fig still clutched in one paw. T'van, who had been waiting outside the imperial chambers with a stack of parchment, barely had time to yelp before Ajani grabbed him by the shoulder and dragged him along.
 
 
 <div class="dialogue-block">
@@ -284,7 +284,7 @@ The corridors of the palace blurred past. Servants flattened themselves against 
 </div>
 
 
-Ajani flashed him a grateful look and kept running. The eastern colonnade opened before him, a long shaded walkway that led directly to the arena's royal entrance. The Veylar Shell-Singer was there, seated cross-legged on a stone bench, her iridescent skin shimmering in the filtered sunlight. She opened one luminous eye as the king sprinted past.
+Ajani flashed him a grateful look and kept running. The eastern colonnade opened before him, a long shaded walkway that led directly to the arena's imperial entrance. The Veylar Shell-Singer was there, seated cross-legged on a stone bench, her iridescent skin shimmering in the filtered sunlight. She opened one luminous eye as the king sprinted past.
 
 
 <div class="dialogue-block">
@@ -302,7 +302,7 @@ Ajani flashed him a grateful look and kept running. The eastern colonnade opened
 </div>
 
 
-Ajani burst through the royal entrance just as the noon bell began to toll. The arena stretched before him, the stone tiers packed with Wengari of every family, their golden and striped and shadowed and mottled pelts a sea of color under the Steadfast's light. The delegations were in their places—the Pyrinae in the front seats, the Hummans clustered together in the eastern tier, the Veylar Shell-Singer now drifting through the colonnade toward her own seat.
+Ajani burst through the imperial entrance just as the noon bell began to toll. The arena stretched before him, the stone tiers packed with Wengari of every family, their golden and striped and shadowed and mottled pelts a sea of color under the Steadfast's light. The delegations were in their places—the Pyrinae in the front seats, the Hummans clustered together in the eastern tier, the Veylar Shell-Singer now drifting through the colonnade toward her own seat.
 
 And at the center of the arena, the Five Families had assembled, each clan's warriors standing in formation, their claws gleaming, their eyes fixed on the throne.
 

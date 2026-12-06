@@ -39,13 +39,13 @@ Kareth speaks loudly.
 Nefere then speaks.
 
 <div class="dialogue-block">
-<p class="speech-line">"Only royal blood would be able to do what he did. His spear moved — only those who master light sorcery can decorate their spears."</p>
+<p class="speech-line">"Only imperial blood would be able to do what he did. His spear moved — only those who master light sorcery can decorate their spears."</p>
 </div>
 
 Vasha finally stands up and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"I'm not sure about royal blood or whatever, but he defeated ten fire beetles single-handedly. I've only seen that done twice, my Sun — one was him, and one was you."</p>
+<p class="speech-line">"I'm not sure about imperial blood or whatever, but he defeated ten fire beetles single-handedly. I've only seen that done twice, my Sun — one was him, and one was you."</p>
 </div>
 
 While all that is happening, Kira keeps hitting Ajani.

@@ -176,7 +176,7 @@ Raja bows his head and says,
 
 <div class="dialogue-block">
 <p class="speech-line">"I saw him offer mercy when no mercy was needed, and be angry for those he
-should not be angry for. I felt his aura. He is the most unsuited royal I have ever seen or heard
+should not be angry for. I felt his aura. He is the most unsuited imperial I have ever seen or heard
 from."</p>
 </div>
 
@@ -225,7 +225,7 @@ to extract from the new emperor.
 
 ---
 
-Back in the royal chamber, Sylva takes a rune-glass vial from her purse and breaks it, then she tries
+Back in the imperial chamber, Sylva takes a rune-glass vial from her purse and breaks it, then she tries
 to place it under Ajani's nose, but Kira immediately covers it and says, with clear distrust,
 
 <div class="dialogue-block">
@@ -429,7 +429,7 @@ If any of these seven is unwanted, say the word and Mare restores his exact lett
 ## Rulings received 2026-12-06 (ledger PART 35) — twelve answered, one new ask
 
 Ainz-sama: *"D2 vashas thinking, D3 sketch void, D4 the priest will be called different, D5 her eyes
-brighten at the thought of coin, d6 the arena won't need him until uthgard steps in, d7 royal chamber,
+brighten at the thought of coin, d6 the arena won't need him until uthgard steps in, d7 imperial chamber,
 d8 keep it plain, D9 Silva strikes him in the chapter 'meeting at the gates', d10 the emperor can
 override but he won't, c3 he beats him in the chamber in a spar, C5 rajas his daughter is vex"* — and on
 D1, *"Where is D1 coming from? When did raja ask that?"*
@@ -457,7 +457,7 @@ a future work item, and per the standing order a ruling is not permission to wri
   of favor, **not** literal aura. No edit; the dictated words stand as her intent.
 - **D6 — THE CLOCK.** The arena **will not need him until Uthgard steps in**, so the sun's peak is not a
   countdown the scene is failing. No edit.
-- **D7 — SIMULTANEOUS WITH THE ROYAL CHAMBER.** *"At the same time"* aligns Vasha's scene with the
+- **D7 — SIMULTANEOUS WITH THE IMPERIAL CHAMBER.** *"At the same time"* aligns Vasha's scene with the
   **chamber** (scene 1/scene 4), not with the Styxian flashback.
 - **D8 — KEEP IT PLAIN.** *"the sun"* stays; **the Steadfast is not named** here. No edit.
 - **D9 — CLOSED ON DISK.** Sylva's blow is **published**: `chapter-arc1-04.md:97-103` — *"Sylva, on the

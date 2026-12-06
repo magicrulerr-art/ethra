@@ -135,7 +135,7 @@ It was not merely an arena. It was a stage—a monument that could be seen from 
 <p class="speech-line">"THEN, WHEN IT IS DONE, AFTER THE DUEL ENDS, I SHALL MEET WITH THE ELDERS, AND THE PYRINAE. THIS TOURNAMENT SHALL BE SPONSORED BY THE CROWN!"</p>
 </div>
 
-*Or so they will believe. I'll gouge their eyes out... I can already see the royal coffers filling with coin.*
+*Or so they will believe. I'll gouge their eyes out... I can already see the imperial coffers filling with coin.*
 
 
 A ripple of delighted anticipation ran through the gathered delegations. A yearly tournament, sponsored by the crown, meant a yearly influx of trade, spectacle, and political opportunity.
@@ -371,7 +371,7 @@ She had caught or evaded or redirected every strike. She had read his openings, 
 And then his body moved before his mind could catch up.
 
 
-The ji dissolved. The saber blazed back to life in his right paw—not the wide, sweeping arcs of the Four Pillars, not the calculated feints and precise thrusts of the royal style, but something older. Something ingrained. Something he had learned not from his father in the ceremonial halls of the capital, but from L'vat in the marshes, where there were no pillars and no forms, only survival. The saber was his default.
+The ji dissolved. The saber blazed back to life in his right paw—not the wide, sweeping arcs of the Four Pillars, not the calculated feints and precise thrusts of the imperial style, but something older. Something ingrained. Something he had learned not from his father in the ceremonial halls of the capital, but from L'vat in the marshes, where there were no pillars and no forms, only survival. The saber was his default.
 
 It had always been his default. He had spent a year under the old Lament's tutelage, drilling sword forms until his claws bled, until the weapon was an extension of his body, until he could summon it in his sleep and strike without thinking. The spear was his birthright. The ji was his ambition. The saber was his instinct.
 
@@ -454,7 +454,7 @@ Sylva's silver eyes held his for a long, quiet moment. The crowd was silent, wai
 *I'm this close to skewering her...*
 
 <div class="dialogue-block">
-<p class="speech-line">"OF COURSE. IN FACT, I SHALL MAKE THIS A ROYAL PROCLAMATION: ANY FAMILY IS INVITED TO OPEN SCHOOLS FOR THEIR ART IN THE CAPITAL. HOWEVER, I WARN YOU ALL, THE CAPITAL IS LIKE THE SUN, UNFORGIVING. ONLY THE STRONGEST WILL BE ABLE TO LIVE HERE, LET ALONE TRAIN IN THE SCHOOLS. AND OF COURSE, EACH MASTER WILL DECIDE WHO THEY TEACH. WHAT DO YOU SAY, BROTHERS?!"</p>
+<p class="speech-line">"OF COURSE. IN FACT, I SHALL MAKE THIS A IMPERIAL PROCLAMATION: ANY FAMILY IS INVITED TO OPEN SCHOOLS FOR THEIR ART IN THE CAPITAL. HOWEVER, I WARN YOU ALL, THE CAPITAL IS LIKE THE SUN, UNFORGIVING. ONLY THE STRONGEST WILL BE ABLE TO LIVE HERE, LET ALONE TRAIN IN THE SCHOOLS. AND OF COURSE, EACH MASTER WILL DECIDE WHO THEY TEACH. WHAT DO YOU SAY, BROTHERS?!"</p>
 </div>
 
 

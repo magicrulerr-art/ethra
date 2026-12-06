@@ -26,7 +26,7 @@ It was 11:59 in the morning, the seventh day of the Month of Storms, in the firs
 
 Ajani's eyes opened.
 
-The shockwave that burst from the royal chamber was not a blast of force or fire. It was subtler than that—a tremor of light that rippled outward from the palace like a stone dropped into still water. It passed through the stone walls without cracking them, through the temple without shaking its foundations, through the shattered rampart without dislodging a single stone. But every living thing in the capital felt it.
+The shockwave that burst from the imperial chamber was not a blast of force or fire. It was subtler than that—a tremor of light that rippled outward from the palace like a stone dropped into still water. It passed through the stone walls without cracking them, through the temple without shaking its foundations, through the shattered rampart without dislodging a single stone. But every living thing in the capital felt it.
 
 In the war room, Sylva stopped mid-stride and turned toward the palace, her silver aura flickering with something that was not exhaustion. In the temple, the wounded looked up from their pallets, and the children stopped crying. On the wall, M'rak felt it pass through his chest like a heartbeat that was not his own, and his burn-scarred arms broke out in gooseflesh.
 
@@ -34,7 +34,7 @@ The creature felt it too. It faltered. Its eight legs, which had been carrying i
 
 It knew what had happened. It knew what was coming.
 
-In the royal chamber, Kira was on her feet. The cocoon of light that had enclosed her brother was dissolving, the pearlescent radiance fading into the golden armor beneath. Black Fire and Red Fire were humming, their small bodies vibrating with a frequency that matched the fading light. Pearl was on Kira's shoulder, her pale antennae lifted toward Ajani. Cefiro stood with his back against the stone wall, his pale blue eyes wide, his notebook forgotten in his paw.
+In the imperial chamber, Kira was on her feet. The cocoon of light that had enclosed her brother was dissolving, the pearlescent radiance fading into the golden armor beneath. Black Fire and Red Fire were humming, their small bodies vibrating with a frequency that matched the fading light. Pearl was on Kira's shoulder, her pale antennae lifted toward Ajani. Cefiro stood with his back against the stone wall, his pale blue eyes wide, his notebook forgotten in his paw.
 
 The golden armor was glowing, but it was no longer the cold, desperate light of a relic trying to wake its dead master. It was warm. It was steady. It was alive.
 

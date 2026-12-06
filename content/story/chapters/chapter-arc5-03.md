@@ -114,7 +114,7 @@ The western barracks were full of wounded soldiers, their golden and striped and
 
 The common Wengari came. They streamed through the temple gates—Stripe Paw merchants who had been trapped in the capital when the army arrived, Bright Paw servants who had never held a weapon, Shadow Paw elders who were too old to fight but still sharp enough to pray. The priests moved among them, distributing water and bandages and the quiet, steady reassurance of ritual. The temple walls were covered in the ancient reliefs of the Lightbringer's deeds, and the golden light of the dome outside filtered through the high windows, casting long, distorted shadows across the stone.
 
-In the royal chamber, the world was quieter. The dome's booms were distant here, muffled by the thick stone walls of the palace. Lira stood guard outside the door, her lacquered claws gleaming in the dim light, her dark eyes fixed on the corridor. She had been appointed after the second assassination attempt, and she had not left her post since. Vex stood across from her, his dark pelt blending with the shadows, his silence a familiar, steady presence.
+In the imperial chamber, the world was quieter. The dome's booms were distant here, muffled by the thick stone walls of the palace. Lira stood guard outside the door, her lacquered claws gleaming in the dim light, her dark eyes fixed on the corridor. She had been appointed after the second assassination attempt, and she had not left her post since. Vex stood across from her, his dark pelt blending with the shadows, his silence a familiar, steady presence.
 
 <div class="dialogue-block">
 <p class="speech-line">Lira spoke without looking at him. "Shouldn't we be out there? On the wall? The city is burning."</p>
@@ -140,4 +140,4 @@ The dome boomed again. Kira sobbed.
 
 The scorpions hummed. It was the same low, rhythmic vibration they had used when Ajani first held them at the water hole—the not-quite-purr that had calmed him when he was afraid. Black Fire pressed his dark head against her knee. Red Fire wrapped her crimson tail gently around her ankle. Pearl, the smallest, the fiercest, the one who had deflected an assassin's blade, crawled into Kira's lap and pressed her iridescent shell against her chest.
 
-They hummed together, the three of them, a tiny chorus of comfort in the dim light of the royal chamber. And Kira, who had been alone for three years, who had found a brother and then lost him to a coma and a war and a city under siege, buried her face in Pearl's pale shell and wept.
+They hummed together, the three of them, a tiny chorus of comfort in the dim light of the imperial chamber. And Kira, who had been alone for three years, who had found a brother and then lost him to a coma and a war and a city under siege, buried her face in Pearl's pale shell and wept.

@@ -154,7 +154,7 @@ The Bright Paw champion Karn—no relation to the broken heir who had been drain
 <span class="speech">"You are still too aggressive,"</span> his instructor said, a silver-furred Motted Paw whose name Karn had never learned. <span class="speech">"You fight like a Bright Paw. You want to overpower your opponent. You want to end the fight in three moves. That is why you lost the tournament. That is why you will lose again unless you learn. Flowing Water does not overpower. Flowing Water redirects. Flowing Water waits. Be water. Not fire."</span>
 </div>
 
-Karn gritted his teeth and resumed his stance. He was a Bright Paw. He was the royal family. He had been humiliated in the tournament, stripped of his training, forced to learn from the very family that had defeated him. But he was also still standing. He was still training. He was still learning. And when the next tournament came, he would be ready.
+Karn gritted his teeth and resumed his stance. He was a Bright Paw. He was the imperial family. He had been humiliated in the tournament, stripped of his training, forced to learn from the very family that had defeated him. But he was also still standing. He was still training. He was still learning. And when the next tournament came, he would be ready.
 
 Seris met with her daughter in the gardens behind the Motted Paw quarter, under the watchful eyes of the Shadow Paw guards who always hovered at the edges of such meetings. Lena had changed in three months. Her scribe's hands were still quick and nervous, but there was a stillness in her now that had not been there before—a patience, a quiet, a way of moving that reminded Seris of Sylva.
 
@@ -412,7 +412,7 @@ The merchant's mouth opened, but no sound came out. His throat worked convulsive
 <p class="speech-line">Ajani reached out and closed his paw around the merchant's throat. Not hard enough to crush—not yet—but enough to feel the rapid, terrified flutter of the Humman's pulse beneath his claws. He leaned close, his voice dropping to a whisper that only the merchant and the guards and the shadows behind the throne could hear. "I said tell it to my face. You had the courage to speak it in my hall. Now have the courage to repeat it to your king."</p>
 </div>
 
-The merchant's eyes rolled wildly toward Seris, but the ambassador stood frozen, her diplomatic mask shattered, her dark eyes wide with the knowledge that she could do nothing. This was not a negotiation. This was not a trade dispute. This was the White Dawn reminding the Hummans—reminding everyone—that the royal family was not to be touched. Not by whispers. Not by insults. Not by anything.
+The merchant's eyes rolled wildly toward Seris, but the ambassador stood frozen, her diplomatic mask shattered, her dark eyes wide with the knowledge that she could do nothing. This was not a negotiation. This was not a trade dispute. This was the White Dawn reminding the Hummans—reminding everyone—that the imperial family was not to be touched. Not by whispers. Not by insults. Not by anything.
 
 <div class="dialogue-block">
 <span class="speech">"I—I said—"</span> The merchant's voice was a strangled rasp, forced out between the king's claws and the guards' unyielding grip. <span class="speech">"I said she was a Shadow Paw brat. A street rat. The king's pet. I didn't mean—I didn't know—she's your sister, I didn't know, please, I didn't—"</span>

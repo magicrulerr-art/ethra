@@ -1,6 +1,6 @@
 ## Chapter 5: My Son You're Back
 
-Once the procession enters the palace, Uthgard says, "Leave us," and then he motions Ajani to enter the royal chamber.
+Once the procession enters the palace, Uthgard says, "Leave us," and then he motions Ajani to enter the imperial chamber.
 
 Sylva, Kareth and Nefere object in unison.
 
@@ -219,14 +219,14 @@ Nefere then speaks,
 Pointing at the serpent, she breathes, and speaks again,
 
 <div class="dialogue-block">
-<p class="speech-line">"The cub I trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons. Every royal cub we have trained since the beginning of the Empire has its own sigil. We teach it from birth as a training aid. Every light he shows will forever be etched with it. Look at the head of the serpent."</p>
+<p class="speech-line">"The cub I trained was a crybaby who always reached for his mother; he always tried to skip the imperial lessons. Every imperial cub we have trained since the beginning of the Empire has its own sigil. We teach it from birth as a training aid. Every light he shows will forever be etched with it. Look at the head of the serpent."</p>
 </div>
 
-Everyone, including Ajani, looks — and barely visible, there is a royal crest with an "A" on it.
+Everyone, including Ajani, looks — and barely visible, there is a imperial crest with an "A" on it.
 Nefere continues,
 
 <div class="dialogue-block">
-<p class="speech-line">"My clan never discloses this sigil — not even to the parents of the royal
+<p class="speech-line">"My clan never discloses this sigil — not even to the parents of the imperial
 heirs."</p>
 </div>
 
@@ -236,7 +236,7 @@ She looks at the emperor and says,
 <p class="speech-line">"My Sun, can you please show us your ring?"</p>
 </div>
 
-As she points to the royal signet ring in one of his paws, Uthgard complies, and Nefere says,
+As she points to the imperial signet ring in one of his paws, Uthgard complies, and Nefere says,
 
 <div class="dialogue-block">
 <p class="speech-line">"Light."</p>

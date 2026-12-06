@@ -102,7 +102,7 @@ He raked his claws across his own arm. It was a desperate act—the act of an as
 
 Lira saw him fall. Her own claws were still raised, her own body still poised to strike, but her pupils were dilating too, and the green glow on her lacquered claws was flickering. She did not scratch herself. She did not have time. She simply dropped, her body folding onto the stone beside Vex's, her dark fur blending with the shadows of the corridor.
 
-The corridor was silent. The door to the royal chamber was unguarded. And something ancient and patient stepped out of the darkness and approached the king.
+The corridor was silent. The door to the imperial chamber was unguarded. And something ancient and patient stepped out of the darkness and approached the king.
 
 The ground trembled again, but this time the rhythm was different. It was not the ponderous, earth-shaking stride of the Amuks or the skittering charge of the scorpions. It was the thunder of Wohs—thirty of them, the western garrison's finest, their natural plate armor gleaming in the morning sun, their gravity-manipulating auras pulsing around them like heat haze. General Reva rode at their head, her striped mane streaming behind her, her golden eyes fixed on the capital.
 

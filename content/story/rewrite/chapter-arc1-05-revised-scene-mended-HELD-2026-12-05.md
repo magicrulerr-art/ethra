@@ -6,10 +6,10 @@
 
 **Pending rulings (ledger PART 29):** R1 disclosure inversion (this draft carries the REVISION's
 "never discloses"; if the published birth-disclosure governs, beat 10 reverts); R2 sigil scope;
-R3 signet ring vs arc6-02 royal seal; R4 title form; R5 one-time-reveal clause; R6 wholesale replace.
+R3 signet ring vs arc6-02 imperial seal; R4 title form; R5 one-time-reveal clause; R6 wholesale replace.
 
 **Mechanical lane applied:** *Woh*, *can't*, *Nefere's*, *emperor*, *beginning*, *it's not
-golden-colored*, *his vision*, *in front*, *His Royal Highness*, doubled spaces, *My Sun* /
+golden-colored*, *his vision*, *in front*, *His Imperial Highness*, doubled spaces, *My Sun* /
 *Empire* / *Wengari* casing.
 
 ---
@@ -70,17 +70,17 @@ Nefere then speaks,
 
 <div class="dialogue-block">
 <p class="speech-line">"This goes beyond my art — beyond what anyone in my clan can do. The cub I
-trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons.
-Every royal cub we have trained since the beginning of the Empire has its own sigil. We teach it from
+trained was a crybaby who always reached for his mother; he always tried to skip the imperial lessons.
+Every imperial cub we have trained since the beginning of the Empire has its own sigil. We teach it from
 birth as a training aid. Every light he shows will forever be etched with it. Look at the head of
 the serpent."</p>
 </div>
 
-Everyone, including Ajani, looks — and barely visible, there is a royal crest with an "A" on it.
+Everyone, including Ajani, looks — and barely visible, there is a imperial crest with an "A" on it.
 Nefere continues,
 
 <div class="dialogue-block">
-<p class="speech-line">"My clan never discloses this mark — not even to the parents of the royal
+<p class="speech-line">"My clan never discloses this mark — not even to the parents of the imperial
 heirs."</p>
 </div>
 
@@ -90,7 +90,7 @@ She looks at the emperor and says,
 <p class="speech-line">"My Sun, can you please show us your ring?"</p>
 </div>
 
-As she points to the royal signet ring in one of his paws, Uthgard complies, and Nefere says,
+As she points to the imperial signet ring in one of his paws, Uthgard complies, and Nefere says,
 
 <div class="dialogue-block">
 <p class="speech-line">"Light."</p>
@@ -102,7 +102,7 @@ The ring glows, and the same symbol is projected on the ground. She continues,
 <p class="speech-line">"This is how our clan protects the crown. If a cub were ever to be stolen, or
 someone tried to pass as one, this is something they couldn't hide or fake. In three thousand years
 of the Empire, this is the first time my clan has had to disclose it — and it must never leave this
-chamber. There can be no possible doubt. This is Wengari. It's the prince — His Royal Highness
+chamber. There can be no possible doubt. This is Wengari. It's the prince — His Imperial Highness
 Ajani!"</p>
 </div>
 

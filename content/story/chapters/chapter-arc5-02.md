@@ -54,7 +54,7 @@ Sera stood at the gate, her lacquered claws still dripping, her ruined face lit 
 
 The elite unit formed up behind her. Twenty warriors against three hundred and fifty. The wall was burning. The gate was cracking. And it was 6:25 in the morning, the seventh day of the Month of Storms, in the first year of the reign of Ajani Brightmane, first of his name. The White Dawn lay unconscious in his chambers, the golden armor still pulsing faintly over his chest. And the great war was about to be lost.
 
-The eastern garrison was three hundred leagues from the capital, a sprawling fortress of sandstone and rune-glass that guarded the border against the Fire Beetles. It was manned by Bright Paws—the royal family's soldiers, stationed far from the comforts of the capital, their golden manes bleached pale by the desert sun. They had not seen a war in decades. They had not seen their king since his coronation.
+The eastern garrison was three hundred leagues from the capital, a sprawling fortress of sandstone and rune-glass that guarded the border against the Fire Beetles. It was manned by Bright Paws—the imperial family's soldiers, stationed far from the comforts of the capital, their golden manes bleached pale by the desert sun. They had not seen a war in decades. They had not seen their king since his coronation.
 
 But they had received a message from Toren, the old scribe on the Council of the Untrustworthy, and they had mobilized before the elders even knew the Humman army existed.
 

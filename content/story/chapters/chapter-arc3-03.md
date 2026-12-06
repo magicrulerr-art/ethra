@@ -231,7 +231,7 @@ Zara's ears pricked forward. A slow, fierce grin spread across her broad face—
 The Shadow Paw champion, Thane, inclined his dark head. His lacquered claws gleamed in the noon sun. He said nothing. He did not need to. The king had just given the Shadow Paws permission to use every art of poison and blade they had perfected over five thousand years, so long as the wounds were not mortal. That was not a restriction. That was an invitation.
 
 
-The Bright Paw champions exchanged uneasy glances. They were trained in the old forms, the ceremonial combat of the royal court. They had not expected to face aura techniques and poisons and the full, unrestrained fury of the Wengari at war. But they bowed their heads in acceptance, and one of them—a young golden-maned warrior named Karn, no relation to the broken heir—murmured a prayer to the lord of the desert.
+The Bright Paw champions exchanged uneasy glances. They were trained in the old forms, the ceremonial combat of the imperial court. They had not expected to face aura techniques and poisons and the full, unrestrained fury of the Wengari at war. But they bowed their heads in acceptance, and one of them—a young golden-maned warrior named Karn, no relation to the broken heir—murmured a prayer to the lord of the desert.
 
 
 The Motted Paws simply nodded. Their silver-furred champion, Sylva, flexed her claws once, testing the edge. Her aura flickered along the tips—pale silver, almost invisible, like moonlight on water.
@@ -460,7 +460,7 @@ Four champions remained standing: Sylva of the Motted Paws, her silver aura flic
 The incense stick crumbled into ash. The first phase was over.
 
 
-The fallen lay scattered across the bloodied sand, but only the Bright Paws had been eliminated. Their three champions—Karn and his two companions—were already being tended by Pyrinae healers in the shaded colonnade. They were alive, but broken. The ceremonial training of the royal court had not prepared them for the brutal, practical violence of the other families.
+The fallen lay scattered across the bloodied sand, but only the Bright Paws had been eliminated. Their three champions—Karn and his two companions—were already being tended by Pyrinae healers in the shaded colonnade. They were alive, but broken. The ceremonial training of the imperial court had not prepared them for the brutal, practical violence of the other families.
 
 
 The Shadow Paws had lost Vex to Sylva's silver claws, but Thane and Sera remained standing—Thane wounded, his shoulder bleeding where Tor had raked him; Sera's face a bleeding ruin, her one good eye still blazing with defiance. Two Shadow Paws would advance.
@@ -514,7 +514,7 @@ Three figures rose from the lower tiers of the Bright Paw section. They were old
 
 
 <div class="dialogue-block">
-The eldest of them, a grizzled veteran named Voren, stepped forward and bowed low before the throne. His voice was steady, but his paws trembled. <span class="speech">"I trained them, my king. I taught them the old forms. The ceremonial combat of the royal court. They were the best of their generation. They—"</span> He faltered. <span class="speech">"They were not ready for this."</span>
+The eldest of them, a grizzled veteran named Voren, stepped forward and bowed low before the throne. His voice was steady, but his paws trembled. <span class="speech">"I trained them, my king. I taught them the old forms. The ceremonial combat of the imperial court. They were the best of their generation. They—"</span> He faltered. <span class="speech">"They were not ready for this."</span>
 </div>
 
 
@@ -532,4 +532,4 @@ And pale green light clung to Ajani's claws, throwing long shadows across the an
 </div>
 
 
-Voren's golden eyes lifted to meet his king's, and in them was something worse than fear. It was acceptance. He had served the Bright Paws for sixty years. He had trained champions who had won honor for their family in tournaments past. He had believed, truly believed, that the old forms were enough—that the ceremonial combat of the royal court was the pinnacle of Wengari martial tradition. Today, in front of every family and every delegation and every race gathered in this arena, he had learned that he was wrong.
+Voren's golden eyes lifted to meet his king's, and in them was something worse than fear. It was acceptance. He had served the Bright Paws for sixty years. He had trained champions who had won honor for their family in tournaments past. He had believed, truly believed, that the old forms were enough—that the ceremonial combat of the imperial court was the pinnacle of Wengari martial tradition. Today, in front of every family and every delegation and every race gathered in this arena, he had learned that he was wrong.

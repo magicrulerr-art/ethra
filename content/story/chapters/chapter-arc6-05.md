@@ -249,7 +249,7 @@ The Veylar queen sat in a chair of living coral that her attendants had carried 
 
 
 <div class="dialogue-block">
-Nikolai leaned forward, his deep voice rumbling through the throne room. <span class="speech">"The Snow Paws have brought gifts as well. White bear pelts. Enchanted ice sculptures from the royal ice smith herself."</span> He inclined his head toward Anastasia, who acknowledged the gesture with the faintest tilt of her chin. <span class="speech">"We have also brought a breeding pair of Sunraptors for the king's stables. They are fast, loyal, and very loud. You will enjoy them."</span>
+Nikolai leaned forward, his deep voice rumbling through the throne room. <span class="speech">"The Snow Paws have brought gifts as well. White bear pelts. Enchanted ice sculptures from the imperial ice smith herself."</span> He inclined his head toward Anastasia, who acknowledged the gesture with the faintest tilt of her chin. <span class="speech">"We have also brought a breeding pair of Sunraptors for the king's stables. They are fast, loyal, and very loud. You will enjoy them."</span>
 </div>
 
 
@@ -369,7 +369,7 @@ The atrium was a thing of beauty, a temporary structure of white stone and golde
 
 
 
-Ajani sat on the throne in full royal regalia, the white spear of the Pyrinae humming in his paw. The diadem's gem blazed on his brow. The bracers gleamed on his forearms. The armor had shifted again, adapting to the formality of the occasion—not battle mode, but something regal, something that spoke of ceremony rather than war.
+Ajani sat on the throne in full imperial regalia, the white spear of the Pyrinae humming in his paw. The diadem's gem blazed on his brow. The bracers gleamed on his forearms. The armor had shifted again, adapting to the formality of the occasion—not battle mode, but something regal, something that spoke of ceremony rather than war.
 
 
 To his right, Blackie and Reddy flanked the throne. The scorpions were wearing bespoke capes of deep crimson, embroidered with gold thread by the palace tailors. The capes bore intricate motifs—Blackie's depicted him dissolving the assassin who had tried to kill Kira, his tail raised, his green venom streaming. Reddy's depicted her beside him, her pincers raised in the victory dance she had performed on the wall after Blackie dissolved the falling stone.
@@ -382,7 +382,7 @@ To Ajani's left, Kira sat on a small throne that had been placed specifically fo
 Kira's dark eyes swept across the assembled crowd with the composed assessment of someone who had learned to read a room before she learned to read.
 
 
-Beside her sat Nikolai, his massive frame draped in the formal robes of the Snow Paw court—white furs trimmed with silver, the frozen star sigil embroidered on his chest. Anastasia sat beside him, her quiet stillness unchanged, her pale blue eyes taking in every detail. Vanya and Nadya and Cefiro and Ivan filled the remaining seats, the entire Silverpelt royal family present for the first time at a southern ceremony.
+Beside her sat Nikolai, his massive frame draped in the formal robes of the Snow Paw court—white furs trimmed with silver, the frozen star sigil embroidered on his chest. Anastasia sat beside him, her quiet stillness unchanged, her pale blue eyes taking in every detail. Vanya and Nadya and Cefiro and Ivan filled the remaining seats, the entire Silverpelt imperial family present for the first time at a southern ceremony.
 
 
 The Veylar queen had declined to attend. The desert heat had finally taken its toll on her ancient body, and she had retreated to the cooled chambers the Pyrinae had prepared. But she had sent a delegation of Shell-Singers in a show of camaraderie, their Petal-Shells pulsing with a soft, rhythmic light as they stood among the honored guests.
@@ -422,7 +422,7 @@ Zephyr moved with the quiet, lethal precision of the Shadow Paws, his scarred fa
 Reva walked with the heavy, deliberate stride of a Stripe Paw who had lost half her command in three seconds and kept fighting. Her golden eyes still carried the weight of the fifteen Wohs she had watched die, but her back was straight. She had ridden through the night from the western garrison. She had led the survivors to the gate. Now she knelt.
 
 
-M'rak came last. The burn-scarred general who had commanded the defense while the king slept, who had held the wall with twenty elite and a hundred volunteers, who had made the decisions that saved the city. He carried the new name Ajani had given him the night before—Brightmane, the royal name, the name of the Lightbringer, the name of the king himself. He was no longer merely a soldier. He was family. He knelt before the throne, and the diadem's gem pulsed once as if in recognition.
+M'rak came last. The burn-scarred general who had commanded the defense while the king slept, who had held the wall with twenty elite and a hundred volunteers, who had made the decisions that saved the city. He carried the new name Ajani had given him the night before—Brightmane, the imperial name, the name of the Lightbringer, the name of the king himself. He was no longer merely a soldier. He was family. He knelt before the throne, and the diadem's gem pulsed once as if in recognition.
 
 
 
@@ -658,7 +658,7 @@ Mira still knelt on the cold stone, her sharp eyes fixed on the king, waiting. T
 
 
 <div class="dialogue-block">
-<p class="speech-line">"for inventing new ways to defend us in under a week, for defending us when even we didn't knew we need defending, this crown awards the title of Royal engineer in chief to Mira sun walker, Rise Mira sun walker this crown expects many wonders from you !!"</p>
+<p class="speech-line">"for inventing new ways to defend us in under a week, for defending us when even we didn't knew we need defending, this crown awards the title of Imperial engineer in chief to Mira sun walker, Rise Mira sun walker this crown expects many wonders from you !!"</p>
 </div>
 
 
@@ -668,19 +668,19 @@ She had built it in under a week with nothing but will and wits and a thousand-y
 
 
 <div class="dialogue-block">
-<p class="speech-line">"For inventing new ways to defend us in under a week. For defending us when even we didn't know we needed defending. This crown awards the title of Royal Engineer in Chief to Mira Sun-Walker. Rise, Mira Sun-Walker. This crown expects many wonders from you!"</p>
+<p class="speech-line">"For inventing new ways to defend us in under a week. For defending us when even we didn't know we needed defending. This crown awards the title of Imperial Engineer in Chief to Mira Sun-Walker. Rise, Mira Sun-Walker. This crown expects many wonders from you!"</p>
 </div>
 
 
-The Pyrinae delegation erupted in cheers. Nefere, standing near the back of the atrium with her clouded eyes and her cracked rune-glass staff, inclined her ancient head. The Sun-Walker had been her student. The Sun-Walker had been her successor in all but name. Now the Sun-Walker was the Royal Engineer in Chief, and the Pyrinae would build wonders for the Wengari as they had always built, but now as equals, as partners.
+The Pyrinae delegation erupted in cheers. Nefere, standing near the back of the atrium with her clouded eyes and her cracked rune-glass staff, inclined her ancient head. The Sun-Walker had been her student. The Sun-Walker had been her successor in all but name. Now the Sun-Walker was the Imperial Engineer in Chief, and the Pyrinae would build wonders for the Wengari as they had always built, but now as equals, as partners.
 
 
 <div class="dialogue-block">
-<p class="speech-line">Mira's voice, when she found it, was steady but carried the faintest tremor of emotion. "Your Highness. The Pyrinae have been builders for three thousand years. We have raised walls and carved aqueducts and forged rune-glass in the deep veins. But we have never been asked to build wonders. Only necessities. The Royal Engineer in Chief accepts this honor. And the Royal Engineer in Chief will build you wonders. I swear it on the Golden Sun."</p>
+<p class="speech-line">Mira's voice, when she found it, was steady but carried the faintest tremor of emotion. "Your Highness. The Pyrinae have been builders for three thousand years. We have raised walls and carved aqueducts and forged rune-glass in the deep veins. But we have never been asked to build wonders. Only necessities. The Imperial Engineer in Chief accepts this honor. And the Imperial Engineer in Chief will build you wonders. I swear it on the Golden Sun."</p>
 </div>
 
 
-Ajani inclined his head, and the diadem's gem pulsed once, a slow, steady beat of acknowledgment. The woman who had built the mirror array in a week would now have the resources of the entire crown. The walls of Styxian would rise stronger than before. The road to the marsh would be paved with rune-glass. The pilgrims' path to the Golden Sun would be marked with temples and wells. And the Royal Engineer in Chief would build it all.
+Ajani inclined his head, and the diadem's gem pulsed once, a slow, steady beat of acknowledgment. The woman who had built the mirror array in a week would now have the resources of the entire crown. The walls of Styxian would rise stronger than before. The road to the marsh would be paved with rune-glass. The pilgrims' path to the Golden Sun would be marked with temples and wells. And the Imperial Engineer in Chief would build it all.
 
 
 Mira stepped back into the ranks of the Pyrinae delegation, and the ceremony continued.

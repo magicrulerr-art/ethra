@@ -66,7 +66,7 @@ Solen sat alone in the sanctuary, the golden mosaics of the Lightbringer's deeds
 
 But Solen was not thinking about the champions. He was thinking about the grand vizier's office. The tournament. The prize.
 
-The Bright Paws had been humiliated in the first phase. They had not advanced a single champion beyond the weeding. Their training had been stripped and handed to the Motted Paws. They had been reduced to a lesser share of the tournament's profits. They were the royal family, and they were the weakest of the four.
+The Bright Paws had been humiliated in the first phase. They had not advanced a single champion beyond the weeding. Their training had been stripped and handed to the Motted Paws. They had been reduced to a lesser share of the tournament's profits. They were the imperial family, and they were the weakest of the four.
 
 But the grand vizier's office was tied to the tournament. Win the tournament, hold the office. Hold it for life, if you could keep winning. The Bright Paws had a year. One year to train a champion who could compete. One year to claw their way back from humiliation.
 
@@ -181,14 +181,14 @@ Nefere accepted the parchment with her ancient, weathered paws, her clouded eyes
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">"T'van, send in the humans, but before call the royal guards outside they need to form a line from the entrance to the throne, make them wear the ceremonial armor, call Sylva she must also be wearing the ceremonial armor , My shadows are you there ?"</p>
+<p class="speech-line">"T'van, send in the humans, but before call the imperial guards outside they need to form a line from the entrance to the throne, make them wear the ceremonial armor, call Sylva she must also be wearing the ceremonial armor , My shadows are you there ?"</p>
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">T'van was already moving before the king finished speaking, his sandals slapping against the polished stone as he hurried toward the great bronze doors. "Royal guards! Ceremonial armor! Form a line from the entrance to the throne! The regent is to be summoned—ceremonial armor as well! Move, move, the king commands!"</p>
+<p class="speech-line">T'van was already moving before the king finished speaking, his sandals slapping against the polished stone as he hurried toward the great bronze doors. "Imperial guards! Ceremonial armor! Form a line from the entrance to the throne! The regent is to be summoned—ceremonial armor as well! Move, move, the king commands!"</p>
 </div>
 
-The doors swung open, and the Bright Paw guards spilled into the Great Hall in a clatter of ceremonial plate and polished claws. They were not warriors—not truly, not after the tournament had exposed the softness at the heart of the royal family—but they looked magnificent. Golden breastplates etched with the four pillars. Crested helms that caught the amber light and threw it back in a thousand glittering shards.
+The doors swung open, and the Bright Paw guards spilled into the Great Hall in a clatter of ceremonial plate and polished claws. They were not warriors—not truly, not after the tournament had exposed the softness at the heart of the imperial family—but they looked magnificent. Golden breastplates etched with the four pillars. Crested helms that caught the amber light and threw it back in a thousand glittering shards.
 
 They formed two lines along the length of the hall, their spears crossed above the aisle, their golden manes brushed to a high sheen.
 

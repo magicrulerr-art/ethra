@@ -64,7 +64,7 @@ be soft. The hard part is just beginning. This morning the Empire was at risk. I
 will need to prove himself."</p>
 </div>
 
-Uthgard immediately falls back into his royal persona and seems to grow a few paws. He then says,
+Uthgard immediately falls back into his imperial persona and seems to grow a few paws. He then says,
 solemnly,
 
 <div class="dialogue-block">

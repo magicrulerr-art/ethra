@@ -83,7 +83,7 @@ laughing as he said so. Malakai returned the elbow and said out loud,
 laughing as well, but thinking,
 
 <div class="thought-block">
-*'I know no one will ever believe me. He might have not been the prince, but I'm sure a royal traveled the caravan with us for a year. I'm sure of it. I saw the royal style! You can't fake that! He beat my tail so many times it's still sore. He can't be dead. He saved my life. I need to repay him.'*
+*'I know no one will ever believe me. He might have not been the prince, but I'm sure a imperial traveled the caravan with us for a year. I'm sure of it. I saw the imperial style! You can't fake that! He beat my tail so many times it's still sore. He can't be dead. He saved my life. I need to repay him.'*
 </div>
 
 At the arena of the Ludus, a spear-tall old Stripe Paw general is looking at every cub and guardian taking their seats. Next to her a young Bright Paw speaks.
@@ -157,7 +157,7 @@ Vex asks in a whisper again,
 The old Shadow Paw brings one paw to his whiskers, and as he twirls it he says,
 
 <div class="dialogue-block">
-<p class="speech-line">"Impossible. I saw him fight last year when he was leaving Verdantis, trying to be inconspicuous. He defeated three Stripe Paws faster than I could, with no venom. He used some strange moves I've never seen. But... not once did he use the royal style. He can't be the heir."</p>
+<p class="speech-line">"Impossible. I saw him fight last year when he was leaving Verdantis, trying to be inconspicuous. He defeated three Stripe Paws faster than I could, with no venom. He used some strange moves I've never seen. But... not once did he use the imperial style. He can't be the heir."</p>
 </div>
 
 Vex looks at her master, then almost whiningly she says,

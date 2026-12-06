@@ -95,7 +95,7 @@ Uthgard looks at Ajani up and down, and Ajani does the same. Without warning, Ut
 He is incredibly proud of Uthgard. Vex's father thinks,
 
 <div class="thought-block">
-*'Impossible to fake — that's the true royal style. What will he do now?'*
+*'Impossible to fake — that's the true imperial style. What will he do now?'*
 </div>
 
 Uthgard points the tip of the spear at Ajani without saying anything, just as Nefere arrives with the others, who look at the display worried.
@@ -117,7 +117,7 @@ Feeling Ajani's aura, the crowd lifts their heads slightly, but Vex's father, th
 Her father says,
 
 <div class="dialogue-block">
-<p class="speech-line">"It's wrong. It doesn't feel royal. It feels... comforting."</p>
+<p class="speech-line">"It's wrong. It doesn't feel imperial. It feels... comforting."</p>
 </div>
 
 The emperor lunges — no wasted movement, but also no feint. Ajani frowns and sidesteps, then, as Uthgard turns quickly, Ajani again frowns and takes Uthgard's spear with his paw. Every single observing member in the crowd feels their blood run cold. Ajani looks at Uthgard in the eyes. Uthgard grins, and effortlessly lifts Ajani from the ground while he holds the spear, propelling him into the air. Everyone but the veterans shies away, expecting an execution. In the air, Ajani thinks,
@@ -131,7 +131,7 @@ He grins, and while in the air he scratches his finger with his claw. A single d
 Ajani does not take the chance. Instead, he uses his spear to vault and put distance between him and Uthgard, just as Uthgard is finishing dispersing all but the white firebird, which is flying above Ajani's head. Vex's father frowns again and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"He's talented, but he's not royal."</p>
+<p class="speech-line">"He's talented, but he's not imperial."</p>
 </div>
 
 Uthgard sees Ajani and thinks mournfully,

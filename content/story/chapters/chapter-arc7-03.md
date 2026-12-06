@@ -2,7 +2,7 @@
 
 **A Cub's Play**
 
-The royal families had gone down into the ice together — Tsar and Tsarina, the king among them — and the palace had felt their going the way a hearth feels a door left open.
+The imperial families had gone down into the ice together — Tsar and Tsarina, the king among them — and the palace had felt their going the way a hearth feels a door left open.
 
 Sylva had stayed behind. The cavern was their matter. The city was hers — and the largest single piece of the city's business just now was the festival, born in the Council of Coin and so far made entirely of announcements and arithmetic.
 
@@ -109,9 +109,9 @@ Then a voice cut across the argument at the table, unconcerned with either grief
 </div>
 Vasha of the Stripe Paw had not even risen from her head seat. She shouted from it — loud, at ease, the voice of a Wengari who owned the room and knew it. Sylva turned to her, composed and unhurried, the whole weight of the palace settling back onto her shoulders.
 <div class="dialogue-block">
-<p class="speech-line">"Tomorrow, if he had his way. It seems the creature from the marshes wants to finish his training — something his Highness is very keen to avoid. He is taking our royal cousins for a tour of the city, I believe. I saw him leave with his pets a while ago."</p>
+<p class="speech-line">"Tomorrow, if he had his way. It seems the creature from the marshes wants to finish his training — something his Highness is very keen to avoid. He is taking our imperial cousins for a tour of the city, I believe. I saw him leave with his pets a while ago."</p>
 </div>
-Royal cousins.
+Imperial cousins.
 Vasha's ears came forward at that, sharper than any question she had asked. The Snow Paws — long-lost kin, returned from the north out of exile. The four great families called each other brothers, and always would. But the Snow Paws were not brothers. They were cousins: family, truly, by blood and by story, and yet set apart by a hundred generations of ice, so that the word carried affection without quite carrying intimacy. Kin you loved and did not quite know. And the king had taken them walking.
 <div class="dialogue-block">
 <p class="speech-line">"Is that so…?"</p>

@@ -72,7 +72,7 @@ Kareth rose more slowly. His obsidian staff clicked against the stone, and his o
 Sylva, who had been silent throughout, allowed the faintest smile to cross her weathered face. She had told Ajani to give the elders a reason to follow him. He had given them more than a reason. He had given them purpose.
 
 <div class="dialogue-block">
-<p class="speech-line">The Bright Paw elders, still huddled near the front, exchanged uncertain glances. Solen, their High Priest, rose slowly. "And the Bright Paws, King Ajani? What is our duty? We have been humiliated. Our champions were eliminated in the first phase. Our training has been handed to the Motted Paws. What role remains for the royal family?"</p>
+<p class="speech-line">The Bright Paw elders, still huddled near the front, exchanged uncertain glances. Solen, their High Priest, rose slowly. "And the Bright Paws, King Ajani? What is our duty? We have been humiliated. Our champions were eliminated in the first phase. Our training has been handed to the Motted Paws. What role remains for the imperial family?"</p>
 </div>
 
 <div class="dialogue-block">
@@ -177,7 +177,7 @@ Zara's paw slammed against the stone armrest before anyone else could speak. The
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">The Bright Paw elders were the last to speak. Solen rose slowly, his golden mane still dulled by the humiliation of the tournament, his ancient eyes meeting Ajani's with an expression that was not defiance but something closer to awe. "The Bright Paws will support this. We have been the royal family for three thousand years. We have grown soft. We have grown weak. The tournament exposed us. The king is giving us a chance to become strong again. We will take it."</p>
+<p class="speech-line">The Bright Paw elders were the last to speak. Solen rose slowly, his golden mane still dulled by the humiliation of the tournament, his ancient eyes meeting Ajani's with an expression that was not defiance but something closer to awe. "The Bright Paws will support this. We have been the imperial family for three thousand years. We have grown soft. We have grown weak. The tournament exposed us. The king is giving us a chance to become strong again. We will take it."</p>
 </div>
 
 The plan was audacious. It was reckless. It was, as Zara had said, possibly brilliant and possibly insane. But the elders had accepted it. The families were bound. The tournament would become the crucible in which the Wengari were forged anew—or the pyre on which they burned. Either way, the world would be watching.
@@ -202,19 +202,19 @@ Zara's ears pricked forward. The Stripe Paw chief had been ready to argue—she 
 <p class="speech-line">"That's because we call ourselves five families but we have been four for years, Bright Paws, Shadow Paws, Motted Paws, Stripe Paws, were actually just four..."</p>
 </div>
 
-The silence that followed was not the silence of shock—the elders had absorbed too many revelations in too short a time for shock—but the silence of a long, unspoken truth finally given voice. The Bright Paws, the royal family, the bloodline of the Lightbringer, had been fading for generations. Their champions had been eliminated in the first quarter of the first incense stick. Their training had been stripped and handed to the Motted Paws.
+The silence that followed was not the silence of shock—the elders had absorbed too many revelations in too short a time for shock—but the silence of a long, unspoken truth finally given voice. The Bright Paws, the imperial family, the bloodline of the Lightbringer, had been fading for generations. Their champions had been eliminated in the first quarter of the first incense stick. Their training had been stripped and handed to the Motted Paws.
 
 Their High Priest had been humbled before the throne. They were not a fifth family in any meaningful sense. They were a fourth, and barely that.
 
 <div class="dialogue-block">
-Solen, the High Priest, rose slowly. His golden mane was still dulled, his ancient shoulders still bowed from the weight of the tournament's humiliation. But his voice, when he spoke, was steady. <span class="speech">"The Bright Paws have no objection. We have not earned a full share. We have not earned anything. We will take what the king gives us, and we will work to become worthy of more."</span> He paused, his golden eyes meeting Ajani's. <span class="speech">"But we are still the royal family. We are still the blood of the Lightbringer. We will train. We will learn. We will claw our way back from the shadows. And when we are strong again—when we have earned it—we will ask for our full share. Not before."</span>
+Solen, the High Priest, rose slowly. His golden mane was still dulled, his ancient shoulders still bowed from the weight of the tournament's humiliation. But his voice, when he spoke, was steady. <span class="speech">"The Bright Paws have no objection. We have not earned a full share. We have not earned anything. We will take what the king gives us, and we will work to become worthy of more."</span> He paused, his golden eyes meeting Ajani's. <span class="speech">"But we are still the imperial family. We are still the blood of the Lightbringer. We will train. We will learn. We will claw our way back from the shadows. And when we are strong again—when we have earned it—we will ask for our full share. Not before."</span>
 </div>
 
 Zara, who had been ready to argue numbers and percentages, closed her mouth. Kareth inclined his scarred head, a gesture of respect that was rare from the Shadow Paw elder. Sylva's silver aura pulsed, soft and low, in the shadows beside the throne, and her ancient eyes held quiet approval.
 
 
 <div class="dialogue-block">
-<span class="speech">"Thirty percent to the crown,"</span> Ajani continued. <span class="speech">"Fifteen percent to each of the four families. The remaining ten percent to the participants and the helpers. Four families. Four shares. The royal family is the Bright Paws. We have always been the Bright Paws. We are simply the branch that rules."</span>
+<span class="speech">"Thirty percent to the crown,"</span> Ajani continued. <span class="speech">"Fifteen percent to each of the four families. The remaining ten percent to the participants and the helpers. Four families. Four shares. The imperial family is the Bright Paws. We have always been the Bright Paws. We are simply the branch that rules."</span>
 </div>
 
 <div class="dialogue-block">
@@ -226,7 +226,7 @@ Zara, who had been ready to argue numbers and percentages, closed her mouth. Kar
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">Kareth inclined his scarred head. "The Shadow Paws accept. We have always been one of the four. The royal family is merely the branch of the Bright Paws that holds the throne. That is the old way. That is the true way."</p>
+<p class="speech-line">Kareth inclined his scarred head. "The Shadow Paws accept. We have always been one of the four. The imperial family is merely the branch of the Bright Paws that holds the throne. That is the old way. That is the true way."</p>
 </div>
 
 <div class="dialogue-block">
@@ -319,11 +319,11 @@ Sylva's silver aura shimmered faintly. <span class="speech">"The Motted Paws wil
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">Solen rose slowly. "The Bright Paws have been humiliated, but we are still the royal family. We will propose candidates for every office. We will compete with the other families. And we will earn our place—not through blood, not through tradition, but through merit. This is the king's will. This is the new way."</p>
+<p class="speech-line">Solen rose slowly. "The Bright Paws have been humiliated, but we are still the imperial family. We will propose candidates for every office. We will compete with the other families. And we will earn our place—not through blood, not through tradition, but through merit. This is the king's will. This is the new way."</p>
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">"Don't be so eager, the coin master will oversee taxes, royal permits, trade accords, frontier fees, road fees, and budget allocation on the capital, it will be a hated and unforgiving role, no one will like them, propose your candidates"</p>
+<p class="speech-line">"Don't be so eager, the coin master will oversee taxes, imperial permits, trade accords, frontier fees, road fees, and budget allocation on the capital, it will be a hated and unforgiving role, no one will like them, propose your candidates"</p>
 </div>
 
 The shift in the room was immediate. The eagerness that had flickered in the elders' eyes moments before dimmed, replaced by something more cautious. The king had not described an honor. He had described a burden. The coin master would oversee everything that touched the flow of wealth in the capital—taxes, permits, trade accords, frontier fees, road fees, budget allocation. No one would love them. No one would thank them.
@@ -343,7 +343,7 @@ Zara's golden eyes narrowed with calculation, but it was a different kind of cal
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">Solen rose last. "The Bright Paws propose Torek. He is not a warrior. He is not a priest. He is a scribe who has served in the royal archives for forty years. He is old, patient, and utterly without ambition. He has no family beyond the Bright Paws, no desires beyond his work, and no tolerance for corruption. He will not be loved. He will not be feared. He will simply do the job. Sometimes that is enough."</p>
+<p class="speech-line">Solen rose last. "The Bright Paws propose Torek. He is not a warrior. He is not a priest. He is a scribe who has served in the imperial archives for forty years. He is old, patient, and utterly without ambition. He has no family beyond the Bright Paws, no desires beyond his work, and no tolerance for corruption. He will not be loved. He will not be feared. He will simply do the job. Sometimes that is enough."</p>
 </div>
 
 <div class="dialogue-block">
@@ -457,7 +457,7 @@ Zara was the first to speak, and her voice carried the particular weight of a me
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">Solen rose slowly. The old High Priest's golden mane was still dulled, but his voice was steady. "The Bright Paws accept. We have been the royal family for three thousand years. We have grown stagnant. We have grown weak. The tournament exposed us. The king's reforms are giving us a chance to become strong again. Five-year terms will ensure that no Bright Paw ever again sits on a throne of complacency. We will propose candidates. We will compete. And we will earn our place among the families once more."</p>
+<p class="speech-line">Solen rose slowly. The old High Priest's golden mane was still dulled, but his voice was steady. "The Bright Paws accept. We have been the imperial family for three thousand years. We have grown stagnant. We have grown weak. The tournament exposed us. The king's reforms are giving us a chance to become strong again. Five-year terms will ensure that no Bright Paw ever again sits on a throne of complacency. We will propose candidates. We will compete. And we will earn our place among the families once more."</p>
 </div>
 
 <div class="dialogue-block">

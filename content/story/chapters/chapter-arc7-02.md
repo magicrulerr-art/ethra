@@ -8,7 +8,7 @@ The breathing that had filled the cavern since before any of them were born had 
 
 Two shapes lay at the far shore of the cavern. Vast, and still, and going dim.
 
-Snow wurms — royal stock, the faint golden hue of Nikolai's own twenty years of breeding still in their chitin, each one longer than three Wohs placed end to end — but the light was leaving them the way heat leaves a forge. Hundreds of legs lay curled and still, the glow fading from segment to segment like a tide that would never come back in. The ice around them was broken — the frozen path gouged and shattered, as if the cavern had been a storm.
+Snow wurms — imperial stock, the faint golden hue of Nikolai's own twenty years of breeding still in their chitin, each one longer than three Wohs placed end to end — but the light was leaving them the way heat leaves a forge. Hundreds of legs lay curled and still, the glow fading from segment to segment like a tide that would never come back in. The ice around them was broken — the frozen path gouged and shattered, as if the cavern had been a storm.
 
 Nikolai crossed the cavern in a lurch — the stride of a Tsar coming apart — and fell to his knees between the two fallen.
 

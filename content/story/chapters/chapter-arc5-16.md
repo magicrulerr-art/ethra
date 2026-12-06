@@ -10,7 +10,7 @@ He had fought on the wall since dawn. He had watched his comrades die. He had ca
 <p class="speech-line">"Solen. Absolve us from our vows. It's time."</p>
 </div>
 
-Solen looked at him. The vows of a Bright Paw warrior were sworn to the Lightbringer, to the pact, to the Golden Sun. They were not merely words; they were the foundation of the royal family's identity. To absolve a warrior from his vows was to release him from his duty to survive, to return home, to protect his kin in the ordered way of the temple and the throne. It was a declaration that there was no more home to return to. It was a permission to die.
+Solen looked at him. The vows of a Bright Paw warrior were sworn to the Lightbringer, to the pact, to the Golden Sun. They were not merely words; they were the foundation of the imperial family's identity. To absolve a warrior from his vows was to release him from his duty to survive, to return home, to protect his kin in the ordered way of the temple and the throne. It was a declaration that there was no more home to return to. It was a permission to die.
 
 <div class="dialogue-block">
 <p class="speech-line">Solen stood. His ancient joints ached, his golden mane hung limp, his voice was hoarse from hours of prayer. But he stood. "Then I go with you."</p>

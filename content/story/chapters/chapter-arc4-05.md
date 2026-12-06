@@ -190,7 +190,7 @@ Vasha received the news in the Stripe Paw caravan grounds, where she had been re
 <span class="speech">"The water hole,"</span> Vasha said, her stylus pausing mid-stroke. <span class="speech">"The one the fire feet handlers use. I know it. I've been tracking the cub's movements since she entered the palace."</span> She set down the stylus and rose, her humorless face alight with the cold fire of a merchant about to close a deal. <span class="speech">"Assemble a contingent. The pale fire foot. The ceremonial barding. Korr. We move now. We will reach him before anyone else."</span>
 </div>
 
-Solen received the news in the temple of the Lightbringer, where he had been frantically searching the reliquary for something—anything—that could serve as a coronation gift. Four months. He had been so consumed with the training reforms and the schools that he had forgotten the most basic obligation of his office. The king's coronation gift. The Bright Paws, the royal family, had nothing to give him.
+Solen received the news in the temple of the Lightbringer, where he had been frantically searching the reliquary for something—anything—that could serve as a coronation gift. Four months. He had been so consumed with the training reforms and the schools that he had forgotten the most basic obligation of his office. The king's coronation gift. The Bright Paws, the imperial family, had nothing to give him.
 
 And then his aide mentioned the old reliquary, the one beneath the temple, the one that had been sealed since the Lightbringer vanished. Solen had not thought of it in decades. The armor was still there. It had always been there. It had been waiting for a White Dawn who could wear it.
 
@@ -200,7 +200,7 @@ And then his aide mentioned the old reliquary, the one beneath the temple, the o
 
 Kareth received the news in the Shadow Paw quarter, where he had been finalizing the arrangements for the coronation gift. The rune-glass daggers were ready. They had been commissioned weeks ago from the finest Pyrinae craftsmen, enhanced with sorcery to glow faintly in the presence of poisons or aura-dampening artifacts. They were practical, elegant, and exactly what a king needed. Sera had approved them. Vex had approved them. Kira had been told about them.
 
-But the elders had been talking. The Shadow Paws were ascendant. Two offices. The king's personal guard. A Shadow Paw cub adopted into the royal family. Their influence was unmatched. And influence, properly leveraged, could become something more. Kareth had been overruled.
+But the elders had been talking. The Shadow Paws were ascendant. Two offices. The king's personal guard. A Shadow Paw cub adopted into the imperial family. Their influence was unmatched. And influence, properly leveraged, could become something more. Kareth had been overruled.
 
 <div class="dialogue-block">
 <span class="speech">"The gift has been changed,"</span> the elder said. <span class="speech">"We will offer him a mate. One of our best females. Lira. She is skilled in the Eight Points. She is loyal. She is beautiful. We will frame it as a training offer, but the king will understand what is being proposed. Bind him to us through blood. The cub was a start. A mate is the next step."</span>
@@ -382,15 +382,15 @@ Kira raised her head. Her tears were still falling, but her breath had steadied.
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">"I am looking exactly as close as I need to. The stitching is perfect. The belt is perfect. You are perfect. This is a royal decree."</p>
+<p class="speech-line">"I am looking exactly as close as I need to. The stitching is perfect. The belt is perfect. You are perfect. This is a imperial decree."</p>
 </div>
 
 <div class="dialogue-block">
-<p class="speech-line">Kira sniffed. "That's not how royal decrees work."</p>
+<p class="speech-line">Kira sniffed. "That's not how imperial decrees work."</p>
 </div>
 
 <div class="dialogue-block">
-<span class="speech">"I am the king. Royal decrees work however I say they work."</span> He rose and turned to face Lira. His voice was gentle but firm. <span class="speech">"Lira, daughter of the Shadow Paw council. You are clearly a master of the Eight Points. You are clearly beautiful and skilled. But I am not looking for a trainer. I have Sera. I have Vex. I have all the instructors I need."</span> He paused. <span class="speech">"I am sorry for the confusion. This was not your doing."</span>
+<span class="speech">"I am the king. Imperial decrees work however I say they work."</span> He rose and turned to face Lira. His voice was gentle but firm. <span class="speech">"Lira, daughter of the Shadow Paw council. You are clearly a master of the Eight Points. You are clearly beautiful and skilled. But I am not looking for a trainer. I have Sera. I have Vex. I have all the instructors I need."</span> He paused. <span class="speech">"I am sorry for the confusion. This was not your doing."</span>
 </div>
 
 Lira's face shifted. The confusion gave way to understanding, and then to something else—not anger, not yet, but the first, cold stirrings of humiliation. She had been dressed as a bride. She had been presented as a gift. She had been dismissed as a misunderstanding. The elder beside her opened his mouth as if to speak, then closed it. His serene confidence had shattered. He had overplayed his hand, and the entire Stripe Paw contingent had watched it happen.

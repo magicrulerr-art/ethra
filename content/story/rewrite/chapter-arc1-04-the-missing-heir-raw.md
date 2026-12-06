@@ -19,9 +19,9 @@ Sylva walks calmly next to Raja and kneels as well "My sun He is right, look at 
 Utghard looks back to nefere and kareth and asks "Do you also believe he is an imposter?"
 
 Kareth speaks loudly - "No, this is the cub I trained, I would recognize his stance anywhere, he might have gotten sloppy but it is clear as day"
-Nefere then speaks - "Only royal blood would be able to do what he did, his spear moved, only those who master light sorcery can decorate their spears"
+Nefere then speaks - "Only imperial blood would be able to do what he did, his spear moved, only those who master light sorcery can decorate their spears"
 
-Vasha finally stands up and says - "Im not sure about royal blood or whatever, but he defeated ten fire beetles single handedly, ive only seen that done twice my sun, one was him and one was you"
+Vasha finally stands up and says - "Im not sure about imperial blood or whatever, but he defeated ten fire beetles single handedly, ive only seen that done twice my sun, one was him and one was you"
 
 while all that is happening kira keeps hitting Ajani - "Wake up!, Wake up!, they're going to kill you!!!"
 

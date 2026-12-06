@@ -160,7 +160,7 @@ Raja bows his head and says,
 
 <div class="dialogue-block">
 <p class="speech-line">"I saw him offer mercy when no mercy was needed, and be angry for those he
-should not be angry for. I felt his aura. He is the most unsuited royal I have ever seen or heard
+should not be angry for. I felt his aura. He is the most unsuited imperial I have ever seen or heard
 from."</p>
 </div>
 

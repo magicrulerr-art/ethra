@@ -118,7 +118,7 @@ Mira smiled. It was the first genuine smile the Sun-Walker had worn since the ne
 
 They drank together, and the road's foundations were laid not in stone but in parchment and Bitter Ale and the hard-won trust of former vassals and former masters learning to treat as equals.
 
-The descent into the inner chamber was quiet. The spiral stair had been worn smooth by centuries of royal footfalls, and Ajani walked it alone, the green fire along his claws the only light in the ancient darkness. The air grew cool, then cold, then still—the patient stillness of something that had been waiting for a very long time.
+The descent into the inner chamber was quiet. The spiral stair had been worn smooth by centuries of imperial footfalls, and Ajani walked it alone, the green fire along his claws the only light in the ancient darkness. The air grew cool, then cold, then still—the patient stillness of something that had been waiting for a very long time.
 
 The roots of the Kyre Tree pulsed once, a slow, rhythmic throb that rippled through the ancient chamber like a heartbeat. The blossom stirred. The amber pool at its heart rippled, and the pressure against Ajani's mind intensified—not the cold, patient hunger he had felt on his first visit, but something sharper. Something focused. Something curious.
 
@@ -178,7 +178,7 @@ They go home and tell others, and the others come, year after year, generation a
 Not because I am benevolent. Because they are my food, and I protect what is mine.'
 
 <div class="dialogue-block">
-<p class="speech-line">"Not a god — a brother. Tomorrow I will make a grand announcement: that you came to me in a dream. Around noon, in the royal gardens, you must make yourself known to them. I don't care how — just that you do, and it's appropriately grand. The thing you did with the Styx was awe-inspiring; something like that. Also, your other friends can't know about our pact. If they do, it will be all for naught — all it takes is one of them to blab and our plan comes crashing down. Your food depends on our shared deception. Now we must choose a name for you. 'Lord of the desert' sounds ominous... how about the Golden Sun?"</p>
+<p class="speech-line">"Not a god — a brother. Tomorrow I will make a grand announcement: that you came to me in a dream. Around noon, in the imperial gardens, you must make yourself known to them. I don't care how — just that you do, and it's appropriately grand. The thing you did with the Styx was awe-inspiring; something like that. Also, your other friends can't know about our pact. If they do, it will be all for naught — all it takes is one of them to blab and our plan comes crashing down. Your food depends on our shared deception. Now we must choose a name for you. 'Lord of the desert' sounds ominous... how about the Golden Sun?"</p>
 </div>
 
 The roots of the Kyre Tree pulsed in slow, thoughtful rhythms, the pale green light rippling through the ancient chamber like breath through a sleeping giant. The blossom stirred, and the amber pool at its heart swirled with slow satisfaction. The lord of the desert had been called many things across millions of years. Predator. Shadow. Hunger. It had never been called a brother.
@@ -234,7 +234,7 @@ Ajani stepped onto the raised stone platform at the center of the plaza. The cro
 <p class="speech-line">"MY BROTHERS! I HAVE GOOD NEWS!!! SURELY YOU ALL HAVE HEARD ABOUT THE WITHERING SICKNESS, HOW ONLY THE STRONG LIVE IN THE CAPITAL AND THOSE WHO CAN'T ENDURE IT DIE, I'VE COME TO TELL YOU, I NOW KNOW WHY!!!"</p>
 </div>
 
-The crowd's murmur shifted. The excitement that had buzzed through the plaza moments before—the speculation about tournaments and trade and royal spectacle—dimmed into something quieter, something sharper. The withering sickness was a fact of life in the capital. Every Wengari knew someone who had come to Styxian full of hope and ambition, only to sicken and fade within months. The strong endured. The weak perished.
+The crowd's murmur shifted. The excitement that had buzzed through the plaza moments before—the speculation about tournaments and trade and imperial spectacle—dimmed into something quieter, something sharper. The withering sickness was a fact of life in the capital. Every Wengari knew someone who had come to Styxian full of hope and ambition, only to sicken and fade within months. The strong endured. The weak perished.
 
 That was the way of the desert. That was the price of living in the shadow of the Bright Paw throne. But no one had ever known why.
 

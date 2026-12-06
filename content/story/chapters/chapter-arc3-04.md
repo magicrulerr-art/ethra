@@ -6,7 +6,7 @@
 
 
 <div class="dialogue-block">
-He bowed his head lower, his grey-streaked mane brushing the blood-spattered sand. <span class="speech">"I trained them in the old forms. The ceremonial combat of the royal court. I taught them what I knew. And what I knew was not enough. The fault is mine. The shame is mine. I failed my champions. I failed my family. I failed my king."</span> He pressed his forehead to the sand. <span class="speech">"I await your judgment."</span>
+He bowed his head lower, his grey-streaked mane brushing the blood-spattered sand. <span class="speech">"I trained them in the old forms. The ceremonial combat of the imperial court. I taught them what I knew. And what I knew was not enough. The fault is mine. The shame is mine. I failed my champions. I failed my family. I failed my king."</span> He pressed his forehead to the sand. <span class="speech">"I await your judgment."</span>
 </div>
 
 

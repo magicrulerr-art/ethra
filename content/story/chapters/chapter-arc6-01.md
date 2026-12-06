@@ -123,7 +123,7 @@ The king was awake. The war was over. And the work of rebuilding had not yet beg
 The room had settled into a heavy silence after the reports. The generals had spoken. Sylva had spoken. Cefiro had spoken. Kira had spoken. No one else seemed willing to break the quiet.
 
 
-Then Lira stepped forward. Her lacquered claws were half-extended, her dark eyes blazing, her body rigid with a fury that had been building since the moment she woke up on the floor of the royal chamber with Vex beside her and a stranger standing over the king. She pointed one claw directly at Cefiro.
+Then Lira stepped forward. Her lacquered claws were half-extended, her dark eyes blazing, her body rigid with a fury that had been building since the moment she woke up on the floor of the imperial chamber with Vex beside her and a stranger standing over the king. She pointed one claw directly at Cefiro.
 
 
 <div class="dialogue-block">
@@ -131,7 +131,7 @@ Then Lira stepped forward. Her lacquered claws were half-extended, her dark eyes
 </div>
 
 
-The room turned. Every Wengari in the chamber—M'rak, Reva, Zephyr, Yvaria, Sera, Sylva—looked at Cefiro as if they had only just noticed he was there. The white Wengari sat cross-legged on the floor, his notebook open in his lap, his pale blue eyes blinking with mild surprise at the sudden attention. Vex, standing against the far wall, shifted his weight. He and Lira had been unconscious when Cefiro entered the royal chamber.
+The room turned. Every Wengari in the chamber—M'rak, Reva, Zephyr, Yvaria, Sera, Sylva—looked at Cefiro as if they had only just noticed he was there. The white Wengari sat cross-legged on the floor, his notebook open in his lap, his pale blue eyes blinking with mild surprise at the sudden attention. Vex, standing against the far wall, shifted his weight. He and Lira had been unconscious when Cefiro entered the imperial chamber.
 
 They had woken to find him already inside, already placing the medallion on Ajani's chest. They still did not know how he had done it.
 
@@ -167,7 +167,7 @@ The room went very still. Cefiro's pale blue eyes widened, and for the first tim
 </div>
 
 
-Sera said nothing. She simply looked at Vex, who had been unconscious when Cefiro entered the royal chamber. Vex met her gaze and shook his head once. He still did not know how the Snow Paw had gotten past them.
+Sera said nothing. She simply looked at Vex, who had been unconscious when Cefiro entered the imperial chamber. Vex met her gaze and shook his head once. He still did not know how the Snow Paw had gotten past them.
 
 
 Cefiro rose from the floor. He closed his notebook with a soft snap and inclined his head toward Ajani—not a bow, but a gesture of respect between equals. When he spoke, his Wengari was still careful, still formal, his accent holding the vowels a fraction longer than the desert tongue.
@@ -734,7 +734,7 @@ Seris stood at the entrance to the quarter that had been her people's home for f
 </div>
 
 
-**Kira — The Royal Chambers**
+**Kira — The Imperial Chambers**
 
 
 <div class="dialogue-block">
@@ -831,10 +831,10 @@ Reva had made her camp in the ruins of the western courtyard, where her survivin
 The officer withdrew. Reva sat alone in the darkness, the great Wohs breathing softly around her, and she did not weep. She had seen war before. She had lost soldiers before. But she had never watched half her command die in three seconds, and the memory of the purple orb's silent, terrible blossoming would not leave her. In the moonlight, her golden eyes glistened, and she did not blink.
 
 
-**Lira — The Royal Corridor**
+**Lira — The Imperial Corridor**
 
 
-Lira stood outside the door to Kira's chambers, her lacquered claws gleaming, her dark eyes fixed on the shadows. Vex stood across from her, as silent as he had always been. They had been unconscious when Cefiro entered the royal chamber. They had failed in their duty, and the king had nearly died. No one had blamed them—the Dragari's presence was beyond any guard's ability to resist—but they blamed themselves.
+Lira stood outside the door to Kira's chambers, her lacquered claws gleaming, her dark eyes fixed on the shadows. Vex stood across from her, as silent as he had always been. They had been unconscious when Cefiro entered the imperial chamber. They had failed in their duty, and the king had nearly died. No one had blamed them—the Dragari's presence was beyond any guard's ability to resist—but they blamed themselves.
 
 
 <div class="dialogue-block">

@@ -58,7 +58,7 @@ The Sunraptor descended through the freezing air, and Kira clutched Pearl agains
 The landing platform was a wide circle of polished ice at the base of the palace. The Sunraptor touched down with a weary screech, its great wings folding, its head drooping with exhaustion. Cefiro dismounted first, his white fur blending with the snow, and extended a paw to help Kira down. Pearl skittered onto her shoulder, her pale carapace shivering slightly in the cold.
 
 
-A delegation was already waiting. At its head stood a Wengari of absolutely massive proportions—Nikolai, Tsar of the Snow Paws, standing nearly two point eight meters from his paws to the tips of his ears. His white fur was thick and heavy, his black motes forming patterns like storm clouds across his shoulders. His pale blue eyes—the same eyes Cefiro had—fixed on his son with an expression of profound relief barely concealed behind a mask of royal formality.
+A delegation was already waiting. At its head stood a Wengari of absolutely massive proportions—Nikolai, Tsar of the Snow Paws, standing nearly two point eight meters from his paws to the tips of his ears. His white fur was thick and heavy, his black motes forming patterns like storm clouds across his shoulders. His pale blue eyes—the same eyes Cefiro had—fixed on his son with an expression of profound relief barely concealed behind a mask of imperial formality.
 
 
 Beside him stood Anastasia, the Tsarina, two and a half meters of lithe, beautiful white fur and a quiet, frightening demeanor. She did not speak. She did not need to. Her presence was a statement in itself—a blade hidden in silk, a winter storm waiting to break. She looked at her son, and the faintest softening at the corners of her mouth was the only sign that she had been worried.
@@ -86,7 +86,7 @@ The silence that followed was absolute. Even the wind seemed to pause. Vanya's s
 
 
 <div class="dialogue-block">
-<span class="speech">"He is king,"</span> Nikolai said. It was not a question. <span class="speech">"The starving boy who wandered into our city three years ago is now a king."</span> Cefiro nodded. <span class="speech">"He is not merely a king. He is a White Dawn. Convergence-born. Touched by both suns. He renewed the pact with the lord of the desert. He trained under the lord of the marsh. He freed the Pyrinae from three thousand years of vassalage. He held a tournament and put his crown on the line. He survived an assassination attempt, a coup, a coma, and a war. He summoned six elemental spirits and destroyed a Plague creature with a thunderstorm. He has united the four families under a new government. He has built offices and councils and trade routes. The Shadow Paws fight for him. The Motted Paws serve as his regent. The Stripe Paws carry his coin. The Bright Paws are learning to be strong again. And he sent me here with the royal seal and an invitation from one king to another."</span> He produced the seal from his cloak. <span class="speech">"Ajani Brightmane requests formal diplomatic relations with the Snow Paws. He wishes for the fifth family to come home."</span>
+<span class="speech">"He is king,"</span> Nikolai said. It was not a question. <span class="speech">"The starving boy who wandered into our city three years ago is now a king."</span> Cefiro nodded. <span class="speech">"He is not merely a king. He is a White Dawn. Convergence-born. Touched by both suns. He renewed the pact with the lord of the desert. He trained under the lord of the marsh. He freed the Pyrinae from three thousand years of vassalage. He held a tournament and put his crown on the line. He survived an assassination attempt, a coup, a coma, and a war. He summoned six elemental spirits and destroyed a Plague creature with a thunderstorm. He has united the four families under a new government. He has built offices and councils and trade routes. The Shadow Paws fight for him. The Motted Paws serve as his regent. The Stripe Paws carry his coin. The Bright Paws are learning to be strong again. And he sent me here with the imperial seal and an invitation from one king to another."</span> He produced the seal from his cloak. <span class="speech">"Ajani Brightmane requests formal diplomatic relations with the Snow Paws. He wishes for the fifth family to come home."</span>
 </div>
 
 
@@ -286,7 +286,7 @@ The dining hall was silent. Even the Frostfire seemed to have stopped burning. N
 
 
 <div class="dialogue-block">
-<p class="speech-line">"You will. The royal seal he gave me includes an invitation. He wants the Snow Paws to come south. He wants the fifth family to return. There will be a memorial celebration for the fallen. He wants us there."</p>
+<p class="speech-line">"You will. The imperial seal he gave me includes an invitation. He wants the Snow Paws to come south. He wants the fifth family to return. There will be a memorial celebration for the fallen. He wants us there."</p>
 </div>
 
 
@@ -765,7 +765,7 @@ Cefiro was silent for a long moment. The northern lights flickered overhead, and
 
 
 <div class="dialogue-block">
-<span class="speech">"He wants us to come home. He sent the royal seal and an invitation. He wants formal diplomatic relations. He wants trade. He wants the fifth family to return. But more than that—"</span> Cefiro paused. <span class="speech">"He wants us to fight. When the darkness comes, he will need every Wengari who can hold a blade. He does not know he is asking this. He has not asked it yet. But he will. And we must decide whether we will answer."</span>
+<span class="speech">"He wants us to come home. He sent the imperial seal and an invitation. He wants formal diplomatic relations. He wants trade. He wants the fifth family to return. But more than that—"</span> Cefiro paused. <span class="speech">"He wants us to fight. When the darkness comes, he will need every Wengari who can hold a blade. He does not know he is asking this. He has not asked it yet. But he will. And we must decide whether we will answer."</span>
 </div>
 
 
@@ -1058,11 +1058,11 @@ Vanya blinked. <span class="speech">"That's not a rejection. That's a promise."<
 </div>
 
 
-The royal snow wurm was a creature of breathtaking beauty. Its chitin gleamed with a faint golden hue, the result of generations of careful breeding by Nikolai himself. It was larger than the other wurms, its hundreds of legs moving in rippling, synchronized waves, and as it glided over the ice path it created, the ride was so smooth that Kira felt as if she were flying.
+The imperial snow wurm was a creature of breathtaking beauty. Its chitin gleamed with a faint golden hue, the result of generations of careful breeding by Nikolai himself. It was larger than the other wurms, its hundreds of legs moving in rippling, synchronized waves, and as it glided over the ice path it created, the ride was so smooth that Kira felt as if she were flying.
 
 
 <div class="dialogue-block">
-Nikolai stood at the helm, his massive paws resting on the wurm's forward segment. <span class="speech">"I bred this line myself,"</span> he said, and his deep voice carried a warmth that Kira had not heard before—the warmth of a father talking about his children, or a craftsman talking about his craft. <span class="speech">"The royal wurms. They live ten years instead of five or six. They are faster than the common stock, and their ice path is smoother. It has taken me twenty years to perfect the line."</span> He paused. <span class="speech">"I am very proud of them."</span>
+Nikolai stood at the helm, his massive paws resting on the wurm's forward segment. <span class="speech">"I bred this line myself,"</span> he said, and his deep voice carried a warmth that Kira had not heard before—the warmth of a father talking about his children, or a craftsman talking about his craft. <span class="speech">"The imperial wurms. They live ten years instead of five or six. They are faster than the common stock, and their ice path is smoother. It has taken me twenty years to perfect the line."</span> He paused. <span class="speech">"I am very proud of them."</span>
 </div>
 
 

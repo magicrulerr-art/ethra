@@ -266,13 +266,13 @@ A long pause, patient as bedrock.
 <p class="speech-line">"The Deep understands," L'vat said at last. "The Deep will wait." A beat, thoughtful as falling leaves. "But the pit will not go away, little king. It will be there when the festival ends."</p>
 </div>
 
-Ajani, who had just purchased peace with someone else's coin and called it glory — and a season's escape from the pit with the same stroke — chose, with great royal dignity, not to answer that.
+Ajani, who had just purchased peace with someone else's coin and called it glory — and a season's escape from the pit with the same stroke — chose, with great imperial dignity, not to answer that.
 
-**The Royal Library**
+**The Imperial Library**
 
 At the same hour, in another wing of the palace, the war was not being settled. It was being shelved.
 
-Cefiro of the Ice City, white-furred and pelted with black motes, moved alone between the tall shelves of the royal library, where the histories of the five families stood in ordered rows and the light of the twin suns fell through the high windows in two colors, gold and red.
+Cefiro of the Ice City, white-furred and pelted with black motes, moved alone between the tall shelves of the imperial library, where the histories of the five families stood in ordered rows and the light of the twin suns fell through the high windows in two colors, gold and red.
 
 He took down a volume. Stood reading with his head tilted, one great paw cradling the spine. Set it back. Took down another.
 
@@ -610,7 +610,7 @@ Anastasia, meanwhile, had drawn Kira into conversation. The two of them walked t
 
 The sentence had started about Ivan, the way a river starts in the hills, and ended, the way all of Anastasia's rivers ended, at Cefiro.
 
-The groan went through the royal family like a cold wind. It was not a surprised groan. It was the groan of a family that had been here before — many, many times — and knew every step of the dance.
+The groan went through the imperial family like a cold wind. It was not a surprised groan. It was the groan of a family that had been here before — many, many times — and knew every step of the dance.
 
 <div class="dialogue-block">
 <p class="speech-line">"Yes, we know, Mother," Vanya said, her eyes closed. "No one beats your precious little cub. You've been training him since he was two."</p>

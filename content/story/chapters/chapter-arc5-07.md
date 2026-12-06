@@ -52,7 +52,7 @@ The Tree had felt the First Tyrant's fire five thousand years ago. It had felt t
 
 The roots thrashed against the stone walls of the chamber, their pale green light flickering erratically, their slow, patient hunger replaced by something that looked almost like agony. The blossom at the center of the chamber, the great flower that had opened to speak with Ajani when he first renewed the pact, was trembling. The amber pool beneath it was boiling. And the Tree, which had never screamed, which had never made a sound in all the millions of years it had endured beneath the desert, was screaming now—a silent, psychic shriek that reverberated through the stone, through the palace, through the bodies of every Wengari who carried its mark.
 
-In the war room, Sylva felt it and doubled over. In the temple, Solen felt it and clutched his chest. In the royal chamber, Black Fire and Red Fire felt it and pressed themselves closer to Ajani's unconscious form, their small bodies vibrating with a distress they could not name.
+In the war room, Sylva felt it and doubled over. In the temple, Solen felt it and clutched his chest. In the imperial chamber, Black Fire and Red Fire felt it and pressed themselves closer to Ajani's unconscious form, their small bodies vibrating with a distress they could not name.
 
 The lord of the desert was screaming. And the great war was not yet over.
 

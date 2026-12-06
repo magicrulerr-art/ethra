@@ -200,7 +200,7 @@ One by one, the other chiefs and heirs rose. The Shadow Paws, wary but unwilling
 *I hope the tree doesn't kill anyone. Careful, elders — the steps are steep, the air gets thin. If anyone doesn't feel strong to go on, grab my hand. Just a bit of aura should do. Once we are in the innermost chamber, please do not touch anything, no matter what you see or hear.*
 
 
-The descent was slow. The spiral stair had been carved by the Lightbringer's own sorcery three thousand years ago, and the steps were worn smooth by centuries of royal footfalls—but only ever one set at a time. No king had brought an entourage into the inner chamber. No king had dared.
+The descent was slow. The spiral stair had been carved by the Lightbringer's own sorcery three thousand years ago, and the steps were worn smooth by centuries of imperial footfalls—but only ever one set at a time. No king had brought an entourage into the inner chamber. No king had dared.
 
 
 Ajani's fire flickered along the walls — cold, green, marsh-born — casting dancing shadows that made the ancient runes seem to writhe. Behind him, the elders of the five families followed in single file. Kareth, his obsidian staff tapping against the stone with each labored step, his breath coming in harsh rasps. Zara, the Stripe Paw chief, her massive frame barely fitting through the narrowest portions of the passage, her claws scraping against the walls for balance.

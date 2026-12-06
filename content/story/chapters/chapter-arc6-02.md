@@ -168,7 +168,7 @@ Ajani's words settled over the throne room, and for a moment, no one spoke. The 
 
 
 
-The descent into the inner chamber was quiet. No guards accompanied him. No advisors walked at his side. The spiral stair was worn smooth by centuries of royal footfalls, and Ajani walked it alone, the diadem's gem casting long, dancing shadows across the ancient stone. Black Fire and Red Fire had been left above—they would not enter this place, and he did not ask them to.
+The descent into the inner chamber was quiet. No guards accompanied him. No advisors walked at his side. The spiral stair was worn smooth by centuries of imperial footfalls, and Ajani walked it alone, the diadem's gem casting long, dancing shadows across the ancient stone. Black Fire and Red Fire had been left above—they would not enter this place, and he did not ask them to.
 
 
 The chamber opened before him. The roots of the Kyre Tree pulsed with pale green light, twisting through the stone like veins. The great blossom hung suspended in its web of roots, its petals closed tightly around the amber pool at its heart. The lord of the desert was waiting. The Golden Sun was listening.
@@ -511,7 +511,7 @@ Kira's face split into a grin. <span class="speech">"I'll be the co-pilot. I'll 
 
 
 <div class="dialogue-block">
-Ajani looked at his sister for a long moment. Then he reached up and unclasped the royal seal from around his neck—a small, golden disk etched with the four pillars. He pressed it into Cefiro's paw. <span class="speech">"Take this. It's the royal seal. It will get you past any Wengari patrol between here and the Ice City. And take this too."</span> He produced a scroll from his robes, already sealed with the Brightmane sigil. <span class="speech">"An official invitation. From one king to another. Your father will want something formal."</span>
+Ajani looked at his sister for a long moment. Then he reached up and unclasped the imperial seal from around his neck—a small, golden disk etched with the four pillars. He pressed it into Cefiro's paw. <span class="speech">"Take this. It's the imperial seal. It will get you past any Wengari patrol between here and the Ice City. And take this too."</span> He produced a scroll from his robes, already sealed with the Brightmane sigil. <span class="speech">"An official invitation. From one king to another. Your father will want something formal."</span>
 </div>
 
 
@@ -974,7 +974,7 @@ Ajani looked at the assembled court—the generals, the elders, the advisors, th
 
 
 <div class="dialogue-block">
-<p class="speech-line">"Shadow paws, you were in charge of intelligence, while the council is the fallback, I am instituting a royal mandate to fund a special branch, I want an official intelligence office, Vasha recommendations?"</p>
+<p class="speech-line">"Shadow paws, you were in charge of intelligence, while the council is the fallback, I am instituting a imperial mandate to fund a special branch, I want an official intelligence office, Vasha recommendations?"</p>
 </div>
 
 
