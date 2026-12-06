@@ -2460,3 +2460,38 @@ the pillars are in place"* is law or custom.
 **Mend state:** part 2 is **sealed and measured, not yet folded** into the ch7 mend — the chapter is
 presumably still arriving, and the ch6 precedent is that a mend waits for the complete dictation.
 `chapters/` untouched.
+## PART 34 — B ruled: the Light ending, and eight deltas, not one (2026-12-05)
+
+**B — adopted.** Ainz-sama chose **(B)**: the Light-motif ending, superseding R4 ("His Royal Highness
+Ajani") and establishing **"Light of Dawn"** as canon. Applying it forced a full re-diff of the re-send
+against the live chapter, and PART 33 had been incomplete — it flagged only the ending. The re-send
+carried **eight** deltas, all now applied to the served `chapter-arc1-05.md`:
+
+| # | Delta | Before → after |
+|---|---|---|
+| 1 | Kareth's verdict | "variations of my training. If he is **a fake**, he's the best **fake**…" → "…my training, **albeit lacking in dignity**. If he is **an imposter**, he's the best **imposter**…" |
+| 2 | Kareth's exit | "Then he bows…" → "**Delivering that last part under his breath,** he bows…" |
+| 3 | Nefere's speech | one block → **split**: "…beyond what anyone in my clan can do." / *Pointing at the serpent, she breathes, and speaks again,* / "The cub I trained…" |
+| 4 | The disclosure | "never discloses this **mark**" → "never discloses this **sigil**" |
+| 5 | The failsafe | "couldn't hide or **fake**" → "couldn't hide or **mimic**" |
+| 6 | The climax | "There can be no possible doubt. This is Wengari. It's the prince — **His Royal Highness Ajani**!" → "There can be no other explanation. This Wengari is the prince — **the rightful heir of the Empire, the Light of Dawn, Ajani**!" |
+| 7 | Nefere's knee | "this tutor **welcomes you back**" → "this tutor **is glad to be under your light again**" |
+| 8 | Kareth's blessing | "My prince. **It's been a long time.**" → "My prince, **may the might of your light shine upon us all**" |
+
+**Canon established:** `Light of Dawn` and `rightful heir` were **0 hits** before; both are now canon
+by this chapter. **R4 is superseded** — "His Royal Highness Ajani" no longer appears in ch5.
+
+**The master had drifted.** `rewrite/chapter-arc1-05-my-son-youre-back.md` still carried the
+**pre-revision (sealed 12-04) wording** — "beyond what I can do", "sorcery lessons", "Every royal has
+their own sigil", "only discloses this mark to the parents of the heir", "this is our failsafe… this is
+our cub" — while the published ch5 had already received the R1/R2/chamber revision. The master was
+resynced byte-for-byte to the published chapter.
+
+**Verification:** published and master now identical — **10,361 B, sha `9c3c51683be1`, 41/41 divs** (the
+speech split adds one dialogue-block). Applied via script with per-edit match counts: **8/8 matched
+exactly once**. Post-check: **9/9 new phrases present, 0/6 old phrases residual**; HTTP-proved on
+`/api/chapter/arc1-ch05` ("albeit lacking in dignity", "best imposter", "hide or mimic", "the Light of
+Dawn, Ajani"). Scratch `_apply_b.py` removed.
+
+**Still open:** the fruiting unit (year vs season — kept "just twenty" as year-equivalent); R3 (the
+unfinished sentence); the scratch sweep; GitHub credentials.

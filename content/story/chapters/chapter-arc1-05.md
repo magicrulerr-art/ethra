@@ -153,10 +153,10 @@ showing no visible sign of discomfort.
 Kareth notices him getting slower, then he notices his breathing getting harder. It clicks for him, and he stops. He looks at Uthgard and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"He's sloppy, dull and utterly un-Wengari, but I couldn't land a single clean blow on him. His forms are nothing I've ever seen, but I can recognize they are all variations of my training. If he is a fake, he's the best fake I've ever seen. And also… he is as soft as the prince — always getting hurt trying to protect others."</p>
+<p class="speech-line">"He's sloppy, dull and utterly un-Wengari, but I couldn't land a single clean blow on him. His forms are nothing I've ever seen, but I can recognize they are all variations of my training, albeit lacking in dignity. If he is an imposter, he's the best imposter I've ever seen. And also… he is as soft as the prince — always getting hurt trying to protect others."</p>
 </div>
 
-Then he bows and goes to stand next to Uthgard on the throne, while Ajani drops to the floor, visibly exhausted.
+Delivering that last part under his breath, he bows and goes to stand next to Uthgard on the throne, while Ajani drops to the floor, visibly exhausted.
 
 Nefere looks to the window and says,
 
@@ -213,18 +213,20 @@ Huffing more with each passing second, and feeling a buzz in his head.
 Nefere then speaks,
 
 <div class="dialogue-block">
-<p class="speech-line">"This goes beyond my art — beyond what anyone in my clan can do. The cub I
-trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons.
-Every royal cub we have trained since the beginning of the Empire has its own sigil. We teach it from
-birth as a training aid. Every light he shows will forever be etched with it. Look at the head of
-the serpent."</p>
+<p class="speech-line">"This goes beyond my art — beyond what anyone in my clan can do."</p>
+</div>
+
+Pointing at the serpent, she breathes, and speaks again,
+
+<div class="dialogue-block">
+<p class="speech-line">"The cub I trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons. Every royal cub we have trained since the beginning of the Empire has its own sigil. We teach it from birth as a training aid. Every light he shows will forever be etched with it. Look at the head of the serpent."</p>
 </div>
 
 Everyone, including Ajani, looks — and barely visible, there is a royal crest with an "A" on it.
 Nefere continues,
 
 <div class="dialogue-block">
-<p class="speech-line">"My clan never discloses this mark — not even to the parents of the royal
+<p class="speech-line">"My clan never discloses this sigil — not even to the parents of the royal
 heirs."</p>
 </div>
 
@@ -244,22 +246,21 @@ The ring glows, and the same symbol is projected on the ground. She continues,
 
 <div class="dialogue-block">
 <p class="speech-line">"This is how our clan protects the crown. If a cub were ever to be stolen, or
-someone tried to pass as one, this is something they couldn't hide or fake. In three thousand years
+someone tried to pass as one, this is something they couldn't hide or mimic. In three thousand years
 of the Empire, this is the first time my clan has had to disclose it — and it must never leave this
-chamber. There can be no possible doubt. This is Wengari. It's the prince — His Royal Highness
-Ajani!"</p>
+chamber. There can be no other explanation. This Wengari is the prince — the rightful heir of the Empire, the Light of Dawn, Ajani!"</p>
 </div>
 
 She then kneels in front of Ajani and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"My prince, this tutor welcomes you back."</p>
+<p class="speech-line">"My prince, this tutor is glad to be under your light again."</p>
 </div>
 
 Kareth mimics her and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"My prince. It's been a long time."</p>
+<p class="speech-line">"My prince, may the might of your light shine upon us all."</p>
 </div>
 
 Uthgard then looks at Sylva, who begrudgingly kneels and says,
