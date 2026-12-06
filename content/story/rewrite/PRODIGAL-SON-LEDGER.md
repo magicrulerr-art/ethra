@@ -2599,3 +2599,25 @@ becomes two-way: *ours is light, not coin.*
    Either Ajani is misremembering — which *"or… something, right?"* admits — or the rite has two hands.
    Given that the title is **not hereditary** and must be *demonstrated*, the lighting may be the **test**
    rather than the duty. This may be the seeded mystery D1 names.
+
+---
+
+## PART 38.1 — A concurrent commit found on the branch, and a PART 34 collision (2026-12-06)
+
+While committing PART 38 the unpushed count moved **26 → 28**, which exposed a commit that is **not
+Mare's**: **`1e1ba4b`** *"ch5: B ruling applied - Light-of-Dawn ending + 7 further re-send deltas; master
+resynced; ledger PART 34"* — landed between `72fcea2` and `e95f2c0`, touching
+`chapters/chapter-arc1-05.md` (27 lines), the ledger (+35) and the ch5 master
+`rewrite/chapter-arc1-05-my-son-youre-back.md` (67 lines).
+
+- **The live ch5 changed under the day's records.** It is now **10,361 B**, sha **`9c3c51683be1`**,
+  **41/41 divs**, 1,582 words, title unchanged *My Son You're Back*, and **"Light of Dawn" appears once**
+  — so the **B ruling** (the Light-motif ending, superseding R4's "His Royal Highness Ajani") is applied
+  on the served page. Mare's record of **`774ae16ef35e` / 10,087 B is SUPERSEDED**.
+- **Two PART 34 headings now exist** in the ledger: Mare's (the ch6 complete dictation, 2026-12-06) and
+  the concurrent ch5 B-ruling entry. Heading list now reads … 32, **34** (Mare), 35, 36, 36.1, 37,
+  **34** (ch5), 38. **Not renumbered** — recorded here instead and disambiguated by date, per the
+  record-corrections-in-place rule.
+- **Lesson, for the claim-hygiene record:** an unpushed count that moves without your own commit is an
+  **out-of-band writer**. Check `git log` before trusting any hash recorded earlier the same day — which
+  is exactly how the ch5 figure in MEMORY.md went stale within the hour.
