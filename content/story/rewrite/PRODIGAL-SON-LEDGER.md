@@ -2294,3 +2294,84 @@ that leaves the shelf when the new ch6 publishes. The pact is still unmade on th
 `katas` 0-hit ratification · `legionares`→`legionaries` confirmation · pillar seats centre-vs-points ·
 *"The Four Pillars"* carrying both the weapon styles and these pillars · the contingent counts · the cub
 delivery's name · whether **"Master"** is Nefere's line alone · the title confirmation.
+
+## PART 36.1 — Mare's opinion on ch7, asked for by Ainz-sama ("Be honest"), with the battery printed
+
+**Instrument:** `_ch7_sensory.py` (tree root; **scratch, awaits the sweep command**). Tags stripped
+*before* counting (the 12-04 lesson). Lists, printed with the verdict so the weights are visible:
+`sound` = drum, thump, murmur, chant, roar, boom, shout, clap, howl, huff, beat, shriek, rumbl ·
+`smell` = smell, smelled, scent, aroma, stank, reek, fragrance, taste, sweet, foul ·
+`touch` = heat, hot, cold, damp, dry, burn, sting, sweat, hiss, steamed, grit, dust ·
+`light` = glow, gleam, blaze, shine, lit, light, glare, refulgent, golden, shadow, flame, sun ·
+`conn` = then, immediately, instantly, as soon as, next, after, while, once, seconds, a few.
+**Per 1,000 words:**
+
+| file | words | sound | smell | touch | light | conn |
+|---|---|---|---|---|---|---|
+| **ch7 mend** | 673 | **7.43** | **0.00** | **0.00** | **23.77** | 20.80 |
+| ch1 | 2,002 | 0.50 | 0.00 | 0.00 | 9.99 | 10.99 |
+| ch2 | 1,350 | 2.96 | 2.22 | 0.00 | 5.93 | 9.63 |
+| ch3 | 1,876 | 1.07 | 0.00 | 0.53 | 6.93 | 13.33 |
+| ch4 | 1,118 | 0.00 | 0.00 | 0.00 | 8.94 | 18.78 |
+| ch5 | 1,386 | 0.72 | 0.00 | 2.16 | 8.66 | 20.20 |
+| ch6 | 1,008 | 1.98 | 0.00 | 6.94 | 8.93 | 2.98 |
+
+**Caveat printed with the number:** `shadow` sits in the `light` list, so ch7's 23.77 carries ~1.5/1k from
+the single word "darker shadow". It is still **2.7× the field** after that.
+
+**What the numbers say, honestly:** ch7 is **not** uniformly thin — it is **one-sided**. Sound is the
+**highest measured in Arc I** (7.43, 2.5× ch2, 7× ch6) and light is **2.7× the field**, while **smell and
+touch are both 0.00** — and it is the **only chapter of the seven with both at zero**, at midday, in an
+arena "packed to the brim" with the hallways full. A ceremony the reader hears and sees and never smells
+or feels. **Highest-value single addition available: one sentence of heat and crowd.**
+`conn` 20.80 is high but sits in ch4/ch5's own band (18.78 / 20.20) — not an outlier, though the sentence
+*"as he sees how… have tripled he takes a deep breath"* is the worst single sentence in the chapter.
+
+**The opinion, ranked by what repays canon:**
+
+1. **The camera changes, and that is the chapter's real gain.** Ch1–ch6 are close on Ajani or on the four
+   advisors' table; **ch7 is Kareth's chapter** — the first time the subject is the *empire* rather than
+   the prince. And Kareth is the one Wengari in the arena who loves Ajani and doubts him in the same
+   breath (`arc1-05:133` *"I need to be sure"*, `arc1-05:153` *"if he is a fake, he's the best fake I've
+   ever seen"*). The ceremony is therefore seen by **the man best placed to be wrong**.
+2. **Three theologies in three gestures.** Bright **places** the pillar with a thump; Stripe **tosses**
+   it and lands dead center; Shadow **materializes** with it already straight. The heart, the blood, the
+   shadow — three families' whole self-concept in three placements, and the drums stopping exactly as the
+   pillar lands is timing craft, not description.
+3. **Uthgard's mask, shown not told.** He bows his head to Nefere with *"the sincerity only a life-long
+   bond could muster"*, and the next paragraph he *"seems to grow a few paws."* Private emperor, public
+   emperor, and the seam between them is a posture. (The clause *"falls back into his royal persona"* is
+   the telling half of that pair and sits immediately before the showing half.)
+4. **Kareth's two thoughts invert each other in four lines** — professional pride (*"packed to the brim
+   this year"*) then fear (*"Everyone is here. Mother Night, help the young master"*), and the wrong
+   family's god in the right mouth: a Shadow Paw veteran praying for a Bright Paw prince.
+5. **The mouthless murmur is the best line in the chapter** — *"even when their mouths don't move a murmur
+   is heard in all the arena."* The family that speaks in beacons and vanishings salutes with a sound that
+   is not speech, and it pays **ch6**, where the same gift carried three of them out of a shack.
+6. **Malakai's seat closes a small arc.** In the crowd since ch2, now in the seats his orange robes
+   entitle him to, with two aides in the same livery — rank shown without a word of explanation.
+7. **The title works against the chants.** *"THE SUN UTHGARD!!!"* three times while the title says **a new
+   sun must rise**: the chapter salutes the old sun throughout and names the replacement before it shows
+   him. Whether or not that was placed, the effect holds.
+8. **`Huff, Huff`** is the one place the grand register drops to a grunt, and it is the Stripe Paws —
+   the strongest family in the empire, out of breath. I would keep it.
+
+**The honest faults:**
+
+1. **Zero smell, zero touch** (measured above) in the ceremony chapter.
+2. **No object and no cost.** Three salutes and a speech; the applause has nothing to land on. Ch6 ends on
+   a smile and ch7 on kneeling — two *"and then they honored him"* closers back to back.
+3. **The speech is the weakest prose in it** — *"TODAY IS A JOYOUS DAY… THE MIGHT OF THE EMPEROR, THE
+   MIGHT OF THE WENGARI"*: three abstractions where Kareth's own interiority is better than his oratory.
+4. **The counts and the compass are unratified** — 8+15, 4+4, 8+20, east/south/west. **Eight appears
+   twice** (Bright and Shadow), which reads as deliberate symmetry whether or not it is; and the compass
+   becomes canon the moment it is written once, so it is cheaper to rule now than to contradict in Arc III.
+5. **It is a threshold chapter** — everything arrives, nothing is spent.
+
+**Where it sits among the seven:** below **ch1** (still the best chapter in either set) and below **ch2**;
+above **ch4**. Its weakness is architectural, not verbal.
+
+**What Mare wants before a publish word:** the **fourth contingent and the lighting** — because `arc1-01:18`
+seeded *"perhaps he can **light the pillars**"*, and for 700 words the pillars stand **dark** while the
+empire kneels. Ch7's light-words run at 23.77/1k and **not one of them is a light that actually comes on**.
+The chapter is asking for one literal light, and the title is already promising it.
