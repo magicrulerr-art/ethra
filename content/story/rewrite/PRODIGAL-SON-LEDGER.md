@@ -2080,4 +2080,17 @@ once the published file had been edited; it is now aligned to `Every royal cub�
 and the served text agree and a future re-mend cannot resurrect the old scope. (2) The
 delivery-surface question is settled: `server.py` exposes **no** `/chapter/<id>` HTML route — the
 reader is the SPA served at `/`, fed by `/api/chapter/<chapter_id>`, so the API probe *is* the
-served surface (`/` returns 200).
+served surface (`/` returns 200).**Correction to PART 32 (same session, later).** PART 32's claim that the L'vat line "does not
+exist" is **superseded — the instrument was at fault, not the corpus.** I had searched
+`twenty more years`; Ainz-sama's excerpt reads *"a few more years — just twenty"*, and the line is
+in **Arc I ch1**, not ch6, and not in L'vat's mouth: `chapter-arc1-01.md:200` (published),
+`rewrite/chapter-arc1-01-the-prodigal-son.md:202` (master), sealed verbatim at
+`rewrite/source/prodigal-son-ainz-draft-2026-12-03.md:52`. The speaker is the **marsh watcher** —
+a female Threx standing at the marsh/desert edge, mushroom head and tendrils drying for want of
+water — answering her **Father's** voice in the yellow mist (*"Daughter, return home… He will be
+fine"*). *"A true son of the Deep"* is hers. So the zero-hit was a false verdict; `floral season`
+does remain **0 hits** corpus-wide and is genuinely a new coinage. Context measured: ` seasons`
+appears once in 54 chapters (`arc4-04:353`, narration only — *"even in the driest seasons"*), so no
+character has ever counted time in seasons; and the guide's **Threx section is an empty skeleton**
+(rev 6 §#5, "heading and empty section skeleton only"), so no guide rule governs Threx time-reckoning
+either way.
