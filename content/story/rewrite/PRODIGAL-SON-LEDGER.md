@@ -2243,3 +2243,54 @@ either way.
 **Still open after this turn:** **D1** (provenance answered, ruling owed) · **E1** (ch4 title) · the
 publish word for ch6 · and the push credential (`8c39e80` and counting, `origin/main` frozen at
 `d2ad91c`).
+
+---
+
+# PART 36 — Chapter 7 "A New Sun Must Rise" intaked, mended, HELD; D1 ruled a seeded mystery (2026-12-06)
+
+**D1 closed first.** Ainz-sama: *"Ah I get D1 now, seeded mystery will be answered in the next chapter."*
+The proof Raja demands is a **planted question**, not a gap and not a second rite. Written into the foot
+of `chapter-arc1-06-the-families-move-mended-2026-12-06.md` as well as here. No prose changes.
+
+**Intake.** *"I have a draft of it title: a new sun must rise"* + the text. Sealed verbatim to
+`rewrite/source/chapter-arc1-07-ainz-dictation-2026-12-06.md` — **3,689 B**, sha
+**`71fd1b729d47248e985d1824b7b2cf406cd31649ceb5a7f438703f81278f0a1e`**; body (below his title line)
+3,661 B, sha **`bd424f9b2bc2`**, **669 words**, 23 lines.
+
+**Mend.** `rewrite/chapter-arc1-07-a-new-sun-must-rise-mended-2026-12-06.md` — **15,259 B**, sha
+**`6bef6d35892e`**. Gates: **14/14 divs** (12 dialogue + 2 thought, 12 speech-line), **0 residuals**, and
+a verbatim diff of **12 deltas on 669 words**, every one itemised F1–F28 (the 12: title heading, `mid day`
+×2, `loose`→`lose`, `legionares`→`legionaries` ×2, inserted `with`, `it's`→`its`, stray `with` removed,
+`hairs`→`hair's`, `Malaki`→`Malakai`, `ushes`→`urges`, `refulging`→`refulgent`).
+
+**Incomplete by its own arithmetic.** *"four contingents step through the gate, one per each family"* —
+**three enter** (Bright east, Stripe south, Shadow west) and **the fourth has not**. No Motted Paw pillar,
+no lighting, no prince on the sand. Held, not published; `chapters/` untouched.
+
+**Canon repaid, all read off disk:**
+- **Ch1 planted these pillars** — `arc1-01:18` *"Perhaps he can **light the pillars**…"*, of *"the
+  ceremony… today"*; and the **arc1-01-v6 plate** already shows *"four unlit rune-glass pillars."*
+- **Ch1 is the same day** — `:4` *"The cubs will be at the arena any minute now"*, `:74`/`:89` Malakai and
+  Vasha at the arena of the Ludus; ch7 opens one incense stick before midday with the cubs trailing.
+- **The orange robes are an office** — `arc1-01:59` Malakai's *"newly bought orange robe with golden
+  accents marking him as a caravan head"*; his aides wear the livery, and he is in his saved seat at last
+  after three chapters in the crowd.
+- **The Ludus is the arena** — `arc1-01:4` (*Ludus Magnus*), `:68`, `:89`, `arc1-02:20` (*sun seat at top
+  of the Ludus*). **Incense sticks are the clock** — `arc1-04:201`, `arc1-05:164`, `arc3-03:364`.
+- **"Mother Night"** canon `arc1-01:136` (Uthgard's oath, now in Kareth's mouth); **"the young master"**
+  canon `arc1-05:14`; **"spear-tall"** canon `arc1-01:89`; **"the perfect legionary"** `arc1-01:110`;
+  `rune-glass` 108:0; **`kata` 0 hits**.
+- **The Shadow Paw entrance answers ch6** — they *materialize as if they have always been there*, the same
+  gift Raja's three used to vanish seconds apart in the slums.
+
+**Structural note, not an edit.** The live `chapters/chapter-arc1-06.md` is Draft One's **"The Passing"**
+(`8da0c33a38a4`) — the pact, the Tide Wolf, the Styx, the Lightbringer's fire passing and Uthgard fading.
+Ch7 does **not** duplicate it: ch7 is the four-family salute, The Passing is the pact. But it places the
+pillars differently — *"where the **Four Pillars** had stood for a thousand years"* **at the arena's
+centre** vs ch7's one-per-family sockets at the four points (**N6**), and Draft One's chapter is the one
+that leaves the shelf when the new ch6 publishes. The pact is still unmade on the page.
+
+**Asks N1–N11:** the fourth contingent · *"pass the gates"* (which gates) · *"a few paws"* (a measure?) ·
+`katas` 0-hit ratification · `legionares`→`legionaries` confirmation · pillar seats centre-vs-points ·
+*"The Four Pillars"* carrying both the weapon styles and these pillars · the contingent counts · the cub
+delivery's name · whether **"Master"** is Nefere's line alone · the title confirmation.

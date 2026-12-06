@@ -489,3 +489,7 @@ a future work item, and per the standing order a ruling is not permission to wri
 chapter carrying Sylva's blow (`chapter-arc1-04.md:103`) is titled **The Missing Heir** on the shelf.
 Is **Meeting at the Gates** a ruling to rename ch4 (one stroke on its `## Chapter` line), or was the
 name given loosely and the chapter keeps its title? No title is invented either way.
+
+- **D1 — RULED 2026-12-06: a seeded mystery.** Ainz-sama: *"Ah I get D1 now, seeded mystery will be
+  answered in the next chapter."* The proof Raja demands is not a gap and not a second rite — it is a
+  **planted question**, to be answered in the chapter that follows. Recorded; no prose changes.
