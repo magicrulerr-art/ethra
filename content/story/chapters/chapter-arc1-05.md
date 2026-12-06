@@ -161,10 +161,11 @@ Then he bows and goes to stand next to Uthgard on the throne, while Ajani drops 
 Nefere looks to the window and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"My Sun, the ceremony is just a couple of incense sticks away. We can't delay this longer."</p>
+<p class="speech-line">"My Sun, the ceremony is just a couple of incense sticks away. We can't delay
+this longer."</p>
 </div>
 
-She looks toward Ajani and asks,
+She looks towards Ajani and asks,
 
 <div class="dialogue-block">
 <p class="speech-line">"How did you make the light move?"</p>
@@ -173,16 +174,26 @@ She looks toward Ajani and asks,
 Ajani, falling out of breath, asks,
 
 <div class="dialogue-block">
-<p class="speech-line">"Move what? Sorry — please speak a bit louder. My ears are ringing."</p>
+<p class="speech-line">"Move what? … Sorry, please speak a bit louder. My ears are ringing."</p>
 </div>
 
-Nefere then speaks, "Woh," and a three-dimensional image of a Woh appears in her hand, static and perfect in every detail. Then she asks,
+Nefere then speaks,
+
+<div class="dialogue-block">
+<p class="speech-line">"Woh."</p>
+</div>
+
+A three-dimensional image of a Woh appears in her hand — golden, static, perfect in every detail. Then
+she asks,
 
 <div class="dialogue-block">
 <p class="speech-line">"Can you do this?"</p>
 </div>
 
-Ajani looks at the Woh, then he opens his hand. But instead of a Woh, a serpent appears. It is not golden-colored like Nefere's; it is green — its scales shine with the light, and it moves as if it was alive. The illusion is so compelling that everyone in the room has to do a double take. Nefere steps closer and moves her hand; it passes cleanly between the serpent, but it doesn't dissolve.
+Ajani looks at the Woh, then opens his hand. Instead of a Woh, a serpent appears. It is not
+golden-colored like Nefere's Woh; it is green, its scales shine with the light, and it moves as if it
+was alive. The illusion is so compelling that everyone in the room has to do a double take. Nefere
+steps closer and moves her hand; it passes cleanly between the snake, but it does not dissolve it.
 
 She asks,
 
@@ -193,27 +204,50 @@ She asks,
 Ajani speaks, his vision already blurring,
 
 <div class="dialogue-block">
-<p class="speech-line">"I just pictured how a real green death looks. I have… intimate experience with them."</p>
+<p class="speech-line">"I just pictured how a real green death looks. I have… intimate experience with
+them."</p>
 </div>
 
-huffing more with each passing second, and feeling a buzz in his head.
+Huffing more with each passing second, and feeling a buzz in his head.
 
 Nefere then speaks,
 
 <div class="dialogue-block">
-<p class="speech-line">"This goes beyond what I can do — what anyone in my clan can do. The cub I trained was a crybaby who always reached for his mother; he always tried to skip the sorcery lessons. Every royal has their own sigil. We teach it from birth; every sorcery he does will always be marked by it. Look at the head of the serpent."</p>
+<p class="speech-line">"This goes beyond my art — beyond what anyone in my clan can do. The cub I
+trained was a crybaby who always reached for his mother; he always tried to skip the royal lessons.
+Every cub we have trained since the beginning of the Empire has its own sigil. We teach it from
+birth as a training aid. Every light he shows will forever be etched with it. Look at the head of
+the serpent."</p>
 </div>
 
-Everyone, including Ajani, looks — and barely visible, there is a royal crest with an "A" on it. Nefere continues,
+Everyone, including Ajani, looks — and barely visible, there is a royal crest with an "A" on it.
+Nefere continues,
 
 <div class="dialogue-block">
-<p class="speech-line">"My clan only discloses this mark to the parents of the heir the moment he is born. My Sun, can you please show us your ring?"</p>
+<p class="speech-line">"My clan never discloses this mark — not even to the parents of the royal
+heirs."</p>
 </div>
 
-Uthgard complies, and Nefere says, "Light." The ring glows, and the same symbol is projected on the ground. She continues,
+She looks at the emperor and says,
 
 <div class="dialogue-block">
-<p class="speech-line">"If an heir's position is ever put into doubt, this is our failsafe. In three thousand years of the Empire, this is the first time my clan has had to use it. There can be no possible doubt. This is our cub!"</p>
+<p class="speech-line">"My Sun, can you please show us your ring?"</p>
+</div>
+
+As she points to the royal signet ring in one of his paws, Uthgard complies, and Nefere says,
+
+<div class="dialogue-block">
+<p class="speech-line">"Light."</p>
+</div>
+
+The ring glows, and the same symbol is projected on the ground. She continues,
+
+<div class="dialogue-block">
+<p class="speech-line">"This is how our clan protects the crown. If a cub were ever to be stolen, or
+someone tried to pass as one, this is something they couldn't hide or fake. In three thousand years
+of the Empire, this is the first time my clan has had to disclose it — and it must never leave this
+chamber. There can be no possible doubt. This is Wengari. It's the prince — His Royal Highness
+Ajani!"</p>
 </div>
 
 She then kneels in front of Ajani and says,

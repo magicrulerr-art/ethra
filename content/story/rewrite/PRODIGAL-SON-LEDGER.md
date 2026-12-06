@@ -1991,3 +1991,39 @@ rest of the scene stands.
 **HELD, not published; the published `chapters/chapter-arc1-05.md` is untouched.** Building the mend
 before the rulings land means the fold, when R1–R6 arrive, is a splice and a verification rather than
 an hour of transcription.
+
+---
+
+# PART 31 — CH5 SCENE PUBLISHED UNDER R1/R4/R5/R6; MECHANICAL ALWAYS-APPROVE SEALED (2026-12-05)
+
+## 31.1 The rulings applied
+
+- **R1 — the revision governs.** The disclosure inversion is canon: *"My clan never discloses this
+  mark — not even to the parents of the royal heirs."* The published birth-disclosure line is
+  gone from the chapter.
+- **R4 confirmed** — *"His Royal Highness Ajani"* is the title form.
+- **R5 confirmed** — *"it must never leave this chamber"* binds the reveal as a one-time event.
+- **R6 confirmed** — the excerpt replaces the published scene wholesale. In practice the published
+  chapter already carried most of the revision's beats (incense clock, ringing ears, shining scales,
+  double take), so the splice was surgical rather than a full-scene replacement.
+- **R2 unanswered** (sigil scope: non-royal cubs?) and **R3's sentence arrived incomplete**
+  (*"beyond the latest chapter I have provided you should treat every chapter as non-canon and only
+  reference"* — no object). Both re-asked in one concise message; nothing was guessed.
+
+## 31.2 The publish
+
+- Displaced bytes backed up to `rewrite/superseded/chapter-arc1-05-drafttwo-2026-12-04-superseded.md`
+  — 9,548 B, sha `3aab1bf477b3`.
+- Published `content/story/chapters/chapter-arc1-05.md` now **10,081 B, sha `8c6d9775deb6`**,
+  40/40 divs, zero-tolerance battery 0/0.
+- **HTTP proof** over `/api/chapter/arc1-ch05`: the served payload carries *"My clan never discloses
+  this mark"*, the *royal signet ring*, *"His Royal Highness Ajani"* and *"never leave this
+  chamber."*
+- `tridimensional` normalized to `three-dimensional` under the mechanical lane.
+
+## 31.3 The mechanical always-approve rule, sealed
+
+Ainz-sama: *"for mechanical passes you have an always approve rule, no need to check those."* From
+now on, mechanical class (spelling, apostrophes, capitalisation, doubled spaces, speech/thought
+markup, div balance) is applied **without asking**, and only authorial class (plot, canon, naming,
+titles, disclosure rules, scope) returns to him as numbered asks.
