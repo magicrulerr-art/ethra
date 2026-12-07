@@ -312,7 +312,7 @@ As they arrive at their place at the north of the arena, Sylva exclaims,
 She watches the crowd, then she adds,
 
 <div class="dialogue-block">
-<p class="speech-line">"And the imperial heir, Ajani Silver Mane, the Light of Dawn — MAY HIS LIGHT NEVER FADE!!!"</p>
+<p class="speech-line">"And the imperial heir, Ajani Silvermane, the Light of Dawn — MAY HIS LIGHT NEVER FADE!!!"</p>
 </div>
 
 The arena erupts in a chorus,
@@ -368,7 +368,7 @@ The arena erupts in a chorus,
 | F66 | `an incencer that fills the arena with mist and the smell of petricor` | `an incenser… the smell of petrichor` | spelling ×2 |
 | F67 | `at the north of the arena sylva exclaims` | `at the north of the arena, Sylva exclaims` | punctuation + capital |
 | F68 | `emperor Uthgard, the sun of the empire !!!!'` | `Emperor Uthgard, the Sun of the Empire!!!!'` | capitalisation + space-before-mark |
-| F69 | `Ajani Silvermane, the light of dawn` | `Ajani Silver Mane, the Light of Dawn` | **name form (ch2/ch5)** + **epithet** |
+| F69 | `Ajani Silvermane, the light of dawn` | `Ajani Silvermane, the Light of Dawn` | **epithet**; name kept one-word per **N29** |
 | F70 | `The arena erupts in a chorus "MAY HIS LIGHT NEVER FADE!"` | `The arena erupts in a chorus," / "MAY HIS LIGHT NEVER FADE!"` | punctuation |
 
 **Kept exactly as dictated:** `heaving` (part 1), `Huff, Huff`, the all-caps chants' internal punctuation, `one per each family`, `beget`, `a new sun will rise`, `Munch. Swallow.` (rendered as a narration beat, **N18**), `water` (the aides' hydrokinesis trigger), `the young master`, `his radiance`, `pulvinar`, `Citlali`, `diaphanous`, `petrichor`, `incenser`, the Latin chant verbatim, `center` (American spelling).
@@ -393,5 +393,5 @@ The arena erupts in a chorus,
 - **N26 — The Latin chant.** *Salve Imperator pontifex Maxime, lux aeterna, Benedictus qui venit, in nomine Solis Invicti* — zero hits. The Motted Paws' liturgical Latin (the standing rule is *no Latin prose in new writing*). Keep as the rite's fixed liturgy, or translate?
 - **N27 — The four family epithets.** *Heart / claws / blood / eyes of the Empire* — the first attestation of all four as a set. Ratify as the canonical family doxologies, or adjust?
 - **N28 — `imperial heir` / `his radiance`.** Both zero hits. *Imperial heir* (vs ch5's *rightful heir of the Empire*) and *his radiance* (a new honorific for the emperor/prince). Ratify, or fold into existing forms?
-- **N29 — `Silvermane` → `Silver Mane`.** Normalized to the ch2/ch5 two-word form. Confirm, or is the one-word *Silvermane* deliberate here?
+- **N29 — `Silvermane`.** **RULED 2026-12-06: "Silvermane"** — the one-word form is deliberate here; the mend keeps it. (ch2/ch5 still carry two-word *Silver Mane* — flagged for a future unification.)
 - **N30 — The title.** *"a new sun must rise"* → **A New Sun Must Rise**, title-cased for the shelf. Confirm.

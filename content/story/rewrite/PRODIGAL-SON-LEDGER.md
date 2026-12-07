@@ -2757,4 +2757,51 @@ longer frozen at `d2ad91c`.
 update `.git/config` or re-read `hello.txt`. The working tree's remaining `??` / ` M` entries — the
 scratch backlog (`_pass4_*`, `_exhibits*`, `_royal_to_imperial.py`, `_guide_royal.py`, `_verify_ch7.py`,
 `_fix_ch7.py`, `_cmp_ch7.py`) and the Azgaar map work — were **never committed, so never pushed**; they
-are the pending sweep, not part of the tomb's export.
+are the pending sweep, not part of the tomb's export.## PART 43 — N21–N30 ruled, the blue scales named, and the audit's three faults (2026-12-06)
+
+**The rulings.**
+- **N21 — sealed as one.** The completion stands as a single complete dictation. ✓
+- **N22 — `pulvinar` = the imperial box.** Ratified as canon (the seat where Kira is placed).
+- **N23 — `Citlali`.** Ratified: the Motted Paws take Nahuatl names, so Citlali stands.
+- **N24 — the blue scales are Pyrinae.** Verified against the guide: *the Pyrinae are divided by the
+  color of their scales* (guide:435), and **The Blue Scales** (guide:441) are *"water sorcerers… the
+  ones that design the armors that later the Wengari forge… responsible for the irrigation system."*
+  So Uthgard's two blue-scale aides — who fetch his **regalia** and part the ground with *"water"* —
+  are Pyrinae of the Blue Scales caste. The scene was already written correctly; the guide names them.
+- **N26 — keep the chant.** The Latin liturgy (*Salve Imperator… Solis Invicti*) stays as the rite's
+  fixed words.
+- **N29 — `Silvermane`.** The one-word form is deliberate; the mend keeps it (body line, the F69 span,
+  and the ask itself all reverted). ch2/ch5 still carry two-word *Silver Mane* — flagged for a future
+  unification.
+- **N30 — the title.** *A New Sun Must Rise*, confirmed.
+- **N25, N27, N28 — re-asked** (Ainz-sama was unsure what was wanted); restated at the foot.
+
+**The audit's three faults, diagnosed off disk and the public bake.**
+1. **"GitHub missing chapter from five onwards" — a stale view, not a missing chapter.** The repo
+   tracks `chapter-arc1-01…06`; the disk holds all six; the local **and** public
+   `…github.io/ethra/api/chapters` list all six with correct titles; `/api/chapter/arc1-ch05`
+   (10,701 B) and `arc1-ch06` (6,183 B) both carry content; and the public **shelf renders all six
+   plates** (`arc1-01-v6, -02-v8, -03-v8, -04-v3, -05, -06-v2`). The bake is whole. The report caught
+   the mirror **mid-bake** — the push had landed seconds before; the CI has since finished. Nothing lost.
+2. **The ch3 plate is wrong.** `arc1-03-v8` resolves and serves 200, but it is a **photorealistic
+   render** — a striped Wengari from behind, a black figure trailing fire, twin suns — a different
+   hand and scene from the chapter.
+3. **The ch5 plate is wrong.** `arc1-05` (unversioned — the reforge's four rejects were archived,
+   leaving the pre-reforge plate) resolves and serves 200, but depicts the **Kyre-Tree chamber** (the
+   blossom, the amber pool, a golden-maned figure with green fire), not the royal-chamber recognition
+   of *My Son You're Back*.
+
+**The resolver is sound.** `get_chapter_images()` (server.py:535) matches `chapter-arcN-CH(-vN)?.png`
+and keeps the highest version; it maps ch3→v8 and ch5→arc1-05 correctly, and there are **zero Arc I
+thumbnails** (the thumbnail pass is bestiary-only). The fault is in the **images**, not the mapping.
+Both plates need re-forging — the ch5 cover was already blocked at four rejects, and the ch3 v8 is a
+style/scene miss.
+
+**Re-asks, restated plainly:**
+- **N25** — three ordinary English words appear in Ethra for the first time: *petrichor* (rain on dry
+  stone), *incenser*, *diaphanous*. Keep as-is, or ethra-ize?
+- **N27** — the four family doxologies first appear here as a set: Bright *"the heart of the Empire,"*
+  Stripe *"the blood of the Empire,"* Shadow *"the claws of the Empire,"* Motted *"the eyes of the
+  Empire."* Ratify the four as canon, or adjust?
+- **N28** — *imperial heir* and *his radiance* are both zero-hit. *Imperial heir* sits beside ch5's
+  *rightful heir of the Empire*; *his radiance* is a new honorific. Ratify, or fold into existing forms?
