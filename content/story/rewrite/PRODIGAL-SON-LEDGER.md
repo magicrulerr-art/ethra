@@ -2804,4 +2804,23 @@ style/scene miss.
   Stripe *"the blood of the Empire,"* Shadow *"the claws of the Empire,"* Motted *"the eyes of the
   Empire."* Ratify the four as canon, or adjust?
 - **N28** — *imperial heir* and *his radiance* are both zero-hit. *Imperial heir* sits beside ch5's
-  *rightful heir of the Empire*; *his radiance* is a new honorific. Ratify, or fold into existing forms?
+  *rightful heir of the Empire*; *his radiance* is a new honorific. Ratify, or fold into existing forms?## PART 44 — N27/N28 ratified; N25 ethra-ization candidates tabled (2026-12-06)
+
+**N27 — RATIFIED.** The four family doxologies stand as written, canon as a set: Bright *"the heart of
+the Empire,"* Stripe *"the blood of the Empire,"* Shadow *"the claws of the Empire,"* Motted *"the eyes
+of the Empire."*
+
+**N28 — RATIFIED AS WRITTEN.** *Imperial heir* and *his radiance* stand; no folding into ch5's
+*rightful heir of the Empire*.
+
+**N25 — ethra-ize, but candidates tabled first (Ainz-sama to pick).** Three ordinary English words,
+first attestation in Ethra. Per the standing split — *the assistant proposes, the author rules* — no
+prose is touched yet; the ch7 master keeps the three words until a pick lands.
+
+| Word | In the chapter | Candidates | Mare's pick |
+|---|---|---|---|
+| **petrichor** | *"fills the arena with mist and the smell of petricor"* | (a) *the smell of rain on stone* · (b) *wet stone* · (c) *the storm's breath* · (d) *rainquick* / *the deep-smell* (native coinage) | **(a)** — plain, no coinage; in a desert capital where rain is a rarity it lands as wonder |
+| **incenser** | *"each swinging an incenser"* | (a) *thurible* · (b) *censer* · (c) *smoke-bell* / *mist-bell* (native compound) | **(a)** — the liturgical censer; it belongs to the Motted Paws' Latin rite exactly |
+| **diaphanous** | *"a diaphanous white cape that seems to shimmer with the glow of its own"* | (a) *gossamer* · (b) *ghost-silk* / *glow-silk* (native compound) · (c) *luminous* | **(a)** *gossamer* — light and gauzy, already in the tongue; *luminous* brushes the "shimmer" beside it |
+
+A pick (or Ainz-sama's own word) for each and the three are set into the ch7 master in one pass.
