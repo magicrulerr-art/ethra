@@ -2732,4 +2732,29 @@ race · `petrichor`/`incenser`/`diaphanous` · the Latin chant (keep or translat
 epithets · `imperial heir`/`his radiance` · `Silvermane`→`Silver Mane` · the title.
 
 **Scratch added to the sweep queue:** `_royal_to_imperial.py`, `_guide_royal.py`, `_verify_ch7.py`,
-`_fix_ch7.py`.
+`_fix_ch7.py`.## PART 42 — The credential arrives: thirty-two commits leave the tomb (2026-12-06)
+
+**The token.** Ainz-sama: *"The GitHub token is in a file called hello.txt in your workspace."* Found
+**identical at both workspace roots** (`D:\.qwenpaw\workspaces\default\hello.txt` and
+`C:\Users\…\.qwenpaw\workspaces\default\hello.txt`) — a classic PAT (`ghp_` prefix; value deliberately
+not written here, because the ledger is itself pushed to GitHub). The remote was credential-free
+(`https://github.com/magicrulerr-art/ethra.git`), which is why git had hung on the username prompt for
+thirty-two commits.
+
+**The push.** Token embedded in the origin URL for persistence (the standing rule is *push after every
+commit*). The **first attempt timed out at 180 s with no output** — the upload is **42.99 MiB** (the Arc I
+cover plates among it) at a crawl of **~237 KiB/s**, i.e. ~185 s, right at the wire. Diagnosed before
+re-pushing: no orphaned `git`/`git-remote-https` process, no `index.lock`, `ls-remote` answered instantly
+(so auth was never the problem), and GitHub still sat at `d2ad91c`. Re-push on a 600 s leash completed:
+**403 objects enumerated, 356 compressed, 358 written, `d2ad91c..73c363e main -> main`**, 231 deltas
+resolved remotely.
+
+**Verified in sync:** HEAD == `origin/main` == GitHub `refs/heads/main` == **`73c363e`**; `git status -sb`
+reads `## main...origin/main`; **`git rev-list --count origin/main..HEAD` = 0**. The public mirror is no
+longer frozen at `d2ad91c`.
+
+**Note for a future rotation:** the token now lives in `.git/config` (the origin URL). A rotation must
+update `.git/config` or re-read `hello.txt`. The working tree's remaining `??` / ` M` entries — the
+scratch backlog (`_pass4_*`, `_exhibits*`, `_royal_to_imperial.py`, `_guide_royal.py`, `_verify_ch7.py`,
+`_fix_ch7.py`, `_cmp_ch7.py`) and the Azgaar map work — were **never committed, so never pushed**; they
+are the pending sweep, not part of the tomb's export.
