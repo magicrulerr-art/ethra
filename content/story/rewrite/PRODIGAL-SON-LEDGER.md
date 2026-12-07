@@ -2823,4 +2823,15 @@ prose is touched yet; the ch7 master keeps the three words until a pick lands.
 | **incenser** | *"each swinging an incenser"* | (a) *thurible* · (b) *censer* · (c) *smoke-bell* / *mist-bell* (native compound) | **(a)** — the liturgical censer; it belongs to the Motted Paws' Latin rite exactly |
 | **diaphanous** | *"a diaphanous white cape that seems to shimmer with the glow of its own"* | (a) *gossamer* · (b) *ghost-silk* / *glow-silk* (native compound) · (c) *luminous* | **(a)** *gossamer* — light and gauzy, already in the tongue; *luminous* brushes the "shimmer" beside it |
 
-A pick (or Ainz-sama's own word) for each and the three are set into the ch7 master in one pass.
+A pick (or Ainz-sama's own word) for each and the three are set into the ch7 master in one pass.## PART 45 — N25 ruled and ethra-ized; N21–N30 all closed (2026-12-06)
+
+**Ainz-sama's picks:** *petrichor* → **the smell of rain on stone** (a); *incenser* → **censer** (b);
+*diaphanous* → **ghost-silk**. Applied to the ch7 master body (the regalia line and the Motted-chant
+line) and itemised at **F71**; the header flag-list, the kept-list, and the N25 ask all updated to
+match. Master now **23,672 B, sha `041eb2642424`, div 40/40**.
+
+**N27** (the four family doxologies — heart / blood / claws / eyes of the Empire) and **N28**
+(*imperial heir*, *his radiance*) **ratified as written** (PART 44). **N21–N30 are all closed.**
+
+The ch7 master is **HELD**; `chapters/` is untouched, so the ethra-ization reaches the served tree only
+on Ainz-sama's publish word. Scratch `_n25_apply.py` joins the sweep queue (six scripts now).
