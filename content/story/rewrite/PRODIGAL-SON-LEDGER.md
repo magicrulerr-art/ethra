@@ -2692,4 +2692,44 @@ the chapters' Snow Paw lines together.
 
 **Source preserved.** The three `royal` in `style_guides/source/` stay — verbatim originals, per the
 standing rule. The government-excerpt's resync guard already prevents it re-splicing over the
-corrected body.
+corrected body.## PART 41 — Chapter 7 complete: the completion arrives, N1 is answered, and the definitive mend is folded (2026-12-06)
+
+**The completion.** *"Finished chapter > … << Title 'A new sun must rise'."* Sealed verbatim to
+`rewrite/source/chapter-arc1-07-ainz-dictation-2026-12-06-complete.md` — **8,048 B**, sha
+**`1ef562d635f9`**, **1,460 words**. Verified: part 1's body and part 2 are each **verbatim-contained**
+within it, so the completion is part 1 + part 2 + the new ending, one continuous dictation.
+
+**PART 37 was waiting for exactly this.** Session B closed the part-2 intake with *"the chapter is
+presumably still arriving, and the ch6 precedent is that a mend waits for the complete dictation."*
+It has now arrived. **N1 is answered by the chapter that finishes it:** the fourth contingent — the
+**Motted Paws at the north** — enters in the completion, chanting *Salve Imperator… Solis Invicti*,
+and Sylva names them *"the eyes of the Empire."* The lighting order is the entry order reversed.
+
+**The definitive complete master.** `rewrite/chapter-arc1-07-a-new-sun-must-rise-mended-complete-2026-12-06.md`
+— **23,332 B**, sha **`f26517c95764`**, **div 40/40** (38 dialogue-blocks + 2 thought-blocks), folding
+part 1 (**F1–F28**, Session B's mend) + part 2 + the completion (**F29–F70**, itemised). **HELD, not
+published** — `chapters/` still ends at arc1-ch06.
+
+**A write-report lie caught on disk.** The write report said **23,969 B**; disk said **24,162 B**. The
+verification pass then found **11 malformed `class="dialogue-block>` opens** (missing the closing quote)
+and **5 duplicated paragraphs** (a transcription slip in the long write). All fixed in one pass →
+**23,332 B**. *Stat from disk, never from the write report* — the rule from PART 18 holds again.
+
+**Canon measured before mending (the completion's terms).**
+- **`a new sun will rise` is canon** — `arc1-04:152`, *"The sun is setting, a new sun will rise."* The
+  title and Sylva's line both rest on it. **Grounded, not coined.**
+- **`beget` is canon** — `arc5-19:44`, the water-spirit chant.
+- **`Light of Dawn` is canon** — `arc1-05:251` (the B ruling). Sylva's *"the light of dawn has returned"*
+  is that epithet; `Silvermane` normalized to **Silver Mane** (ch2/ch5).
+- **The darkness→light rhyme** is in the corpus twice (`arc5-11:102`, `arc5-17:30`); **the cardinal
+  array** exists (`arc5-22:13`).
+- **Zero-hit, flagged:** `pulvinar` · `Citlali` · `blue scale` · `petrichor` · `incenser` ·
+  `diaphanous` · the Latin chant · the four family epithets (*heart/claws/blood/eyes of the Empire*) ·
+  `imperial heir` · `his radiance`.
+
+**Asks N21–N30** (continuing N1–N20): completion provenance · `pulvinar` · `Citlali` · the blue scales'
+race · `petrichor`/`incenser`/`diaphanous` · the Latin chant (keep or translate) · the four family
+epithets · `imperial heir`/`his radiance` · `Silvermane`→`Silver Mane` · the title.
+
+**Scratch added to the sweep queue:** `_royal_to_imperial.py`, `_guide_royal.py`, `_verify_ch7.py`,
+`_fix_ch7.py`.
