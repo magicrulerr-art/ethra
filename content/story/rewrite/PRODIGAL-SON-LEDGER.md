@@ -2834,4 +2834,28 @@ match. Master now **23,672 B, sha `041eb2642424`, div 40/40**.
 (*imperial heir*, *his radiance*) **ratified as written** (PART 44). **N21–N30 are all closed.**
 
 The ch7 master is **HELD**; `chapters/` is untouched, so the ethra-ization reaches the served tree only
-on Ainz-sama's publish word. Scratch `_n25_apply.py` joins the sweep queue (six scripts now).
+on Ainz-sama's publish word. Scratch `_n25_apply.py` joins the sweep queue (six scripts now).## PART 46 — Chapter 7 published: "A New Sun Must Rise" goes live (2026-12-06)
+
+**The publish word.** *"publish please."* Ch7 is the seventh Arc I chapter — **new**, so there are no
+displaced bytes to back up (the pipeline's sha-identical `draft_one/` check has nothing to check).
+
+**The place.** The mended body extracted from the master — provenance header, F-table, repays and asks
+all stripped — and placed as `content/story/chapters/chapter-arc1-07.md`: head `## Chapter 7: A New Sun
+Must Rise` then prose, the house pattern. **10,736 B, sha `75dea5ad18dc`, div 40/40, 38 speech-lines.**
+
+**The scene-break ruling (mine, reversible).** The master's body carried **10 `---` scene breaks** — my
+own scaffolding from the mend. The served shelf contradicted them: **ch1, ch4, ch5, ch6 all carry zero**,
+and Ainz-sama's dictation was continuous prose. Stripped, so ch7 flows like its siblings. One word
+restores them if he wants the breaks.
+
+**The server had died.** The publish probe returned `http=000` — Flask had died with a parent shell since
+the last health check. The run-script (`tools/ethra_server_run.bat`) names the truth: the server is the
+**venv** python (`…\.qwenpaw\venv\Scripts\python.exe`) from the **C:** workspace path, idempotent on
+8790, logging to `server_stdout.log`. My first CIM respawn used bare `python` against D: and returned
+RV=9 with nothing listening. Respawning **the bat itself** via CIM (RV=0, PID 20484) brought it up.
+`timeout /t` choked on redirected stdin; `ping -n` slept instead.
+
+**Proven over HTTP (the served payload, not the disk).** `/api/health` 200; `/api/chapters` **total 55,
+flat_total 55**, arc1 = ch01…ch07; `/api/chapter/arc1-ch07` **11,054 B** with head, *ghost-silk*, *rain
+on stone*, *a censer*, *Light of Dawn* and *MAY HIS LIGHT NEVER FADE* all present. The push is the Pages
+deploy.
