@@ -2959,4 +2959,40 @@ Ainz-sama: *"good then please publish the correct chapter 6 along with its cover
 - Self-audit (view_image on the WebP): beat + anatomy clean — feline head in profile, bipedal, ringed tail, hooded mantle + sash, the beacon a wrist cuff (not an orb), two back-viewed silhouettes, no text/frame/watermark. Style note: a darker chiaroscuro than the flat sepia house norm, fitting the clandestine night beat; a sepia reforge available if house-norm is preferred.
 - Sidecar `chapter-arc1-06-v3-PROMPT-RECORD.md` written.
 - CANONICAL_VERSIONS arc1-06 row → 🟡 pending v3; MEMORY Arc 1 ledger row added. Pre-Mare **v2** (the pillars / fire-bird plate that belonged to Draft One's "The Passing") superseded → `archive/images-of-ethra/`.
-- Shipped via send_file_to_user; Ainz-sama's verdict pending.
+- Shipped via send_file_to_user; Ainz-sama's verdict pending.---
+
+## PART 49 — the ch8 / ch9 ask series, re-posted for Ainz-sama's rulings (2026-12-09)
+
+Ainz-sama: *"the might of the wengari, aftermath and the white thing are rewrites, i dont see the questions, can you post them again for me please?"* The ch10 O-series lives in PART 47; the ch8 M-series and ch9 N-series had been carried only in the daily intake note (`memory/2026-12-08/ethra-arc1-dictation-intake-and-cover-morphology-reforge.md`), never into the ledger. Posted to the console and now recorded here so all three series sit in one durable place for the mend lanes. Bare numbers when decided.
+
+### ch8 *The Might of the Wengari* — M1–M8
+
+- **M1** the twelve guards — the four families' guard companies, or one imperial company in four colors?
+- **M2** Raja abdicates the Claw — does the office pass (to whom), or sit vacant through the tournament?
+- **M3** Vasha — punished, released on the heir's behalf, or carried forward as a thread?
+- **M4** *north garrison* → **northern garrison** (corpus 7:1)?
+- **M5** *blackfire* → **black-fire** (9:1)?
+- **M6** Augustus's word — *desertor* or *deserter* (corpus holds one of each)?
+- **M7** the sentence stops short: *"the guards immediately bare their claws at their"* — sides? weapons? her?
+- **M8** confirm the chapter seals as **ch8, *The Might of the Wengari*** — the title ch7's own speech promised.
+
+### ch9 *Aftermath* — N1–N10
+
+- **N1** title = *Aftermath* (doubled word an artifact), seals as **ch9**?
+- **N2** normalize *runebelt* → rune belt, *war-room* → war room, *flicker marsh* → **Flickermarch** (old corpus form)?
+- **N3** the Lord of the Marsh — the **Kyre Tree**, or a distinct second ancient power? And Ajani's *actual* grandfather, or a master he calls grandfather?
+- **N4** L'vat = *"one of his Daughters"* — so the **Laments are the Lord of the Marsh's daughters**, and "her siblings" the other Laments?
+- **N5** the cavern voice — Lord of the Marsh, lord of the desert, or the Deep itself?
+- **N6** *"the white something"* (Uthgard's father) — the **White Dawn** (doctrine says *after* Uthgard, so this would be a pre-Uthgard first), the **first tyrant** of ch8, or a third thing?
+- **N7** *"My father died so I could open the door"* vs the story Ajani knew (*"died in his sleep"*) — the sleep-story the official lie, the door killed him?
+- **N8** *"Open for the witness of the pact"* — what opens the door; new coin or existing rite?
+- **N9** the doors = the ascension trial itself, what every emperor must pass?
+- **N10** the water-and-aura theft (city pulling the desert's water and the Wengari's aura down) — revealed lore (the lord of the desert's hunger) or new ground?
+
+### Cross-references (ch10's text already leans on three of ch9's)
+
+- **N5** (the voice) — ch10's fire/desert reading (O3) leans desert.
+- **N6** (the white something) — ch10 names the door-opening line "the white thing" (O2).
+- **N10** (the water theft) — answered outright by *"he broke his promise"* (O5).
+
+So those three are half-settled by the text; the ruling only confirms. The ch10 **O1–O12** stand in **PART 47**.
