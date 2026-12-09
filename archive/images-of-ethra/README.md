@@ -182,3 +182,6 @@ tongue and dripping green droplets. The aged paw also rendered as a bare **human
 plate came back photorealistic rather than ink wash. Four recurrences is past the stop-after-two rule;
 **no v5 will be forged on `Qwen-Image-2512-GGUF`.** The green-serpent beat waits for
 `Qwen-Image-2.1-Turbo` (currently DOWN) or a ruling from Ainz-sama.
+### arc1-06 "The Families Move" — pre-Mare v2 archived (2026-12-09)
+
+`chapter-arc1-06-v2.{png,webp,jpg}` — the pre-Mare placeholder (a lone figure from behind before four lit rune-glass pillars under a spiralling vortex of fire-birds), which had belonged to Draft One's **"The Passing"** and was orphaned when the mended **"The Families Move"** published (commit `14a144b`). Superseded by the chapter's first Mare cover, **v3** — `chapter-arc1-06-v3.png`, the beacon summoning, Qwen-Image-2.1-Turbo, seed 20261212, 1,936,850 B, sha `293505842df14176` — forged 2026-12-09. Moved here per the 2026-08-25 archive ruling (never deleted); git history retains the bytes. Reuse value: the four-pillars / fire-bird composition may suit a future pillar-rite chapter or a "The Passing" revival.

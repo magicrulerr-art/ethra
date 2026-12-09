@@ -2938,4 +2938,25 @@ Ch9's descent resolves into a **two-hander** — Ajani and the voice — with Ut
 
 ### Ledger housekeeping note
 
-The file ended **without a trailing newline**; PART 47 is appended with a leading break so it lands as a proper heading. Pre-existing blemish observed: **PART 43 and PART 46 headings are glued to the previous paragraph's tail** (`…export.## PART 43`, `…scripts now).## PART 46`) from earlier appends that did not break the line — recorded, repair deferred to the scratch-sweep queue.
+The file ended **without a trailing newline**; PART 47 is appended with a leading break so it lands as a proper heading. Pre-existing blemish observed: **PART 43 and PART 46 headings are glued to the previous paragraph's tail** (`…export.## PART 43`, `…scripts now).## PART 46`) from earlier appends that did not break the line — recorded, repair deferred to the scratch-sweep queue.---
+
+## PART 48 — ch6 *"The Families Move"* PUBLISHED + cover v3 forged (2026-12-09)
+
+Ainz-sama: *"good then please publish the correct chapter 6 along with its cover."* The publish word for ch6, and its illustration.
+
+### The publish (text)
+
+- Mended master `rewrite/chapter-arc1-06-the-families-move.md` (**8,539 B**, sha `ef548855a8c6`, 1,366 words, 30/30 divs, residuals 0 — P1 Utghard→Uthgard, P8 daughter's, P10 rune glass all applied) placed directly into `chapters/chapter-arc1-06.md`.
+- Displaced Draft One **"The Passing"** (6,172 B, sha `8da0c33a38a4`) sha-matched the frozen `draft_one/chapter-arc1-06.md` (identical) and was **archived, not deleted**, to `rewrite/source/chapter-arc1-06-draft-one-served.md`.
+- Outgoing sha `8da0c33a…`, incoming sha `ef548855…`.
+- Commit **`14a144b`**, pushed `ade149e..14a144b`, 0 ahead.
+- Served over HTTP: `/api/health` ok 55 chapters; `/api/chapter/arc1-ch06` returns **"The Families Move"** (8,721 B payload), no restart.
+
+### The cover (v3)
+
+- Beat: **the beacon summoning** — Raja, the Claw of Xhilva, from behind, the elite arm-bracelet blazing on his raised wrist as the sole light, the Ears + the Eyes as silhouettes in the slum shack; the chapter's engine and titlesake, and the beacon's first dramatic use (P5/C2). Chosen over the meal beat for chapter-defining force + contrast with the warm ch5 embrace and the regal ch7 presentation.
+- Forged on **Qwen-Image-2.1-Turbo** (REST press, ban set inline), one pass, seed 20261212, **1,936,850 B**, sha `293505842df14176`, 1024×1024. Copied to `static/images/chapter-arc1-06-v3.png` (sha verified both sides); WebP (191,870 B) + JPEG derivatives cut.
+- Self-audit (view_image on the WebP): beat + anatomy clean — feline head in profile, bipedal, ringed tail, hooded mantle + sash, the beacon a wrist cuff (not an orb), two back-viewed silhouettes, no text/frame/watermark. Style note: a darker chiaroscuro than the flat sepia house norm, fitting the clandestine night beat; a sepia reforge available if house-norm is preferred.
+- Sidecar `chapter-arc1-06-v3-PROMPT-RECORD.md` written.
+- CANONICAL_VERSIONS arc1-06 row → 🟡 pending v3; MEMORY Arc 1 ledger row added. Pre-Mare **v2** (the pillars / fire-bird plate that belonged to Draft One's "The Passing") superseded → `archive/images-of-ethra/`.
+- Shipped via send_file_to_user; Ainz-sama's verdict pending.
