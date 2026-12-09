@@ -2995,4 +2995,61 @@ Ainz-sama: *"the might of the wengari, aftermath and the white thing are rewrite
 - **N6** (the white something) — ch10 names the door-opening line "the white thing" (O2).
 - **N10** (the water theft) — answered outright by *"he broke his promise"* (O5).
 
-So those three are half-settled by the text; the ruling only confirms. The ch10 **O1–O12** stand in **PART 47**.
+So those three are half-settled by the text; the ruling only confirms. The ch10 **O1–O12** stand in **PART 47**.---
+
+## PART 50 — the M / N / O rulings received (2026-12-09) — Ainz-sama answers all three series
+
+Ainz-sama answered the ch8 M-series, ch9 N-series, and ch10 O-series. Recorded here as the binding canon for the mend lanes. **O6 and O8 were not answered** (the message ran O5 → O7 and O7 → O9) — surfaced back, still open.
+
+### ch8 *The Might of the Wengari* — M1–M8 ruled
+
+- **M1** the twelve guards = **three from each family** (4 families × 3).
+- **M2** the Claw **passes**; the successor **still unknown** (revealed later).
+- **M3** Vasha — **still unknown, but will be revealed** (carried forward as a thread).
+- **M4** → **northern garrison**.
+- **M5** → **black-fire**.
+- **M6** Augustus's word — **Mare chooses the appropriate one in context** (delegated).
+- **M7** *"bare their claws at their"* → **at her** (Vasha) — "her, not their; they are baring their claws at Vasha."
+- **M8** confirms **ch8, *The Might of the Wengari***.
+
+### ch9 *Aftermath* — N1–N10 ruled
+
+- **N1** **Aftermath**, seals as ch9.
+- **N2** **rune belt** (two words), **war room** (two words), **flicker marsh → Flickermarch** (it is the biome).
+- **N3** the **Lord of the Marsh IS the Deep**, **L'vat's father**; Ajani's "grandfather" is a **term of endearment**, not his actual grandfather.
+- **N4** the Laments are the Lord of the Marsh's daughters; their siblings are **the quick** and **the rooted**, one per the bestiary.
+- **N5** the cavern voice = **the Kyre Tree**, still **un-named in prose**.
+- **N6** the white something (Uthgard's father) = **Uthgard the First**, who **called himself the White Dawn**.
+- **N7** the "died in his sleep" story is the **official version**; the true facts: **he died giving his aura to the current Uthgard so he could open the door**.
+- **N8** *"open for the witness of the pact"* — **the wall parts** so they can enter.
+- **N9** the doors = **the ascension trial**. ✓
+- **N10** **revealed lore**: the Tree pulls the water so they can live there and **he can feed off them**.
+
+### ch10 *The White Thing* — O1–O12 ruled (O6, O8 open)
+
+- **O1** **The White Thing** is the correct title. ✓
+- **O2** "the white thing" = **how the Tree calls Ajani**.
+- **O3** the voice = **the Tree**.
+- **O4** the pact renewed by **Ajani being a convergence-born** — **unmentioned in prose**.
+- **O5** confirms it **closes N10**. ✓
+- **O6** *(OPEN — the shiny coats / Pyrinae / the imperial style downstream of the entity)*.
+- **O7** the green fire burns it — **due to the marsh influence**: the marsh and the tree are **fungus-based**; Ajani now holds **spores adapted to him by the marsh — his holobionts**; sensing danger from the kyre spores, they excise them; **the fire is the manifestation of this**; his **excess aura is metabolized as fire by them**. **All of this is left to the reader to figure out.**
+- **O8** *(OPEN — the mark / the entity's second pact-mark)*.
+- **O9** the gardeners = **the razor hares**.
+- **O10** Uthgard's collapse — **he stepped too close to the Tree's range of influence and his aura got sapped**; **aura is the foundation of all living things; no aura = death**.
+- **O11** the **arena tournament** feeds it tasty things. ✓
+- **O12** mechanical normalizations — **no approval needed; apply them, and ask only when in doubt** about a particular term or word.
+
+### Canon lore crystallised by these rulings
+
+- The **Kyre Tree / the Deep / the Lord of the Marsh / the mycelial network / the Laments (L'vat) / the threx** are one **fungus-based** power; the **Lord of the Marsh is the Deep and L'vat's father**.
+- **Ajani's green fire** is a **symbiotic defense**: marsh-adapted **holobiont spores** metabolize his **excess aura as fire** and excise dangerous kyre spores — which is why it burns the Tree. Left implicit in the prose.
+- **Aura is the foundation of all living things; no aura = death.** The Tree **saps** aura (Uthgard fainting) and **pulls the water** so the Wengari can live in the desert while **it feeds off them**.
+- **Uthgard the First** called himself the **White Dawn**; his "death in his sleep" is the official lie — he **gave his aura to Uthgard IX so he could open the door**.
+- **Ajani is a convergence-born** — the Tree's reason to renew the pact; unmentioned in prose.
+- The **razor hares** are the Tree's "gardeners," stolen by the fire bird.
+
+### Next
+
+- **O6 and O8** remain open (surfaced to Ainz-sama).
+- The **mend lanes** for ch8, ch9, ch10 unblock — apply the rulings, house format, div-balance; publish on Ainz-sama's word.
