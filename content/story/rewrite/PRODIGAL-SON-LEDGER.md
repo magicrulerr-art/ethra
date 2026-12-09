@@ -2858,4 +2858,84 @@ RV=9 with nothing listening. Respawning **the bat itself** via CIM (RV=0, PID 20
 **Proven over HTTP (the served payload, not the disk).** `/api/health` 200; `/api/chapters` **total 55,
 flat_total 55**, arc1 = ch01…ch07; `/api/chapter/arc1-ch07` **11,054 B** with head, *ghost-silk*, *rain
 on stone*, *a censer*, *Light of Dawn* and *MAY HIS LIGHT NEVER FADE* all present. The push is the Pages
-deploy.
+deploy.---
+
+## PART 47 — ch10 *"The White Thing"* dictation intake (2026-12-08)
+
+Ainz-sama: *"Next chapter, title: the white thing, text >"* — the body arrived attached. This is the chapter that picks up ch9 *Aftermath*'s mid-revelation ending: the doors have opened on their own, and now **Uthgard and Ajani enter the inner chamber** and meet the voice that lives below the palace. Sealed verbatim, typos and all, before a single word was mended or measured — the seal is the witness.
+
+### The seal
+
+- Path: `content/story/rewrite/source/chapter-arc1-10-ainz-dictation-2026-12-08.md`
+- House heading **`title: the white thing >`** over the verbatim body (format proven off the ch9 seal).
+- **11,769 B** · sha256 **`bd4b6e96f1e9bea199a242c54b9d1f89d9e22b4c9f5c77d144ddb8af0b7378d1`** · **2,262 words**
+- Attachment witness: **11,745 B**, sha `3f284e02…f45d852`, pure LF, leading `\n\n` + single trailing `\n`. Seal = heading + attachment minus its two leading blanks (`body == att[2:]` True · tail-match True · ends-with-newline True).
+- Commit **`0e2b4c9`** (HEAD), pushed `b28edad..0e2b4c9`, **0 ahead**. Four-way verify: HEAD ✓ · tracked path ✓ · disk sha == committed blob sha (`BYTE_MATCH True`) ✓ · shelf **55** chapters (no leak — the seal sleeps under `rewrite/source/`, beyond the server's non-recursive glob).
+
+### Beats (as dictated)
+
+1. They enter. Uthgard thinks the thing opened the door; last time he was here (with his father, "the first") it was just *there*.
+2. A second scene inside Ajani's head. Horrified: *"YOU EAT US!!!"* — the voice, amused: *"You don't eat others?"* … *"you taste different than the others, purer, tastier, almost like the other one but… more delicious."*
+3. The doors close. Uthgard feels himself weakening — *"IT BLOOMS?!"* — and sees it: a massive flower-thing lit by pulsing golden veins, tendrils over the whole cave, and at its centre a **golden pool shining like the sun**.
+4. The voice: Uthgard ("the other") can't go further or he'll die, too big a meal to waste; *"be glad you taste better."* Uthgard sits cross-legged, *"go on then,"* barely holding it in.
+5. *"Enter the pool so we can have a proper conversation."* Ajani freezes — *"you'll eat me, I can hear it."* The voice laughs: *"I'm already eating you, young white thing!"* — the chamber fills with millions of miniature flowers; Ajani sees the whole desert covered in them. *"Step in as the older white did."*
+6. A green puff enters Ajani as he inhales; his body wreathes in green fire and he coughs black tar; a golden puff answers. *"YOU BURNED ME!!! WHY?!"* — *"not really sure, I've never done that."* Uthgard watches, bewildered.
+7. *"To see your memories!"* Ajani: *"does that involve eating me from within?"* … *"I've met someone similar, but he did not want to eat me."* The cavern shakes: *"THERE IS NO ONE LIKE ME, INSOLET THING!!"*
+8. Ajani shows the grandfather — the marshes lush with life, the threx, L'vat, the training. The voice: *"he's nothing like me!! All that food!! And he just lets it go — he's weak, he needs others, I just need me."*
+9. *"Then why do you want me in the pool?"* — an image: **Uthgard the First** in the pool. *"Only then can we renew the pact, water for food. I need to know you can deliver, that you are strong."* Ajani: *"that one is stronger than me."* The voice laughs: *"he's almost spent."*
+10. Ajani steps in; something drains him; *"show me your strength!"* — audible pops; a **hard-light dome** and a hard-light copy of Ajani: *"I said stop!"* Ajani laughs — *"you wanted to eat, right?!"* — **bites his arm**, lets his blood fall into the pool. A spark; the blood becomes a **perfect burning white flower**; the fire spreads through every flower. A wail. Uthgard rises — Ajani lifts a paw to stop him.
+11. *"STOP, YOU'RE BURNING ME!"* … then a laugh: *"Young Ajani, the desert is fire, I am fire!!!"* — new flowers bloom, deep red, burning. *"I commend you for the try… pour yourself over me, I don't get a delicious meal often."* Ajani sits in the pool: *"Ok old thing, what do you want?"* Uthgard: *"this is beyond my wildest dreams."*
+12. *"First tell me — how did you burn me? What's inside you?"* Ajani's **scars fade with an orange mist**; his strength returns. The voice, proud: *"It's me, and I'm protecting my… what's the word for when you expect a future with someone? … Food! I expect much food from you."*
+13. Ajani: *"I think you mean investment — you give something to get something in return."* The voice: *"Why offer when you can just take?"* … *"I'm not healing you, I'm becoming you."* Ajani's fur goes gold, then burns green again. *"Or perhaps you're becoming me? … you have so much more words than the previous white thing."*
+14. *"Why did you not talk to the others?"* — *"because they were weak, they couldn't fill me. The last white thing was good; he promised strong heirs, ample food — but after him they were all weak. That's why I took the water away. He broke his promise."*
+15. Ajani (veiled hatred): *"Are you eating the city? Do you kill the weak?"* The voice, perplexed: *"Do you not kill the weak? … surely you can connect the roots?"*
+16. *"You still haven't told me what you want."* — *"Food, and for you to come often. In return I'll grant water — same deal as the other white thing."* Ajani: *"No. There's nothing in it for me."* The voice: *"The previous one accepted immediately. Vexing — I like that word. What did the other one offer you?"*
+17. *"Nothing — I asked for his tutelage."* The voice: *"The not-so-tasty ones, the ones with shiny coats, learned to bend light from me and taught it to the first white thing. What if I taught you the true form of that?"* … *"The imperial style?"* — *"Yes! That thing!"* — four light-Ajanis appear demonstrating forms Uthgard has never seen. *"Did the first learn here?"*
+18. Ajani's counter-offer: *"What if I made a great number of tasty things gather frequently — would you feed less on those above?"* He shows an **arena**, warriors, humans, wengari, pyrinae, veylar. The voice: *"Can you promise that? If you fail, I will consume everything above me."*
+19. *"I can try — if I am crowned it would be easier."* The voice reads the crown (a cut finger, green mist), calls the empire a **"rootless thing,"** and sets the terms: **go get crowned, come back, and for every load of tasty things he brings, water returns to one place.** A **mark** — an orange-mist ring seeps into Ajani's wrist — so the voice can verify him and speak with him across the desert, *"just like the other one did."*
+20. Ajani: *"He did not do that — I had to be at a special place to talk to him."* The voice: *"He knowingly split himself… and made you tastier. Drink from the pool if you dare — I'm not like him, you will burn, like the fire bird that steals my gardeners."*
+21. *"Father, I love you."* — Ajani dives; **two light-Uthgards** block his father helplessly. He drinks; it burns through throat and bone; *"this is nothing, I've endured worse."* The pool boils, the ground shakes, the red flowers turn gold.
+22. Ajani bursts out, fur singed, steaming. Uthgard yells *"SON!"*, shatters the light-Uthgards (they reform), and the voice says *"wait, weak one — he is becoming stronger."* Uthgard thinks *"I'm going to burn this cursed place to the ground once we're out of here"* — then drops to his knees, **blood runs from his nose, and he faints.** *(Chapter ends.)*
+
+### Sweep (55 served chapters / 144 world+lore files)
+
+- **New coins — zero hits anywhere, living only in this dictation:** *white something · white thing · the other white · the older white · the first white · previous white · young white · vexing · tasty · renew the pact · water for food · rootless · uthgard the first · flicker marsh* (two words).
+- **Canon, deep:** white dawn 196/957 · inner chamber 28/138 · the pact 84/551 · the deep 115/635 · lord of the desert 82/358 · first tyrant 45/229 · l'vat 96/420 · threx 58/355 · green fire 68/383 · crown 199/856 · burn 184/794 · golden 486/2089 · pool 99/513.
+- **Canon, thinner:** lord of the marsh 13/62 · grandfather 12/46 · invest 8/38 · orange mist 7/30 · bloom 6/73 · crowned 4/19 · **imperial style 4/0** · **fire bird 1/0**.
+- **Forked:** *flicker marsh* 0/0 vs *flickermarch* 23/157 (one word is canon).
+
+### Targeted reads
+
+- **inner chamber** is deep canon and already threaded: *arc2-01* "where the Third vanished," *arc2-03* Nyasha "communing with the Tree," *arc3-01* where Ajani struck the new pact with the Pyrinae — and the old corpus *chapter-01* "Please take me to the inner chamber, Father." Ch10 sets the voice's cavern here.
+- **lord of the marsh** (old corpus): *"While I was in the marsh I met the lord of the marsh. I trained under him, and he showed me exactly what the pact was. Our weak did not start dying until the pact was broken."* — the **giving** power, Ajani's trainer.
+- **lord of the desert** (old corpus): *"the true king, with whom Uthgar brokered peace… with whom every king has paid in blood for our glory."* — the **taking** power. Ch10's voice ("the desert is fire, I am fire," wants food, water-for-food, *paid in blood*) reads as this power.
+- **the deep** = the **Mycelial Deep** (bestiary/lament): the Laments are "avatars of the Deep" — the marsh side, L'vat's line. So the cavern voice is **not** the Deep; it is the desert/fire counterweight.
+- **imperial style** — *arc1-01* "I saw the imperial style! You can't fake that!"; *arc1-03* "the true imperial style"; *arc3-05* "the imperial style, but something older… learned not from his father in the ceremonial halls… but from L'vat." Ch10's "the shiny coats… taught it to the first white thing" pushes its origin back further still.
+- **fire bird** — *arc1-03*: "seven fire birds flow from it — three red, three blue, and one white." The voice's "fire bird that steals my gardeners" ties to these.
+
+### The asks (O-series; bare numbers when decided)
+
+- **O1** Seals as **ch10, *The White Thing***? (continues ch9's mid-revelation ending; new title.)
+- **O2** *"The white thing"* — the entity's flat, hungry name for the **door-opening emperors** (the White Dawn line)? And is **"Uthgard the First"** in the pool **Uthgar the First / the first tyrant**, or a distinct ancestor? (white thing 0/0; uthgard the first 0/0; first tyrant 45/229.)
+- **O3** The voice's identity — **the lord of the desert** (the taking power, "paid in blood"), or a distinct/older fire entity? (Ch9's N5 now leaning desert.)
+- **O4** The **Pact** revealed here as **water for food** — first struck by the first white thing, renewed by drinking?
+- **O5** *"That's why I took the water away, he broke his promise"* — confirm this **closes ch9's N10** (the water/aura theft).
+- **O6** The **"shiny coats"** = the **Pyrinae** (light-benders), and the **imperial style** downstream of the entity?
+- **O7** Why Ajani's **green fire burns it** — he carries the marsh's *giving* nature (L'vat / the Deep / his grandfather) inside the desert's heir? The engine — confirm.
+- **O8** The **mark** (orange-mist wrist ring) = the entity's second pact-mark, distinct from the marsh-mark; and drinking from the pool as the other whites did.
+- **O9** *"The fire bird that steals my gardeners"* — who are the **gardeners**?
+- **O10** **Uthgard's collapse** — the drain he'd been holding in, or the pool/voice? And *"burn this cursed place to the ground"* — setup for ch11?
+- **O11** The **stakes-deal** — arena/tournament feeds it tasty things, or it consumes everything above; water returns per load. Confirm as the arc's engine.
+- **O12** Mechanical normalizations (below).
+
+### Craft opinion
+
+Ch9's descent resolves into a **two-hander** — Ajani and the voice — with Uthgard a weakening witness, and the lens narrows the whole way down: war-room → corridor → door → cavern → one voice → one pool. The **voice is the achievement**: ancient, hungry, amused, genuinely perplexed by Ajani's concepts (*"invest,"* *"what's the word for when you expect a future with someone"*) — a lovecraftian hungry god made conversational, almost endearing. The **giving/taking axis** is the spine: the marsh-lord gives (*"he just lets it go, he's weak"*) and the desert-thing takes (*"I just need me"*), and Ajani carries both — his green fire, the marsh's gift, is the one thing that burns it. Best beats: *"I'm already eating you, young white thing"*; the hard-light copy and the bitten arm feeding the pool; *"I'm not healing you, I'm becoming you"*; *"Father, I love you"* into the burning dive; Uthgard's *"burn this cursed place"* and the faint. The **stakes-deal** is the clearest the arc has had — tournament, water and the empire's survival all on one axis. Flags: the middle third is a long Q&A exchange that wants beat-breathing; *tasty/taste* is relentless (perhaps deliberately — it is the creature's whole lens); Uthgard is mostly passive this chapter, carried by "barely holding it in" and the faint. Ends cold on the collapse — a clean cliffhanger.
+
+### Mechanical flags (mend lane)
+
+*Ajanis*→Ajani's (×4) · *horrized*→horrified · *diffent*→different · *Infront*→In front · *shinning*→shining · *millons*→millions · *dessert*→desert · *let's*→lets (verb) · *INSOLET*→INSOLENT · *drom*→from · *hell*→he'll · *it's*→its (×2–3) · *Uther*→Uthgard (×1) · *uthgard the first* casing · dialogue into speech-line blocks, the entity's telepathy marked per the craft rules, scene-breaks for the head-scene shifts.
+
+### Ledger housekeeping note
+
+The file ended **without a trailing newline**; PART 47 is appended with a leading break so it lands as a proper heading. Pre-existing blemish observed: **PART 43 and PART 46 headings are glued to the previous paragraph's tail** (`…export.## PART 43`, `…scripts now).## PART 46`) from earlier appends that did not break the line — recorded, repair deferred to the scratch-sweep queue.
