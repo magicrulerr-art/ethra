@@ -407,7 +407,7 @@ Ajani replies:
 The voice replies:
 
 <div class="dialogue-block">
-<p class="speech-line">"What is crowned? Wait — extend your root and cut your tendril, and don't burn me! It will only last only a single pulse!"</p>
+<p class="speech-line">"What is crowned? Wait — extend your root and cut your tendril, and don't burn me! It will last only a single pulse!"</p>
 </div>
 
 Ajani does as told, and a green mist coalesces in his finger and dissipates just as soon.
