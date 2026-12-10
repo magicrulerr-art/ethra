@@ -9,10 +9,14 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write  # post-deploy artifact hygiene: DELETE via the artifacts API
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # Serialize deploys (2026-12-09 hygiene): with cancel-in-progress, the
+  # always() artifact sweep of a cancelled run could race the upload of the
+  # run that replaced it. Queued beats cancelled for a published chronicle.
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -39,6 +43,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _pages
+          retention-days: 1  # safety net; the deploy-job sweep deletes it anyway
 
   deploy:
     needs: build
@@ -49,3 +54,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      # Standing rule (2026-12-09, Ainz-sama's warning relayed by Aura):
+      # at most ONE ethra deploy artifact alive at a time. deploy-pages has
+      # consumed the bundle by now, so delete everything the repo still
+      # holds — eleven ~510 MB bundles pinned under the cap once filled the
+      # ACCOUNT-WIDE 500 MB Actions storage and red-flagged every other
+      # repo's uploads. always(): a failed deploy leaves its artifact behind
+      # too, and it is equally superseded (logs live with the run, not the
+      # artifact).
+      - name: Post-deploy artifact hygiene
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh api --paginate "repos/${{ github.repository }}/actions/artifacts" --jq '.artifacts[].id' || true)
+          if [ -z "$ids" ]; then
+            echo "artifact hygiene: no artifacts present"
+          else
+            for id in $ids; do
+              if gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"; then
+                echo "artifact hygiene: deleted $id"
+              else
+                echo "artifact hygiene: WARN delete failed for $id"
+              fi
+            done
+          fi
+          echo "artifact hygiene: remaining=$(gh api "repos/${{ github.repository }}/actions/artifacts" --jq '.total_count')"

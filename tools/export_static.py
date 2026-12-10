@@ -12,7 +12,12 @@ emits a self-contained _pages/ tree:
     _pages/index.html            landing + all sections (lazy fetches baked)
     _pages/map/index.html        the canon map viewer
     _pages/api/...               every API response as a static file
-    _pages/static/...            the full asset tree (node_modules excluded)
+    _pages/static/...            the asset tree, pruned for Pages:
+                                 node_modules/azgaar_src build dirs excluded
+                                 at copy time, then a reference-driven sweep
+                                 deletes files the baked documents never
+                                 reference (incident 2026-12-09: every deploy
+                                 pinned a ~508 MB artifact)
 
 Frontend fetch paths already use /ethra/api/... so the baked tree is a
 drop-in mirror. The write-only dev endpoint (/api/map/upload) is NOT
@@ -24,6 +29,7 @@ Output: ethra_site/_pages/
 import importlib.util
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -37,7 +43,11 @@ _spec = importlib.util.spec_from_file_location(
 srv = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(srv)
 
-IGNORED_STATIC_DIRS = {'node_modules', 'dist', '__pycache__', '_archive'}
+# Build-time directories the Pages runtime never fetches. azgaar_src is the
+# map-forge toolchain: 860 files / ~42 MB with zero references in the baked
+# tree (2026-12-09 audit).
+IGNORED_STATIC_DIRS = {'node_modules', 'dist', '__pycache__', '_archive',
+                       'azgaar_src'}
 
 
 def _write(path_parts, text):
@@ -83,6 +93,103 @@ def _bake_json(name_parts, view, *args):
     text = text.replace('/static/', ROOT + '/static/')
     _write(['api'] + list(name_parts), text)
     return True
+
+
+# ── reference-driven sweep (see main()) ─────────────────────────────────
+# Incident 2026-12-09 (Ainz-sama's warning, relayed by Aura): eleven ~508 MB
+# deploy artifacts filled the account-wide 500 MB Actions cap. The bundle
+# audit found ~137 MB of unreferenced images (superseded cover versions,
+# orphan audit jpg/webp, prompt-record md), ~53 MB of .map authoring data
+# the viewer never fetches, and whole raw/ screenshot folders. After baking,
+# scan every text document in the mirror for asset references and delete
+# unreferenced files under static/images and static/maps. The source trees
+# under static/ are never touched — the sweep only prunes the _pages mirror.
+REF_RX = re.compile(
+    r'[A-Za-z0-9_./${}%-]+\.(?:png|jpe?g|webp|svg|map|geojson)',
+    re.IGNORECASE)
+REF_SCAN_EXTS = ('.html', '.js', '.json', '.css', '.ts')
+# Runtime-constructed asset paths invisible to the text scan: arc5_timeline.js
+# probes '/ethra/static/images/arc5-med-<id>-<ver>.png' with an Image()
+# onload/onerror search, trying versions in this fixed priority order per
+# medallion chapter (MED_CHAPTERS_ABS = 1, 5, 11, 19, 22); the first version
+# on disk wins. Mirror that resolution here so the sweep keeps exactly the
+# file the probe will find — and prunes the shadowed older versions.
+MED_ORDER = ['v101', 'v100', 'v99', 'v98', 'v97', 'v96', 'v95',
+             'v9', 'v8', 'v7', 'v6', 'v5', 'v4', 'v3', 'v2', 'v1']
+MED_RX = re.compile(r'^arc5-med-(arc5-ch\d+)-(v\d+)\.png$', re.IGNORECASE)
+
+
+def _norm_ref(v):
+    """Normalize an asset reference to a path relative to static/."""
+    v = v.lstrip('/.').replace('\\', '/').lower()
+    i = v.find('static/')
+    return v[i + 7:] if i >= 0 else v
+
+
+def _sweep_unreferenced():
+    """Delete unreferenced files under _pages/static/{images,maps}.
+
+    Returns (pruned_count, pruned_bytes).
+    """
+    refset, nameset = set(), set()
+    for dirpath, _dirs, files in os.walk(OUT):
+        for f in files:
+            if not f.lower().endswith(REF_SCAN_EXTS):
+                continue
+            try:
+                with open(os.path.join(dirpath, f), encoding='utf-8',
+                          errors='surrogateescape') as fh:
+                    t = fh.read()
+            except OSError:
+                continue
+            for mm in REF_RX.finditer(t):
+                v = _norm_ref(mm.group(0))
+                refset.add(v)
+                nameset.add(v.rsplit('/', 1)[-1])
+
+    # Resolve the arc5 medallion keeps: per chapter id, the highest-priority
+    # version present on disk is the one the runtime probe will find.
+    med_keep = set()
+    med_seen = {}
+    img_root = os.path.join(OUT, 'static', 'images')
+    if os.path.isdir(img_root):
+        for _dirpath, _dirs, files in os.walk(img_root):
+            for f in files:
+                m = MED_RX.match(f)
+                if m:
+                    med_seen.setdefault(m.group(1).lower(), {})[
+                        m.group(2).lower()] = f
+    for _cid, vers in med_seen.items():
+        for v in MED_ORDER:
+            if v in vers:
+                med_keep.add(vers[v].lower())
+                break
+
+    pruned_n = pruned_b = 0
+    static_root = os.path.join(OUT, 'static')
+    for sub in ('images', 'maps'):
+        root = os.path.join(static_root, sub)
+        if not os.path.isdir(root):
+            continue
+        for dirpath, dirnames, files in os.walk(root, topdown=False):
+            for f in files:
+                fp = os.path.join(dirpath, f)
+                rel = os.path.relpath(fp, static_root).replace(
+                    '\\', '/').lower()
+                if rel in refset or f.lower() in nameset \
+                        or f.lower() in med_keep:
+                    continue
+                pruned_b += os.path.getsize(fp)
+                pruned_n += 1
+                os.remove(fp)
+            for d in dirnames:
+                dp = os.path.join(dirpath, d)
+                try:
+                    if not os.listdir(dp):
+                        os.rmdir(dp)
+                except OSError:
+                    pass
+    return pruned_n, pruned_b
 
 
 def main():
@@ -157,6 +264,10 @@ def main():
                         fh.write(t2)
                     fixed += 1
     print('rootified %d static script/page file(s)' % fixed)
+
+    pn, pb = _sweep_unreferenced()
+    print('sweep: pruned %d file(s), %.1f MB (reference-driven)'
+          % (pn, pb / 1e6))
 
     print('exported %d documents -> %s' % (n, OUT))
     total = 0
