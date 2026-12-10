@@ -143,7 +143,7 @@ The voice doesn't answer. Ajani says in his head:
 The voice replies, and the cavern shakes:
 
 <div class="dialogue-block">
-<p class="speech-line">"THERE IS NO ONE LIKE ME, INSOLENT THING!!"</p>
+<p class="speech-line">"THERE IS NO ONE LIKE ME, YOU INSOLENT MEAL!!"</p>
 </div>
 
 Ajani shows him the memories of his grandfather — images of the marshes lush with life, the threx, how they live, of L'vat, images of him training with it. The voice says:
@@ -161,7 +161,7 @@ Ajani then asks:
 The voice then shows Ajani an image — Uthgard the First in the pool — and it says:
 
 <div class="dialogue-block">
-<p class="speech-line">"Only then can we renew the pact. Water for food. I need to know you can deliver, that you are strong!"</p>
+<p class="speech-line">"Only then can we understand each other fully and test if the promise holds. Water for food. I need to know you can deliver, that you are strong!"</p>
 </div>
 
 Ajani replies in his head:
@@ -245,7 +245,7 @@ Looking around the cave, covered with the new flowers.
 The voice speaks:
 
 <div class="dialogue-block">
-<p class="speech-line">"Much better, young Ajani. You are more civilized than all the others before you. First, tell me — how did you burn me? What's inside you?"</p>
+<p class="speech-line">"Much better, young Ajani. You are tastier than all the others before you. First, tell me — how did you burn me? What's inside you?"</p>
 </div>
 
 Ajani replies:
@@ -277,7 +277,7 @@ The voice replies:
 Ajani laughs in his head:
 
 <div class="thought-block">
-*'Well, there is that. But why are you healing me, then?'*
+*'Well, there is that. Why are you healing me, then?'*
 </div>
 
 The voice replies:
@@ -291,7 +291,7 @@ Then Ajani's fur takes a golden hue, but it's rapidly burnt again by green fire.
 The voice says again:
 
 <div class="dialogue-block">
-<p class="speech-line">"Or perhaps you're becoming me? I can't read you, but I feel you. Strange. Novel. Interesting. You have so much more words than the previous white thing."</p>
+<p class="speech-line">"Or perhaps you're becoming me? I can't taste you, but I feel you. Strange. Novel. Interesting. You have so much more words than the previous white thing."</p>
 </div>
 
 Ajani asks:
@@ -321,13 +321,13 @@ The voice replies, genuinely perplexed:
 Ajani replies:
 
 <div class="dialogue-block">
-<p class="speech-line">"You talk like grandfather, but just a bit. You still haven't told me what you want."</p>
+<p class="speech-line">"You talk like grandfather, but you are nothing like him. You still haven't told me what you want."</p>
 </div>
 
 The voice replies:
 
 <div class="dialogue-block">
-<p class="speech-line">"I want food, and for you to come here often. I get bored. I need some food to play with. In return, I'll grant water — same deal as the other white thing."</p>
+<p class="speech-line">"I want food. Tasty food that can fill me and amuse me. In return, I'll grant the same deal as the other white thing."</p>
 </div>
 
 Ajani says:
@@ -395,7 +395,7 @@ Ajani shows him images — an arena, warriors fighting, bleeding. He shows him h
 The voice says:
 
 <div class="dialogue-block">
-<p class="speech-line">"Can you promise to make that happen? If you fail, I will consume everything above me."</p>
+<p class="speech-line">"Can you promise to make that happen? If you fail, I will consume everything above me until nothing is left."</p>
 </div>
 
 Ajani replies:
@@ -407,7 +407,7 @@ Ajani replies:
 The voice replies:
 
 <div class="dialogue-block">
-<p class="speech-line">"What is crowned? Wait — extend your paw and cut your finger, and don't burn me! It lasts only a breath."</p>
+<p class="speech-line">"What is crowned? Wait — extend your root and cut your tendril, and don't burn me! It will only last only a single pulse!"</p>
 </div>
 
 Ajani does as told, and a green mist coalesces in his finger and dissipates just as soon.
@@ -415,7 +415,7 @@ Ajani does as told, and a green mist coalesces in his finger and dissipates just
 The voice speaks again in his head:
 
 <div class="dialogue-block">
-<p class="speech-line">"Oh, so you order yourselves in some form of rootless thing. I guess that's smart for things that can die. Very well — go get crowned, or whatever, and come back here. I'll start giving water to one place per time you manage to bring back tasty things. Oh, and... umm, I know. Extend your arm again, please."</p>
+<p class="speech-line">"Oh, so you order yourselves in some form of rootless thing. I guess that's smart for things that can die. Very well — go get crowned, or whatever, and come back here. I'll start giving water when you manage to bring back tasty things. Extend your root again, please."</p>
 </div>
 
 Ajani does as told. This time, the orange mist forms a ring around his wrist, then settles and seeps inside him.
@@ -457,7 +457,7 @@ And as he says that, green fire again covers his fur, fainter and warmer than be
 The voice replies:
 
 <div class="dialogue-block">
-<p class="speech-line">"I see. He knowingly split himself — but he did make you tastier. What would it be to taste myself? Very well. Let's do like he did. Drink from the pool, if you dare. Beware, young Ajani — I'm not like him. You will burn. Like the fire bird that steals my gardeners. It will hurt."</p>
+<p class="speech-line">"I see. He knowingly split himself — but he did make you tastier. What would it be to taste myself? Very well. Let's do like he did. Drink from me, if you dare. Beware, young Ajani — I'm not like him. You will burn. Like the flying fire food that steals my gardeners. It will hurt."</p>
 </div>
 
 ---
