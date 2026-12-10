@@ -3159,3 +3159,26 @@ Ainz-sama answered the ch8 M-series, ch9 N-series, and ch10 O-series. Recorded h
 - Verdicts on ch8 / ch9 / ch10-v2 / ch11 (ch7 v2 LOCKED).
 - **P6** ("the smaller one" among the true Suns) + **O6/O8** still open.
 - Media scratch awaiting a sweep word: the five forge outputs (ch8-v1, ch9-v1, ch10-v1, ch10-v2, ch11-v1 pngs), `_ledger52.py`, `_probe_mane.py`.
+
+---
+
+# PART 54 — Cover round 2: the species-and-clothings verdicts cured (ch9 v3, ch10 v3, ch11 v2) + ch12 sealed (2026-12-10)
+
+**Verdict:** *"on the covers, for chapter IX ajani reads as a tiger not a liger, and hes naked, he should be dressed as well, on chapter X he is again naked and a tiger, and on chapter XI he is again a tiger, not a wengari, Uthgard is perfect across all the covers"*
+
+**The cure:** the liger anchored to lion-ness (a lion's body and face, pale-gold, a few faint thin stripes, sparse short pale mane, broader shoulders than his father's, ringed tail) + the clothing doctrine's proven block (hewn-fur half-mantle, bound sash, leather belt, bark-cloth arm wraps) + the nude negative set. Uthgard's block frozen across all three.
+
+**The lane (Turbo, 150 s cooldowns; `timeout /t` replaced by `Start-Sleep`):**
+- **ch9 v2** (seed 20261219, 2,420,815 B, `578e85cac98d8406`) — clothed upright pale-gold; audit cured species + clothing but the hide rendered smooth gold and the reliefs stayed human-ish with feather crowns. Superseded by v3.
+- **ch9 v3** (seed 20261222, 2,431,945 B, `88e992725719af47`) — reliefs restated "stylized stone relief with feline Wengari figures" → the carvings come back feline (maned stone lions); notes: relief figures keep feather crowns (third strike on the door region, ask routed), relief weapons read unclear, hide smooth gold across two seeds, tail hidden, mist faint.
+- **ch10 v3** (seed 20261220, 2,370,301 B, `9a3137ee419318d9`) — chamber as landscape; clothed upright liger with ringed tail + faint rump stripes; Uthgard perfect. PASS.
+- **ch11 v2** (seed 20261221, 2,676,737 B, `e82e6748ac639122`) — the naming beat kneeling upright like a man, clothed, furred hands, flowers in fur and floor, bloom closing; notes: facial stripes medium-bold, one frontal face (permitted). PASS.
+- Audits on webp derivatives; shipped ×3. Sidecars: ch9-v3 / ch10-v3 / ch11-v2 with full trails (the ch9/ch10 v1+v2 and ch11 v1 sidecars stay as history).
+
+**Ch12 sealed (before the verdicts landed):** the attachment sealed verbatim to `source/chapter-arc1-12-ainz-dictation-2026-12-10.md` — 11,585 B, sha `a7d06c12a20a`, 2,153 words, 103 lines, one 0xa0 no-break space; header `title: kira brightmane >` (title from the message); commit `5bd30c2`. Sweep: **Brightmane established** (137 files / 559 hits — the royal surname from ch5 onward); **Nefere's fake mane established** (ch1, twice); tutor / princess / baths / gardens / violet old words. **New coins:** Sword Family, Valerius, Julius, dofus, stone disk ("Carry"/"baths"), imperial archiver, imperial seamstress, orange lilys, "the first one to succeed", the tree's "call me grand father". Q-asks posted with the round-2 report.
+
+### Next
+
+- Verdicts on ch9 v3 / ch10 v3 / ch11 v2 + the Q-series (Sword Family, the guards' names, dofus, the stone disk, the offices, the lilys, "first one to succeed", the tree's grandfathering, the pulvinar-robe question).
+- Archive moves pending the word: ch7 v1 + ch9 v1 + ch9 v2 + ch10 v1 + ch10 v2 + ch11 v1 (24 files).
+- Media sweep #3.
