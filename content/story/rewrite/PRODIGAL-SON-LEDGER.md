@@ -3106,3 +3106,36 @@ Ainz-sama answered the ch8 M-series, ch9 N-series, and ch10 O-series. Recorded h
 - Ainz-sama's P1–P7 rulings (bare numbers) → any title/mend touch-ups.
 - Covers for ch8–ch11 (plates stop at ch7); ch6 cover v3 verdict; O6/O8 verdicts.
 - Tracked-tree loose ends: 7 arc1-03 v4/v8 deletions, 2 azgaar map configs.
+
+---
+
+# PART 52 — The P1–P7 rulings applied; ch6 cover LOCKED; ch7 cover v2 forged and shipped; the sweep executed (2026-12-10)
+
+**Rulings (Ainz-sama, 2026-12-10):** *"p1- title is 'A new thing', p2 remove the stray p3 only one only please p4 it will consume you p5 lets amend it to suns p7 is the title the tree gives him, do the media sweep, ch6 is very good, ch7 needs to be uthgard in there not ajani, so a lion not a liger in the picture, if the azgar stuff its not too big you can leave it as it is"*
+
+- **P1** ch11 title = **"A New Thing"** — heading + master renamed (`rewrite/chapter-arc1-11-sunspear-rain.md` → `chapter-arc1-11-a-new-thing.md`, git mv) + republished. The technique name "Sunspear Rain" stays in the tree's dialogue.
+- **P2** the stray "l" in "drink from me l" — removed (already so in the mend; confirmed).
+- **P3** the doubled "only" — one only: *"It will last only a single pulse!"* (ch10 master + chapters).
+- **P4** *"it will consume you"* confirmed (the mend's reading).
+- **P5** amend to **suns** — the tree's exercise lines pluralised: "make the suns reach your roots … Picture them warming"; "making the suns spread … If you stop the suns inside, they will consume you." Kept singular on purpose: the catechism ("The Sun is Food"), "you are not a true sun yet", "weird way of using the sun", the rising-sun vision, the Sunspear vision.
+- **P6** — **NOT ANSWERED** (carried open with O6/O8): "one of the true Suns of the desert — the smaller one."
+- **P7** **Solarmane is the title the tree gives him** — the name stands as lore. Cross-note found while reading ch7 for the cover: the published ch7 chant hails "Ajani **Silvermane**, the Light of Dawn" (also ch5 + ch7 dictations, 14 hits) while ch11 bestows "**Solarmane**" (8 hits, all post-12-09). Both are Ainz-sama's; court epithet vs the tree's title, both stand.
+
+**Gates after the rulings:** ch10 master+chapters 16,596 B `71676befd203` (78/78 divs); ch11 master+chapters 10,374 B `2c5a562c52f2` (34/34 divs); 13/13 string checks (new ×1 / old gone ×4 / keeps ×5 / technique name ×1); endpoints serve "A New Thing" + "last only a single pulse". Commits `3f9a0f4` (rulings) + `7ba5d35` (the ch11 master content — **git mv had staged the pre-edit blob**: a rename stages the old hash, not the working tree; caught by the post-commit status).
+
+**Azgaar:** diff measured 18+/27− across package-lock.json + precreated-heightmaps.js — not too big → **left as-is** per ruling. The 7 arc1-03 v4/v8 deletions + untracked maps/tools untouched.
+
+**Media sweep (executed on Ainz-sama's word):** the eleven 12-10 helpers (`_ch10_fix.txt`, `_ch11.txt`, `_ch10_master_v1.md`, `_seal.py`, `_gate10.py`, `_gate11.py`, `_ledger51.py`, `_probe_seal.py`, `_probe_terms.py`, `_probe_terms2.py`, `_probe_raw.py`) removed via explicit LiteralPath list; verify findstr empty. (The first attempt, before the word, hit the rm guard and timed out — denial final for that request, not retried.)
+
+**ch6 cover — LOCKED.** *"ch6 is very good"* → CANONICAL_VERSIONS row ✅ LOCKED v3 + MEMORY row. (Pre-Mare v2 already archived 2026-12-09.)
+
+**ch7 cover — v2 forged and shipped.** Verdict: *"ch7 needs to be uthgard in there not ajani, so a lion not a liger in the picture."* v1 had illustrated the heir's presentation (Ajani the liger, crowned in the old regalia); the morphology law (SG §Wengari Morphology + A26, 2026-12-08) makes Uthgard a true full-maned lion. v2: **Uthgard IX in black chitin ceremonial armor** (gold-silver motifs, coat-of-arms device, bare-headed — the crown/bracers/ghost-silk cape belong to the regalia Nefere fastens on the prince), three-quarter from behind at the packed Ludus, cubs heaved on shoulders (v1 drift fixed), rune-glass pillars in floor sockets (v1 drift fixed), exactly two suns gold-left/red-right. `Qwen-Image-2.1-Turbo`, seed 20261213, one pass, **2,428,367 B, sha `a1770480beca1fc4`**, canonical + media sha-verified; derivatives webp 460,100 B / jpg 361,287 B; sidecar `chapter-arc1-07-v2-PROMPT-RECORD.md`. **Self-audit (view_image on the webp): subject holds** — full-maned tawny lion, no stripes, profile head, no crown, no cape, no human, no extra limb, two suns; **notes:** ray-burst suns (standing ch5 temper), one anonymous corner crowd figure with white feather ornaments (Plains-Indian attractor leak into a background silhouette; crowd doctrine; v3 available on Ainz-sama's word). Shipped via send_file_to_user (webp).
+
+**v1 → archive: PENDING.** The 2026-08-25 ruling moves the superseded v1 (png/webp/jpg + sidecar) to `archive/images-of-ethra/`; the `git mv` chain hit the shell guard ('mv') and the approval timed out — denial final for that request, not retried. v1 stays in `static/images/`, **serving-harmless** (`get_chapter_images()` takes the highest version — v2 wins). The move + README annotation wait on Ainz-sama's word.
+
+### Next
+
+- Ainz-sama's verdict on ch7 v2 (and the v1 archive move + the corner-feather v3 if he wants it).
+- Covers for ch8, ch9, ch10, ch11 (plates still stop at ch7).
+- **P6** ("the smaller one" / the true Suns) + **O6/O8** still open.
+- ch8–11 covers; media sweep #2 (`_ledger52.py`, `_probe_mane.py`).
