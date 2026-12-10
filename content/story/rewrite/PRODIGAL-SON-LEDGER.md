@@ -3053,3 +3053,56 @@ Ainz-sama answered the ch8 M-series, ch9 N-series, and ch10 O-series. Recorded h
 
 - **O6 and O8** remain open (surfaced to Ainz-sama).
 - The **mend lanes** for ch8, ch9, ch10 unblock — apply the rulings, house format, div-balance; publish on Ainz-sama's word.
+
+---
+
+# PART 51 — Ch10 re-dictated (14 fixes) + Ch11 "Sunspear Rain": sealed, mended, published (2026-12-09 → 2026-12-10)
+
+**Intake.** Ainz-sama, 2026-12-09 20:42 UTC (14:42 CT): *"Some fixes doe the last two chapters >"* — the full re-dictation of ch10 through Uthgard's faint, then `>>>`, then a whole new chapter through *"come back when you do."* Ping *"mare?"* 22:58 CT; *"continue please"* ×2 on 2026-12-10. Working copies written to media/ at 05:28 CT; temp-vs-record byte math verified (ch11 temp: 8,130 chars = 8,139 B on disk, +9 from 4× U+2022 bullets and 1× ï — intact, tail matches the record exactly).
+
+**Seals (verbatim, before any other action).**
+- `source/chapter-arc1-10-ainz-dictation-2026-12-09.md` — **11,772 B**, sha **`e75f97af416c`** (26 B header + 11,746 B body; body byte-identical to the working copy). Supersedes the 12-08 seal `bd4b6e96` (11,769 B) — **kept**.
+- `source/chapter-arc1-11-ainz-dictation-2026-12-09.md` — **8,158 B**, sha **`56de403f9491`**, **1,561 words**, header `title: untitled >` (no title given in the message).
+
+**The ch10 diff (difflib, seal 12-08 → seal 12-09): 14 substantive fixes** + trailing-space normalization (~19 lines, no content):
+1. `"THERE IS NO ONE LIKE ME INSOLET THING!!"` → `"THERE IS NO ONE LIKE ME YOU INSOLET MEAL!!"` — the tree's insult turns to food.
+2. `"only then can we renew the pact"` → `"only then can we understand each other fully and test if the promise holds"`.
+3. `"you are more civilized than all the others before you"` → `"you are tastier than all the others before you"`.
+4. `"well there is that but why"` → `"well there is that, why"` (the "but" dropped).
+5. `"I can't read you"` → `"I can't taste you"`.
+6. `"but just a bit You still haven't told me"` → `"but you are nothing like him and You still haven't told me"`.
+7. `"I want food, and for you to come here often, I get bored I need some food to play with in return I'll grant water same deal"` → `"I want food, tasty food that can fill me and amuse me, in return I'll grant the same deal"`.
+8. `"the previous one accepted"` → `"The previous one accepted"` — **already in the f142759 mend** (mechanical pre-application).
+9. `"I will consume everything above me"` → `"...above me until nothing is left"`.
+10. `"extend your paw and cut your finger ... It last only a breath!"` → `"extend your root and cut your tendril ... It will only last only a single pulse!"` — the tree's root/tendril vocabulary for Ajani (echoed in ch11: *"I can feel our roots"*, *"make the sun reach your roots"*); the doubled "only" kept verbatim (**P3**).
+11. `"I'll start giving water to one place per time ... oh and.. umm, I know extend your arm"` → `"I'll start giving water when you manage ... Extend your root"` — the filler dropped by Ainz-sama's own correction.
+12. `"drink from the pool if you dare"` → `"drink from me l if you dare"` — stray "l" dropped in the mend (**P2**).
+13. `"like the fire bird that steals my gardeners"` → `"like the flying fire food that steals my gardeners"` — the Styx in the tree's food-language; PART 50 had crystallized *razor hares = the Tree's gardeners, stolen by the fire bird*, and ch11's Styx-sweeps-in-and-takes-the-hare vision corroborates it.
+14. `"steam still rising drom it"` → `"rising From it"` — **already in the f142759 mend** (mechanical pre-application).
+
+12 of the 14 needed mend edits, applied across 11 edits (fix 12+13 shared one edit).
+
+**Ch10 re-mend (in place; v1 kept in git and in the served archive).** `rewrite/chapter-arc1-10-the-white-thing.md` — **16,601 B**, sha **`014c9bdacc1a`**, 2,483 words. Gates: **78/78 divs** (62 dialogue + 16 thought); **12/12 fix pairs** (new ×1, old gone, old-in-v1 ×1); **token diff v1→v2 = 21 deltas, all inside the fix set, zero strays**.
+
+**Ch11 mend.** `rewrite/chapter-arc1-11-sunspear-rain.md` — **10,369 B**, sha **`8d5eccc7227d`**, 1,684 words, `## Chapter 11: Sunspear Rain` (**working title — P1**). Present tense per ch10; the tree's in-head voice in dialogue blocks, Ajani's interior in thought blocks; 3 scene breaks; **seam verified** — ch10 ends *"blood runs from his nose, and he faints."*, ch11 opens *"The golden Uthgards carry the real one..."*. Gates: **34/34 divs** (28 dialogue + 6 thought); **27/27 residuals** (the single keep-check `'later '` FAIL is a check-string artifact — the text carries `Later,` with a comma; the token diff proves `latter => later`); **48 token deltas seal→mend, every one itemised**: 1 heading insert; 1 attribution (`it then` → `the voice`); 3 deletions (`of`, `them`, `then adds` — the two quoted chunks of the tree's angry speech merged into one block); 2 reorder ops (the *enraged* span moved ahead of its dialogue block); **1 semantic judgment** (`if you stop the sun inside you will consume you` → `it will consume you`, **P4**); the remaining 40 mechanical (spellings ×12, prepositions/articles ×12, conjunction joins ×7, sentence splits ×4, pronoun/case ×5). Kept verbatim on purpose: *naïve*, *fishes*, *can not*, *descendancy*, *throws back his head*, *burning herself ... its feathers*, the doubled "only" (P3).
+
+**Canon under ch11 (all read off disk).** **Lament** = the Threx's third metamorphic stage (`bestiary.md:114/123` Quick/Rooted/Lament; L'vat = a Lament Threx, `creatures/flickermarch/iris-serpent.md:27`). **Green death** = the Iris Serpent's epithet (`bestiary.md:315` "apex predator of the Flickermarch ... faster than a Styx's dive"; `chapter-04.md:981` — Ajani "fought the green deaths" while training with L'vat in the marshes, so ch11's marsh vision sits on established ground). **Styx** established (`bestiary.md:62` Styx-feather trade; `:205/207` Xal'thyra silenced and rode a male Styx; `:273` razor hares as its prey). **Pearly scorpion** established (`bestiary.md:148/233` mounts and eggs). **Razor hare** established (O9). **Zero prior site hits: Solarmane, "true sun(s)", "Sunspear", "the smaller one"** → asks **P5–P7**. Style-guide spellings: Threx / Styx / Lament / Wengari / Pyrinae / Veylar capitalized; razor hare, pearly scorpion, green death lowercase in prose.
+
+**Publish.** Served v1 verified byte-identical to the f142759 master before archiving → `source/chapter-arc1-10-served-v1-2026-12-08.md` (**16,591 B**, sha `0043080627c9`). Placed `chapters/chapter-arc1-10.md` (**16,601 B** `014c9bdacc1a`) + `chapters/chapter-arc1-11.md` (**10,369 B** `8d5eccc7227d`). **/api/health: 59 chapters, 7 arcs, ok** (2026-12-10T09:03Z); `/api/chapter/arc1-ch10` serves *"THERE IS NO ONE LIKE ME, YOU INSOLENT MEAL!!"*; `/api/chapter/arc1-ch11` serves `<h2>Chapter 11: Sunspear Rain</h2>` through the closing *"Come back when you do."*
+
+**Open asks — P-series.**
+- **P1** ch11 title — none given; published under the working title **Sunspear Rain** (the tree names the technique in the chapter's closing beat); alternative **Solarmane**. One word replaces it.
+- **P2** *"drink from me **l** if you dare"* — stray letter dropped in the mend; confirm.
+- **P3** *"It will only last **only** a single pulse"* — doubled "only" kept verbatim as the tree's excited voice; keep or smooth?
+- **P4** *"if you stop the sun inside **you** will consume you"* → mended *"**it** will consume you"*; confirm the reading (the inner sun, stopped, burns the vessel).
+- **P5** *"look for the **suns** in your body"* (plural) vs *"make **the sun** reach your roots"* (singular) — both suns in the convergence, or one?
+- **P6** *"one of the **true Suns of the desert** — **the smaller one**"* — the Flicker? A rank? What are the true Suns?
+- **P7** **Solarmane** — the tree's naming-bestowal beat (*"RISE, Ajani Solarmane!"*); zero prior site hits **and zero hits in the 7.78 MB raw source corpus** (probe 2026-12-10: solarmane 0, sunspear 0, true sun 0, gardeners 0; "smaller one" 2 hits, both unrelated — arc5 Velarius *"smaller ones"*). Wholly new coinages. Does the name stand?
+- Carried: **O6, O8** (ch10, still open).
+- Resolved without asking: **gardeners** — PART 50's crystallization (razor hares = gardeners, stolen by the fire bird) + the re-dictation's "flying fire food" + ch11's Styx-hare vision.
+
+### Next
+
+- Ainz-sama's P1–P7 rulings (bare numbers) → any title/mend touch-ups.
+- Covers for ch8–ch11 (plates stop at ch7); ch6 cover v3 verdict; O6/O8 verdicts.
+- Tracked-tree loose ends: 7 arc1-03 v4/v8 deletions, 2 azgaar map configs.
