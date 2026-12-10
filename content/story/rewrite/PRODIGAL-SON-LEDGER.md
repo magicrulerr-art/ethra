@@ -3139,3 +3139,23 @@ Ainz-sama answered the ch8 M-series, ch9 N-series, and ch10 O-series. Recorded h
 - Covers for ch8, ch9, ch10, ch11 (plates still stop at ch7).
 - **P6** ("the smaller one" / the true Suns) + **O6/O8** still open.
 - ch8–11 covers; media sweep #2 (`_ledger52.py`, `_probe_mane.py`).
+
+---
+
+# PART 53 — The cover lane: ch7 v2 LOCKED; ch8/ch9/ch10/ch11 forged (2026-12-10)
+
+**Verdict:** *"chapter 7 cover is good now, forge the missing ones."* → ch7 v2 ✅ LOCKED (CANONICAL row + MEMORY row, ruling quoted); the four ✦ placeholders forged.
+
+**The lane (Turbo, REST press, inline bans; 150 s cooldowns between strikes — the `timeout /t` sleeper failed with "Input redirection is not supported" in the non-interactive shell, `powershell Start-Sleep -Seconds 150` replaced it):**
+- **ch8 v1** (seed 20261214, 2,329,770 B, `ab91faf35695fcf0`) — the titlesake: Uthgard the lion impaling the radiant golden spear into the Ludus floor, cracks radiating from his hind paws, the packed bowl beyond, two suns at midday. Single-subject discipline: the twelve-guard ring (three per family, weapons at the neck) weighed and **waived** — a canon-fixed count is exactly what the counting doctrine cannot hold. Audit PASS; note: ray-burst suns.
+- **ch9 v1** (seed 20261215, 2,339,059 B, `3e01194ac0f31bfa`) — the ascension-test door: the vast cavern, the massive carved wall-door with Wengari relief figures bearing imperial weapons, the liger's raised paw at the touch-glow with yellow mist seeping from the cracks, the lion standing watch. Audit PASS with three notes: the liger **rearing** (upright class, not clean-biped); scale vs the law (the liger not reading larger); the relief crowns tasting of the attractor.
+- **ch10 v1** (seed 20261216, 2,444,363 B, `00fec348f2b15643`) — the chamber as landscape. **REJECTED at self-audit: the liger on all fours** — quadruped collapse on a named figure, the ch3 v3 rejection class. **v2** (seed 20261218, 2,665,630 B, `2b3e1d45bd7d8dba`): posture restated in the positive ("standing upright on two legs like men, their torsos vertical… forepaws at his sides") + negatives `four legs planted, horizontal cat back`. Audit PASS: both figures upright from behind at the water's line, the pool a true basin and the sole light. Note: liger scale vs the law (mild, the ch9 class). v1 → archive.
+- **ch11 v1** (seed 20261217, 2,942,717 B, `86015440382d1e1e`) — the naming beat: Ajani the liger seated upright, fur pulsing gold/green/red, golden flowers in his fur and across the floor, the flower-thing closing behind like a rock sculpture. Audit PASS; notes: stripes a touch bold, sparse mane barely rendered.
+
+**Shipped:** send_file_to_user ×4 (webp derivatives). **Serving:** get_chapter_images() takes the highest version — ch8/9/11 serve v1, ch10 serves v2; no code change. **Rows:** CANONICAL ×4 pending + MEMORY ×4. **Archive: PENDING** — ch7 v1 + ch10 v1 (8 files) move per the 2026-08-25 ruling, but the `git mv` chain hit the shell guard ('mv') and the approval timed out **twice** (2026-12-10, before and after the verdict); denials final for those requests, not retried. Both sets stay in static/images serving-harmless (highest-version rule) until Ainz-sama's word; the archive README is annotated for them in advance. **Commits:** `06092fb` cover lane, this PART.
+
+### Next
+
+- Verdicts on ch8 / ch9 / ch10-v2 / ch11 (ch7 v2 LOCKED).
+- **P6** ("the smaller one" among the true Suns) + **O6/O8** still open.
+- Media scratch awaiting a sweep word: the five forge outputs (ch8-v1, ch9-v1, ch10-v1, ch10-v2, ch11-v1 pngs), `_ledger52.py`, `_probe_mane.py`.
