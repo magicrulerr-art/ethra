@@ -1,4 +1,4 @@
-## Chapter 11: Sunspear Rain
+## Chapter 11: A New Thing
 
 The golden Uthgards carry the real one and place him at the entrance of the chamber, carefully. On the floor, Ajani is trembling while his fur pulses with gold, green, and red hues that are slowing down. He presses his jaw shut, holds his knees between his paws, even furls his tail in. To him it seems like an eternity, but barely a few minutes have passed since he jumped from the pool — the golden liquid around him has already evaporated. Once the pulses stop, he hears, in his head:
 
@@ -107,7 +107,7 @@ Ajani feels his body becoming heavier — staying awake taking monumental effort
 Ajani tries to follow. He makes an enormous effort, and feels something deep in his belly — something warm. The voice says:
 
 <div class="dialogue-block">
-<p class="speech-line">"YES! Yes, you found the suns! Now make the sun reach your roots, young Ajani. Picture it warming even the smallest root. Just like I do."</p>
+<p class="speech-line">"YES! Yes, you found the suns! Now make the suns reach your roots, young Ajani. Picture them warming even the smallest root. Just like I do."</p>
 </div>
 
 And the chamber pulses with light, spreading from the flower. Ajani imagines that sensation flowing through his body — the warmth spreading from his belly to his legs, all the way to his hind claws, then to his chest, and from there to the tips of his paws — and then the warmth does follow. The voice speaks, thrilled:
@@ -195,7 +195,7 @@ The light Ajani stops and says:
 The light Ajani vanishes, and the voice is back in his head:
 
 <div class="dialogue-block">
-<p class="speech-line">"Young Ajani — you are not a true sun yet. You need to keep making the sun spread to your roots until all of you shines brightly. If you stop the sun inside, it will consume you. I am very intrigued by your offer of tasty things, young Ajani."</p>
+<p class="speech-line">"Young Ajani — you are not a true sun yet. You need to keep making the suns spread to your roots until all of you shines brightly. If you stop the suns inside, they will consume you. I am very intrigued by your offer of tasty things, young Ajani."</p>
 </div>
 
 ---
